@@ -30,6 +30,7 @@ import hashlib
 import html as html_lib
 import json
 import re
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import quote, urljoin, urlparse
@@ -60,11 +61,56 @@ class PlatformMaintenance(FetchError):
     """The ATS is in a scheduled maintenance window (not a broken fetcher)."""
 
 
-def _session(retries: int = 3) -> requests.Session:
+class PartialList(list):
+    """Postings from a fetch that stopped early (e.g. rate-limited mid-way).
+    main.py reports the source as PARTIAL instead of OK."""
+    partial_reason = None
+
+
+def _partial(postings: list, reason: str) -> list:
+    out = PartialList(postings)
+    out.partial_reason = reason
+    return out
+
+
+class _Throttle:
+    """Spaces out requests to one platform across *all* threads and backs off
+    together on HTTP 429. Workday rate-limits shared cloud IPs (GitHub
+    Actions) hard when 8 boards are paged in parallel."""
+
+    def __init__(self, min_interval: float, max_tries: int = 6):
+        self.min_interval = min_interval
+        self.max_tries = max_tries
+        self._lock = threading.Lock()
+        self._next_ok = 0.0
+
+    def request(self, sess, method, url, **kw):
+        resp = None
+        for attempt in range(self.max_tries):
+            with self._lock:
+                wait = self._next_ok - time.monotonic()
+                if wait > 0:
+                    time.sleep(wait)
+                self._next_ok = time.monotonic() + self.min_interval
+            resp = sess.request(method, url, **kw)
+            if resp.status_code != 429:
+                return resp
+            ra = resp.headers.get("Retry-After", "")
+            delay = float(ra) if ra.isdigit() else 10 * (2 ** attempt)   # 10, 20, 40, 80, 120s
+            with self._lock:
+                self._next_ok = max(self._next_ok, time.monotonic() + min(delay, 120))
+        return resp
+
+
+WORKDAY_THROTTLE = _Throttle(min_interval=0.75)
+
+
+def _session(retries: int = 3, retry_429: bool = True) -> requests.Session:
     s = requests.Session()
+    statuses = (429, 500, 502, 503, 504) if retry_429 else (500, 502, 503, 504)
     retry = Retry(
         total=retries, connect=retries, read=retries, status=retries,
-        backoff_factor=1.0, status_forcelist=(429, 500, 502, 503, 504),
+        backoff_factor=1.0, status_forcelist=statuses,
         allowed_methods=None, respect_retry_after_header=False, raise_on_status=False,
     )
     adapter = HTTPAdapter(max_retries=retry, pool_maxsize=16)
@@ -107,8 +153,27 @@ def _posting(id, title, location, url, department="", description="", structured
 WORKDAY_INDIA_COUNTRY_ID = "c4f78be1a8f14da0ab49ce1162348a5e"
 
 
+_wd_local = threading.local()
+
+
+def _workday_session() -> requests.Session:
+    # One per thread. 429s are handled by WORKDAY_THROTTLE (shared, slower
+    # back-off), not by urllib3's quick retries.
+    if getattr(_wd_local, "sess", None) is None:
+        sess = _session(retry_429=False)
+        sess.headers["Content-Type"] = "application/json"
+        _wd_local.sess = sess
+    return _wd_local.sess
+
+
+def _workday_get_json(sess, url):
+    resp = WORKDAY_THROTTLE.request(sess, "GET", url, timeout=20)
+    resp.raise_for_status()
+    return resp.json()
+
+
 def _workday_post(sess, url, payload):
-    resp = sess.post(url, json=payload, timeout=30, allow_redirects=False)
+    resp = WORKDAY_THROTTLE.request(sess, "POST", url, json=payload, timeout=30, allow_redirects=False)
     if resp.status_code in (301, 302, 303, 307, 308):
         loc = resp.headers.get("Location", "")
         if "maintenance" in loc.lower():
@@ -170,8 +235,7 @@ def fetch_workday(ats_identifier: str, country: str = "India", max_results: int 
     tenant = host.split(".")[0]
     base = f"https://{host}/wday/cxs/{tenant}/{site}"
     url = f"{base}/jobs"
-    sess = _session()
-    sess.headers["Content-Type"] = "application/json"
+    sess = _workday_session()
 
     head = _workday_post(sess, url, {"appliedFacets": {}, "limit": 1, "offset": 0, "searchText": ""})
     plans = []
@@ -186,7 +250,7 @@ def fetch_workday(ats_identifier: str, country: str = "India", max_results: int 
     if not plans:
         plans = [({}, term) for term in (fallback_search_terms or [country])]
 
-    postings, seen_ids = [], set()
+    postings, seen_ids, stopped = [], set(), None
     for applied, term in plans:
         offset, total = 0, None
         while offset < max_results:
@@ -194,9 +258,10 @@ def fetch_workday(ats_identifier: str, country: str = "India", max_results: int 
                 data = _workday_post(sess, url, {"appliedFacets": applied, "limit": 20, "offset": offset, "searchText": term})
             except PlatformMaintenance:
                 raise
-            except Exception:
+            except Exception as e:
                 if offset == 0 and not postings:
                     raise
+                stopped = f"stopped at {offset}/{total} jobs: {type(e).__name__}: {str(e)[:90]}"
                 break
             jobs = data.get("jobPostings") or []
             if total is None:
@@ -218,26 +283,24 @@ def fetch_workday(ats_identifier: str, country: str = "India", max_results: int 
             offset += 20
             if offset >= total:
                 break
-            time.sleep(0.15)
 
     # Multi-location postings only say "3 Locations"; pull the real list so the
     # city filter can see it.
     multi = [p for p in postings if re.fullmatch(r"\d+\s+Locations?", p["location"]) and p.get("_detail_url")]
     for p in multi[:200]:
         try:
-            info = sess.get(p["_detail_url"], timeout=20).json().get("jobPostingInfo") or {}
+            info = _workday_get_json(sess, p["_detail_url"]).get("jobPostingInfo") or {}
             locs = [info.get("location")] + list(info.get("additionalLocations") or [])
             p["location"] = "; ".join(l for l in locs if l) or p["location"]
             p["_experience_text"] = html_to_text(info.get("jobDescription", ""))
         except Exception:
             pass
-    return postings
+    return _partial(postings, stopped) if stopped else postings
 
 
-def enrich_workday(posting: dict, sess=None) -> str:
-    resp = (sess or _session()).get(posting["_detail_url"], timeout=20)
-    resp.raise_for_status()
-    info = resp.json().get("jobPostingInfo") or {}
+def enrich_workday(posting: dict, _sess=None) -> str:
+    # Ignores the caller's session: every Workday call goes through the throttle.
+    info = _workday_get_json(_workday_session(), posting["_detail_url"]).get("jobPostingInfo") or {}
     return html_to_text(info.get("jobDescription", ""))
 
 
@@ -279,10 +342,10 @@ def fetch_oracle_orc(ats_identifier: str, job_url: str = None, country: str = "I
     while offset < max_results:
         try:
             page = _orc_search(sess, host, site, page_size, offset, extra)
-        except Exception:
+        except Exception as e:
             if offset == 0:
                 raise
-            break
+            return _partial(postings, f"stopped at {offset}/{total} jobs: {type(e).__name__}")
         reqs = page.get("requisitionList") or []
         if total is None:
             total = page.get("TotalJobsCount") or 0
@@ -555,10 +618,10 @@ def fetch_ibm(ats_identifier: str = "careers.ibm.com", country: str = "India", l
             resp = sess.post(url, json=body, timeout=30)
             resp.raise_for_status()
             hits_obj = resp.json().get("hits") or {}
-        except Exception:
+        except Exception as e:
             if frm == 0:
                 raise
-            break
+            return _partial(postings, f"stopped at {frm}/{total} jobs: {type(e).__name__}")
         if total is None:
             total = (hits_obj.get("total") or {}).get("value", 0)
         hits = hits_obj.get("hits") or []
@@ -596,10 +659,10 @@ def fetch_amazon_custom(ats_identifier: str = None, country: str = "IND", max_re
             resp = sess.get("https://www.amazon.jobs/en/search.json", params=params, timeout=30)
             resp.raise_for_status()
             data = resp.json()
-        except Exception:
+        except Exception as e:
             if offset == 0:
                 raise
-            break
+            return _partial(postings, f"stopped at {offset}/{total} jobs: {type(e).__name__}")
         if total is None:
             total = data.get("hits") or 0
         jobs = data.get("jobs") or []
@@ -667,10 +730,10 @@ def fetch_eightfold(ats_identifier: str, country: str = "India", max_results: in
             url = f"https://{base_host}/api/pcsx/search?domain={domain}&query=&location={quote(country)}&start={start}"
             try:
                 data = _eightfold_page(url)
-            except FetchError:
+            except FetchError as e:
                 if start == 0:
                     raise
-                break  # keep what we have; health table shows the lower count
+                return _partial(postings, f"stopped at {start}/{total} jobs: {e}")
             positions = data.get("positions") or []
             if total is None:
                 total = data.get("count") or 0
@@ -736,7 +799,7 @@ def fetch_linkedin_guest(ats_identifier: str = None, company_id: str = None, key
         if resp.status_code == 429:
             if start == 0:
                 raise FetchError("LinkedIn rate-limited the guest search (429) - retry later")
-            break
+            return _partial(postings, f"LinkedIn rate-limited (429) after {start} results")
         if resp.status_code != 200:
             if start == 0:
                 raise FetchError(f"LinkedIn guest search returned HTTP {resp.status_code}")

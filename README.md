@@ -52,7 +52,10 @@ Each report ends with a **source health table** (per company: fetched / in
 your cities / matched / new / errors). A source that errors 3 runs in a row
 triggers a notification, so a site redesign no longer fails silently.
 Workday's weekly maintenance window is reported as `MAINTENANCE`, not as a
-failure.
+failure, and a fetch that was cut short (e.g. rate-limited mid-way) shows as
+`PARTIAL` rather than OK. Workday requests are spaced out across all
+companies and back off on HTTP 429, because Workday rate-limits GitHub's
+shared servers far more than a home connection.
 
 ## Automate + use from your phone (GitHub Actions)
 

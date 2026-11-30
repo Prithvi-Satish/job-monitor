@@ -115,6 +115,9 @@ def run_company(company: dict, seen: set, exp_cache: dict) -> dict:
         return result
 
     result["raw"] = len(postings)
+    partial_reason = getattr(postings, "partial_reason", None)
+    if partial_reason:  # fetch stopped early (e.g. rate-limited) - keep what we got, but say so
+        result.update(status="partial", error=partial_reason)
     max_exp = _CFG.get("max_years_experience_allowed", 3)
     enricher = ENRICHERS.get(ats_type)
     sess = _session(retries=2) if enricher else None
@@ -198,11 +201,14 @@ def update_health(health: dict, results: list) -> list:
             h["last_ok"] = now
             h["last_raw"] = r["raw"]
             h.pop("last_error", None)
-        elif r["status"] == "error":
+        elif r["status"] in ("error", "partial"):
             h["consecutive_failures"] = h.get("consecutive_failures", 0) + 1
             h["last_error"] = r["error"]
+            if r["status"] == "partial":
+                h["last_raw"] = r["raw"]
             if h["consecutive_failures"] == FAILURE_ALERT_THRESHOLD:
-                alerts.append(f"⚠️ {r['name']} has failed {FAILURE_ALERT_THRESHOLD} runs in a row: {r['error']}")
+                what = "returned incomplete results" if r["status"] == "partial" else "failed"
+                alerts.append(f"⚠️ {r['name']} has {what} {FAILURE_ALERT_THRESHOLD} runs in a row: {r['error']}")
         else:
             h["last_error"] = r["error"]
     return alerts
