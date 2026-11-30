@@ -1,0 +1,68 @@
+Created At: 2026-09-21T22:22:23+05:30
+Completed At: 2026-09-21T22:22:23+05:30
+File Path: `file:///c:/Users/Prithvi%20S/OneDrive/Documents/ALL%20PROJECTS/job-monitor/data/latest_job_postings.txt`
+Total Lines: 13775
+Total Bytes: 722408
+Showing lines 1 to 60
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+1: ================================================================================
+2: JOB MONITOR RESULTS — 2026-09-21 22:20:36
+3: Total Postings Found: 1528
+4: ================================================================================
+5: 
+6: [1] NVIDIA
+7: --------------------------------------------------------------------------------
+8:   Title:       Head of Startups - India and South Asia
+9:   Location:    India, Bengaluru
+10:   Department:  N/A
+11:   Job Link:    https://nvidia.wd5.myworkdayjobs.com/job/India-Bengaluru/Senior-Manager--Inception---South-Asia-Region_JR2024311
+12:   Career Site: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
+13: --------------------------------------------------------------------------------
+14: 
+15: [2] NVIDIA
+16: --------------------------------------------------------------------------------
+17:   Title:       Manager, AI/HPC Infrastructure Technical Delivery — India
+18:   Location:    India, Pune
+19:   Department:  N/A
+20:   Job Link:    https://nvidia.wd5.myworkdayjobs.com/job/India-Pune/Manager--AI-HPC-Infrastructure-Technical-Delivery---India_JR2024696
+21:   Career Site: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
+22: --------------------------------------------------------------------------------
+23: 
+24: [3] NVIDIA
+25: --------------------------------------------------------------------------------
+26:   Title:       Senior Developer Relations Manager
+27:   Location:    India, Bengaluru
+28:   Department:  N/A
+29:   Job Link:    https://nvidia.wd5.myworkdayjobs.com/job/India-Bengaluru/Senior-Developer-Relations-Manager_JR2021991
+30:   Career Site: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
+31: --------------------------------------------------------------------------------
+32: 
+33: [4] NVIDIA
+34: --------------------------------------------------------------------------------
+35:   Title:       HPC Operations Engineer
+36:   Location:    India, Bengaluru
+37:   Department:  N/A
+38:   Job Link:    https://nvidia.wd5.myworkdayjobs.com/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195
+39:   Career Site: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
+40: --------------------------------------------------------------------------------
+41: 
+42: [5] NVIDIA
+43: --------------------------------------------------------------------------------
+44:   Title:       Senior Design Engineer - Memory Subsystem
+45:   Location:    India, Bengaluru
+46:   Department:  N/A
+47:   Job Link:    https://nvidia.wd5.myworkdayjobs.com/job/India-Bengaluru/Senior-Design-Engineer---Memory-Subsystem_JR2014081
+48:   Career Site: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
+49: --------------------------------------------------------------------------------
+50: 
+51: [6] NVIDIA
+52: --------------------------------------------------------------------------------
+53:   Title:       Senior ASIC Engineer, Power Integrity
+54:   Location:    India, Bengaluru
+55:   Department:  N/A
+56:   Job Link:    https://nvidia.wd5.myworkdayjobs.com/job/India-Bengaluru/Senior-ASIC-Engineer--Power-Integrity_JR2014249
+57:   Career Site: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
+58: --------------------------------------------------------------------------------
+59: 
+60: [7] NVIDIA
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.

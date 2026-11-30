@@ -1,0 +1,1127 @@
+================================================================================
+JOB MONITOR RESULTS — 2026-11-30 20:01:56
+Total Postings Found: 113 | Internships: 0 | Freshers (0-1y): 28 | Full-Time (1-3y): 85
+This file lists only postings NEW since the last run. All open matching roles, with clickable links:
+  latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
+In VS Code, Ctrl+Click a link below to open it.
+================================================================================
+
+================================================================================
+🎓 SECTION 2: FRESHERS & EARLY TALENT (0-1 YRS) (Priority 2)
+================================================================================
+
+[1] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Associate Delivery Consultant, - AIML, Professional Services A2C Delivery, AWS ProServe A2C - VAR
+  Location:    Bengaluru, Karnataka, IND
+  Department:  aws
+  Job Link:    https://www.amazon.jobs/en/jobs/10605571/associate-delivery-consultant-aiml-professional-services-a2c-delivery-aws-proserve-a2c-var
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[2] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Associate Delivery Consultant, - AIML, Professional Services A2C Delivery, AWS ProServe A2C - VAR
+  Location:    Bengaluru, Karnataka, IND
+  Department:  aws
+  Job Link:    https://www.amazon.jobs/en/jobs/10581258/associate-delivery-consultant-aiml-professional-services-a2c-delivery-aws-proserve-a2c-var
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[3] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Associate Delivery Consultant, - AIML, Professional Services A2C Delivery, AWS ProServe A2C - VAR
+  Location:    Bengaluru, Karnataka, IND
+  Department:  aws
+  Job Link:    https://www.amazon.jobs/en/jobs/10573372/associate-delivery-consultant-aiml-professional-services-a2c-delivery-aws-proserve-a2c-var
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[4] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Associate, Quality Services, Device Tech support
+  Location:    Chennai, Tamil Nadu, IND
+  Department:  alexa-and-amazon-devices
+  Job Link:    https://www.amazon.jobs/en/jobs/10602426/associate-quality-services-device-tech-support
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[5] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Analyst, Amazon Pay, Data Products
+  Location:    Bengaluru, Karnataka, IND
+  Department:  consumerpayments
+  Experience:  1+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10578343/business-analyst-amazon-pay-data-products
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[6] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Analyst, RBS ARTS (Automation Reporting and Tech Sciences)
+  Location:    Bengaluru, Karnataka, IND
+  Department:  retail
+  Experience:  1+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10521536/business-analyst-rbs-arts-automation-reporting-and-tech-sciences
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[7] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Analyst, WHS Data
+  Location:    Bengaluru, Karnataka, IND
+  Department:  fulfillment-and-operations
+  Experience:  1+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10615630/business-analyst-whs-data
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[8] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Intel Engineer I, FinOps
+  Location:    Bengaluru, Karnataka, IND
+  Department:  finance
+  Job Link:    https://www.amazon.jobs/en/jobs/10557558/business-intel-engineer-i-finops
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[9] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Intel Engineer I, FinOps
+  Location:    Bengaluru, Karnataka, IND
+  Department:  finance
+  Job Link:    https://www.amazon.jobs/en/jobs/10555780/business-intel-engineer-i-finops
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[10] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Intel Engineer I, FinOps
+  Location:    Bengaluru, Karnataka, IND
+  Department:  finance
+  Job Link:    https://www.amazon.jobs/en/jobs/10555779/business-intel-engineer-i-finops
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[11] AMAZON
+--------------------------------------------------------------------------------
+  Title:       IT Application Engineer, Cash Application, OFA Cash Application
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  1+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10452665/it-application-engineer-cash-application-ofa-cash-application
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[12] AMAZON
+--------------------------------------------------------------------------------
+  Title:       IT Support Associate
+  Location:    Hyderabad, Telangana, IND
+  Department:  ecp
+  Job Link:    https://www.amazon.jobs/en/jobs/10571857/it-support-associate
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[13] AMAZON
+--------------------------------------------------------------------------------
+  Title:       IT Support Associate
+  Location:    Bengaluru, Karnataka, IND
+  Department:  operations
+  Experience:  1+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10435541/it-support-associate
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[14] AMAZON
+--------------------------------------------------------------------------------
+  Title:       IT Support Associate
+  Location:    Bengaluru, Karnataka, IND
+  Department:  ats
+  Experience:  1+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10424921/it-support-associate
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[15] AMAZON
+--------------------------------------------------------------------------------
+  Title:       IT Support Associate II, OpsTech IT -Service Desk
+  Location:    Bengaluru, Karnataka, IND
+  Department:  operations
+  Experience:  0+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10426346/it-support-associate-ii-opstech-it-service-desk
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[16] AMAZON
+--------------------------------------------------------------------------------
+  Title:       ITS Support Associate, IT Services
+  Location:    Bengaluru, Karnataka, IND
+  Department:  ecp
+  Job Link:    https://www.amazon.jobs/en/jobs/10554760/its-support-associate-it-services
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[17] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)
+  Location:    Hyderabad, Telangana, IND
+  Department:  amazon-business
+  Job Link:    https://www.amazon.jobs/en/jobs/10605169/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[18] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)
+  Location:    Hyderabad, Telangana, IND
+  Department:  amazon-business
+  Job Link:    https://www.amazon.jobs/en/jobs/10604189/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[19] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)
+  Location:    Hyderabad, Telangana, IND
+  Department:  amazon-business
+  Job Link:    https://www.amazon.jobs/en/jobs/10599654/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[20] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)
+  Location:    Bengaluru, Karnataka, IND
+  Department:  transportation-and-logistics
+  Job Link:    https://www.amazon.jobs/en/jobs/10403907/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[21] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)
+  Location:    Hyderabad, Telangana, IND
+  Department:  transportation-and-logistics
+  Job Link:    https://www.amazon.jobs/en/jobs/10403906/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[22] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Dev Engineer I, Amazon University Talent Acquisition
+  Location:    Bengaluru, Karnataka, IND
+  Department:  studentprograms
+  Job Link:    https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[23] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer I, FinOps FP&A
+  Location:    Bengaluru, Karnataka, IND
+  Department:  finance
+  Experience:  1+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10432823/software-development-engineer-i-finops-fp-a
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[24] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility
+  Location:    Chennai, Tamil Nadu, IND
+  Department:  customer-service
+  Job Link:    https://www.amazon.jobs/en/jobs/10608198/testing-associate-accessibility-trust-privacy-accessibility-accessibility
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[25] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility
+  Location:    Chennai, Tamil Nadu, IND
+  Department:  customer-service
+  Job Link:    https://www.amazon.jobs/en/jobs/10608201/testing-associate-accessibility-trust-privacy-accessibility-accessibility
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[26] ANZ
+--------------------------------------------------------------------------------
+  Title:       Associate Technology Risk Intelligence
+  Location:    Bengaluru, IN
+  Department:  N/A
+  Job Link:    https://careers.anz.com/job/Bengaluru-Associate-Technology-Risk-Intelligence/1367544866/
+  Career Site: https://careers.anz.com
+--------------------------------------------------------------------------------
+
+[27] APPLE
+--------------------------------------------------------------------------------
+  Title:       Junior Software Development Engineer in Test, Retail Engineering - IS&T
+  Location:    India
+  Department:  N/A
+  Job Link:    https://jobs.apple.com/en-in/details/200682312-0321/junior-software-development-engineer-in-test-retail-engineering-is-t?team=SFTWR
+  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
+--------------------------------------------------------------------------------
+
+[28] APPLE
+--------------------------------------------------------------------------------
+  Title:       Junior Software Development Engineer in Test, Sales Engineering
+  Location:    India
+  Department:  N/A
+  Job Link:    https://jobs.apple.com/en-in/details/200694886-0321/junior-software-development-engineer-in-test-sales-engineering?team=SFTWR
+  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
+--------------------------------------------------------------------------------
+
+================================================================================
+💼 SECTION 3: FULL-TIME TECH ROLES (1-3 YRS) (Priority 3)
+================================================================================
+
+[29] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Applied Scientist II, Sheriff Team- Payroll tech
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10421457/applied-scientist-ii-sheriff-team-payroll-tech
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[30] AMAZON
+--------------------------------------------------------------------------------
+  Title:       BIE I , FCGT
+  Location:    Bengaluru, Karnataka, IND
+  Department:  no-business-category
+  Job Link:    https://www.amazon.jobs/en/jobs/10596280/bie-i-fcgt
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[31] AMAZON
+--------------------------------------------------------------------------------
+  Title:       BIE, Speed Benchmarking, CXBT Capability Team
+  Location:    Bengaluru, Karnataka, IND
+  Department:  cx-and-business-trends
+  Job Link:    https://www.amazon.jobs/en/jobs/10560964/bie-speed-benchmarking-cxbt-capability-team
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[32] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Analyst II, SPTO Tools, Systems and Automation
+  Location:    Hyderabad, Telangana, IND
+  Department:  selling-partner-services
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10616235/business-analyst-ii-spto-tools-systems-and-automation
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[33] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Analyst II, WW FBA, FBA Analytics
+  Location:    Bengaluru, Karnataka, IND
+  Department:  no-business-category
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10606827/business-analyst-ii-ww-fba-fba-analytics
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[34] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Analyst II, WW FBA, FBA Analytics
+  Location:    Bengaluru, Karnataka, IND
+  Department:  selling-partner-services
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10496631/business-analyst-ii-ww-fba-fba-analytics
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[35] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Analyst-Data Insights, Translation Services Operations
+  Location:    Hyderabad, Telangana, IND
+  Department:  retail
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10460778/business-analyst-data-insights-translation-services-operations
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[36] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Intel Engineer II,  IES CFX & Prime
+  Location:    Bengaluru, Karnataka, IND
+  Department:  retail
+  Job Link:    https://www.amazon.jobs/en/jobs/10438456/business-intel-engineer-ii-ies-cfx-prime
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[37] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Intelligence Consultant , AFFS Accounting Onboarding
+  Location:    Pune, Maharashtra, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10492840/business-intelligence-consultant-affs-accounting-onboarding
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[38] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Intelligence Engineer II, Compliance Shared Services (CoSS)
+  Location:    Bengaluru, Karnataka, IND
+  Department:  selling-partner-services
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10602691/business-intelligence-engineer-ii-compliance-shared-services-coss
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[39] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Intelligence Engineer, EU Prime and Marketing Analytics & Science (PRIMAS)
+  Location:    Hyderabad, Telangana, IND
+  Department:  no-business-category
+  Job Link:    https://www.amazon.jobs/en/jobs/10498991/business-intelligence-engineer-eu-prime-and-marketing-analytics-science-primas
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[40] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Intelligence Engineer, II, Amazon FinAuto - GREF Tech, Data and Analytics
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10613999/business-intelligence-engineer-ii-amazon-finauto-gref-tech-data-and-analytics
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[41] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Intelligence Engineer, ROW Supply Chain Analytics
+  Location:    Bengaluru, Karnataka, IND
+  Department:  amazon-artificial-general-intelligence
+  Job Link:    https://www.amazon.jobs/en/jobs/10573002/business-intelligence-engineer-row-supply-chain-analytics
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[42] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Capacity Intelligence Analyst, Network Strategy & Performance
+  Location:    Hyderabad, Telangana, IND
+  Department:  amazon-customer-service
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10594193/capacity-intelligence-analyst-network-strategy-performance
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[43] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Delivery Consultant - AIML, Professional Services
+  Location:    Bengaluru, Karnataka, IND
+  Department:  aws
+  Job Link:    https://www.amazon.jobs/en/jobs/10602804/delivery-consultant-aiml-professional-services
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[44] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Delivery Consultant - Databases, Professional Services
+  Location:    Bengaluru, Karnataka, IND
+  Department:  aws
+  Job Link:    https://www.amazon.jobs/en/jobs/10459524/delivery-consultant-databases-professional-services
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[45] AMAZON
+--------------------------------------------------------------------------------
+  Title:       IT Support Associate
+  Location:    Bengaluru, Karnataka, IND
+  Department:  ats
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10516562/it-support-associate
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[46] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Quality Assurance Tech 1
+  Location:    Bengaluru, Karnataka, IND
+  Department:  amazon-business
+  Job Link:    https://www.amazon.jobs/en/jobs/10595858/quality-assurance-tech-1
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[47] AMAZON
+--------------------------------------------------------------------------------
+  Title:       SAP Workflow Analyst
+  Location:    Hyderabad, Telangana, IND
+  Department:  customer-trust-and-partner-support
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10580398/sap-workflow-analyst
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[48] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Dev Engineer II, Finance Technology
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10600827/software-dev-engineer-ii-finance-technology
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[49] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Dev Engineer-II, Infra Supply Chain Automation
+  Location:    Bengaluru, Karnataka, IND
+  Department:  aws
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10533782/software-dev-engineer-ii-infra-supply-chain-automation
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[50] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer
+  Location:    Bengaluru, Karnataka, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10571791/software-development-engineer
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[51] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer
+  Location:    Bengaluru, Karnataka, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10571784/software-development-engineer
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[52] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer
+  Location:    Bengaluru, Karnataka, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10571793/software-development-engineer
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[53] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer
+  Location:    Bengaluru, Karnataka, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10571786/software-development-engineer
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[54] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, Account Compliance Tech
+  Location:    Bengaluru, Karnataka, IND
+  Department:  selling-partner-services
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10608163/software-development-engineer-ii-account-compliance-tech
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[55] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, Amazon
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10502808/software-development-engineer-ii-amazon
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[56] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, Amazon
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10403403/software-development-engineer-ii-amazon
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[57] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, Amazon FinAuto - GREF Workplace Support Tech
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10587803/software-development-engineer-ii-amazon-finauto-gref-workplace-support-tech
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[58] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, Amazon FinAuto - Travel & Events
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10580070/software-development-engineer-ii-amazon-finauto-travel-events
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[59] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, Amazon FinAuto - Travel & Events
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10580072/software-development-engineer-ii-amazon-finauto-travel-events
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[60] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, Amazon FinAuto - Travel & Events
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10580066/software-development-engineer-ii-amazon-finauto-travel-events
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[61] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, Amazon FinAuto - Travel & Events
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10565717/software-development-engineer-ii-amazon-finauto-travel-events
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[62] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, Amazon FinAuto - Travel & Events
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10565718/software-development-engineer-ii-amazon-finauto-travel-events
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[63] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, Amazon FinAuto - Travel & Events
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10565715/software-development-engineer-ii-amazon-finauto-travel-events
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[64] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, EU INTech - Prime and Marketing Tech
+  Location:    Bengaluru, Karnataka, IND
+  Department:  amazon-business
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10473117/software-development-engineer-ii-eu-intech-prime-and-marketing-tech
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[65] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, EU INTech - Prime and Marketing Tech
+  Location:    Bengaluru, Karnataka, IND
+  Department:  amazon-business
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10473120/software-development-engineer-ii-eu-intech-prime-and-marketing-tech
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[66] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, EU INTech - Prime and Marketing Tech
+  Location:    Bengaluru, Karnataka, IND
+  Department:  amazon-business
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10473118/software-development-engineer-ii-eu-intech-prime-and-marketing-tech
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[67] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, FGBS
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10411242/software-development-engineer-ii-fgbs
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[68] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, Infrastructure Supply Chain Automation, Infrastructure Supply Chain Automation
+  Location:    Bengaluru, Karnataka, IND
+  Department:  aws
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10567650/software-development-engineer-ii-infrastructure-supply-chain-automation-infrastructure-supply-chain-automation
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[69] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, Sales Abuse Prevention
+  Location:    Bengaluru, Karnataka, IND
+  Department:  selling-partner-services
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10609444/software-development-engineer-ii-sales-abuse-prevention
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[70] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, Seller Partner Services Tech
+  Location:    Bengaluru, Karnataka, IND
+  Department:  retail
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10558934/software-development-engineer-ii-seller-partner-services-tech
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[71] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, Tax Services
+  Location:    Hyderabad, Telangana, IND
+  Department:  ecp
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10541335/software-development-engineer-ii-tax-services
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[72] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, Workplace Productivity
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10564385/software-development-engineer-ii-workplace-productivity
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[73] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer, ASA
+  Location:    Bengaluru, Karnataka, IND
+  Department:  retail
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10606051/software-development-engineer-asa
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[74] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer, Amazon Business India
+  Location:    Bengaluru, Karnataka, IND
+  Department:  retail
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10605712/software-development-engineer-amazon-business-india
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[75] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer, Finance Technology
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10615646/software-development-engineer-finance-technology
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[76] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer, Finance Technology
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10585542/software-development-engineer-finance-technology
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[77] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer, Finance Technology
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10583673/software-development-engineer-finance-technology
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[78] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer, Finance Technology, FinTech TAX
+  Location:    Bengaluru, Karnataka, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10612911/software-development-engineer-finance-technology-fintech-tax
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[79] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer, IN Amazon Business
+  Location:    Bengaluru, Karnataka, IND
+  Department:  retail
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10603992/software-development-engineer-in-amazon-business
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[80] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer, RBS Tech
+  Location:    Bengaluru, Karnataka, IND
+  Department:  retail
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10590907/software-development-engineer-rbs-tech
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[81] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer, RBS Tech
+  Location:    Bengaluru, Karnataka, IND
+  Department:  retail
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10590909/software-development-engineer-rbs-tech
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[82] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer, Tax Engine Services
+  Location:    Bengaluru, Karnataka, IND
+  Department:  ecp
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10557759/software-development-engineer-tax-engine-services
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[83] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Technical Care Associate, AMZ Leo Global Business OPs
+  Location:    Hyderabad, Telangana, IND
+  Department:  alexa-and-amazon-devices
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10610095/technical-care-associate-amz-leo-global-business-ops
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[84] ANZ
+--------------------------------------------------------------------------------
+  Title:       Risk Modelling Validation & Insights Specialist
+  Location:    Bengaluru, IN
+  Department:  N/A
+  Job Link:    https://careers.anz.com/job/Bengaluru-Risk-Modelling-Validation-&-Insights-Specialist/1370766666/
+  Career Site: https://careers.anz.com
+--------------------------------------------------------------------------------
+
+[85] APPLE
+--------------------------------------------------------------------------------
+  Title:       Analytics Engineer — Supply Chain (Business Process Re-engineering)
+  Location:    India
+  Department:  N/A
+  Job Link:    https://jobs.apple.com/en-in/details/200671360-1052/analytics-engineer-supply-chain-business-process-re-engineering?team=OPMFG
+  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
+--------------------------------------------------------------------------------
+
+[86] APPLE
+--------------------------------------------------------------------------------
+  Title:       Business system Analyst - SAP HCM Payroll Processing
+  Location:    India
+  Department:  N/A
+  Job Link:    https://jobs.apple.com/en-in/details/200692836-0321/business-system-analyst-sap-hcm-payroll-processing?team=CORSV
+  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
+--------------------------------------------------------------------------------
+
+[87] APPLE
+--------------------------------------------------------------------------------
+  Title:       Platform Specialist
+  Location:    India
+  Department:  N/A
+  Job Link:    https://jobs.apple.com/en-in/details/200689688-0321/platform-specialist?team=SLDEV
+  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
+--------------------------------------------------------------------------------
+
+[88] APPLE
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer in Test, Retail CS&E
+  Location:    India
+  Department:  N/A
+  Job Link:    https://jobs.apple.com/en-in/details/200686533-0321/software-development-engineer-in-test-retail-cs-e?team=SFTWR
+  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
+--------------------------------------------------------------------------------
+
+[89] APPLE
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer in Test, Retail Engineering
+  Location:    India
+  Department:  N/A
+  Job Link:    https://jobs.apple.com/en-in/details/200686536-1052/software-development-engineer-in-test-retail-engineering?team=SFTWR
+  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
+--------------------------------------------------------------------------------
+
+[90] APPLE
+--------------------------------------------------------------------------------
+  Title:       Software Engineer - Content Management Systems
+  Location:    India
+  Department:  N/A
+  Job Link:    https://jobs.apple.com/en-in/details/200684126-0321/software-engineer-content-management-systems?team=SFTWR
+  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
+--------------------------------------------------------------------------------
+
+[91] APPLE
+--------------------------------------------------------------------------------
+  Title:       Software Engineer - Digital Asset Management
+  Location:    India
+  Department:  N/A
+  Job Link:    https://jobs.apple.com/en-in/details/200686075-0321/software-engineer-digital-asset-management?team=SFTWR
+  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
+--------------------------------------------------------------------------------
+
+[92] APPLE
+--------------------------------------------------------------------------------
+  Title:       Tableau Developer Analyst, Retail Customer Care
+  Location:    India
+  Department:  N/A
+  Job Link:    https://jobs.apple.com/en-in/details/200683195-1052/tableau-developer-analyst-retail-customer-care?team=CORSV
+  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
+--------------------------------------------------------------------------------
+
+[93] ERICSSON
+--------------------------------------------------------------------------------
+  Title:       Domain Support Specialist-RAN
+  Location:    Noida,Uttar Pradesh,India
+  Department:  82 Service Delivery
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777642927
+  Career Site: https://jobs.ericsson.com/careers
+--------------------------------------------------------------------------------
+
+[94] ERICSSON
+--------------------------------------------------------------------------------
+  Title:       Identity & Access Management Specialist
+  Location:    Noida,Uttar Pradesh,India
+  Department:  89 IT
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777637389
+  Career Site: https://jobs.ericsson.com/careers
+--------------------------------------------------------------------------------
+
+[95] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Business Consulting Risk - TMT - CNS - RISK - DIGITAL RISK - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-TMT-CNS-RISK-DIGITAL-RISK-Mumbai-MH-400028/1442750133/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[96] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Business Consulting Risk - TMT - CNS - Risk - Digital Risk - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Digital-Risk-Mumbai-MH-400028/1461548533/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[97] LG
+--------------------------------------------------------------------------------
+  Title:       React JS_MS
+  Location:    Bengaluru, India
+  Department:  RD
+  Job Link:    https://globalcareers.lge.com/jobs/a6a72d1608aeed
+  Career Site: https://globalcareers.lge.com
+--------------------------------------------------------------------------------
+
+[98] MATHWORKS
+--------------------------------------------------------------------------------
+  Title:       Information Security Analyst - Exposure Management
+  Location:    Hyderabad, Telangana, India
+  Department:  N/A
+  Job Link:    https://in.linkedin.com/jobs/view/information-security-analyst-exposure-management-at-mathworks-4470562361
+  Career Site: https://in.mathworks.com/company/jobs/opportunities/search
+--------------------------------------------------------------------------------
+
+[99] MICROSOFT
+--------------------------------------------------------------------------------
+  Title:       Account Technology Strategist - BFSI
+  Location:    India, Maharashtra, Mumbai
+  Department:  Account Technology
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557023892
+  Career Site: https://careers.microsoft.com
+--------------------------------------------------------------------------------
+
+[100] MICROSOFT
+--------------------------------------------------------------------------------
+  Title:       Azure Infra Consultant
+  Location:    India, Karnataka, Bangalore; India, Maharashtra, Mumbai; India, Uttar Pradesh, Noida
+  Department:  Technology Consulting
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393556875245
+  Career Site: https://careers.microsoft.com
+--------------------------------------------------------------------------------
+
+[101] MICROSOFT
+--------------------------------------------------------------------------------
+  Title:       Digital Solution  Specialists
+  Location:    India, Karnataka, Bangalore
+  Department:  Digital Solution Area Specialists
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557051042
+  Career Site: https://careers.microsoft.com
+--------------------------------------------------------------------------------
+
+[102] MICROSOFT
+--------------------------------------------------------------------------------
+  Title:       Technical Support Advisory
+  Location:    India, Maharashtra, Pune
+  Department:  Technical Support Advisory
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557053439
+  Career Site: https://careers.microsoft.com
+--------------------------------------------------------------------------------
+
+[103] MICROSOFT
+--------------------------------------------------------------------------------
+  Title:       Technical Support Advisory
+  Location:    India, Maharashtra, Pune
+  Department:  Technical Support Advisory
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557074634
+  Career Site: https://careers.microsoft.com
+--------------------------------------------------------------------------------
+
+[104] NIELSENIQ
+--------------------------------------------------------------------------------
+  Title:       Data Processing Specialist (Quantum and SPSS)
+  Location:    Gurgaon, in
+  Department:  N/A
+  Job Link:    https://jobs.smartrecruiters.com/NielsenIQ/744000164229998
+  Career Site: https://jobs.smartrecruiters.com/NielsenIQ
+--------------------------------------------------------------------------------
+
+[105] ORACLE
+--------------------------------------------------------------------------------
+  Title:       Technical Engagement Consultant
+  Location:    BENGALURU, KARNATAKA, India
+  Department:  N/A
+  Experience:  3+ years (from description)
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/351830
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+--------------------------------------------------------------------------------
+
+[106] ORACLE
+--------------------------------------------------------------------------------
+  Title:       Technical Engagement Consultant
+  Location:    BENGALURU, KARNATAKA, India
+  Department:  N/A
+  Experience:  3+ years (from description)
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/351846
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+--------------------------------------------------------------------------------
+
+[107] QUALCOMM
+--------------------------------------------------------------------------------
+  Title:       Data Management Analyst (EMEA Time Zone)
+  Location:    Bangalore, India
+  Department:  HR Management Systems
+  Job Link:    https://careers.qualcomm.com/careers/job/446721594560
+  Career Site: https://careers.qualcomm.com
+--------------------------------------------------------------------------------
+
+[108] QUALCOMM
+--------------------------------------------------------------------------------
+  Title:       SDET - Software Development Engineer in Test
+  Location:    Hyderabad, Telangāna, India
+  Department:  Software Applications Engineering
+  Job Link:    https://careers.qualcomm.com/careers/job/446722208738
+  Career Site: https://careers.qualcomm.com
+--------------------------------------------------------------------------------
+
+[109] SAP
+--------------------------------------------------------------------------------
+  Title:       Application Engineering Specialist
+  Location:    Bangalore, India
+  Department:  Accounting/Auditing
+  Job Link:    https://jobs.sap.com/en/jobs/744000163653490/application-engineering-specialist/
+  Career Site: https://jobs.sap.com/en/jobs/?country=India
+--------------------------------------------------------------------------------
+
+[110] SAP
+--------------------------------------------------------------------------------
+  Title:       Platform Engineering Specialist
+  Location:    Bangalore, India
+  Department:  Accounting/Auditing
+  Job Link:    https://jobs.sap.com/en/jobs/744000163809521/platform-engineering-specialist/
+  Career Site: https://jobs.sap.com/en/jobs/?country=India
+--------------------------------------------------------------------------------
+
+[111] VISA
+--------------------------------------------------------------------------------
+  Title:       Operations Specialist, Visa Consulting & Analytics (VCA)
+  Location:    IN - Bengaluru, India
+  Department:  N/A
+  Job Link:    https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Operations-Specialist--Visa-Consulting---Analytics--VCA-_REF090101W
+  Career Site: https://www.visa.com/careers
+--------------------------------------------------------------------------------
+
+[112] WALMART
+--------------------------------------------------------------------------------
+  Title:       ANALYST II, TECHNOLOGY OPERATIONS
+  Location:    IN KA BANGALORE Home Office Building 11
+  Department:  N/A
+  Experience:  3+ years (from description)
+  Job Link:    https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/ANALYST-II--TECHNOLOGY-OPERATIONS_R-2640812
+  Career Site: https://careers.walmart.com
+--------------------------------------------------------------------------------
+
+[113] WALMART
+--------------------------------------------------------------------------------
+  Title:       SYSTEMS ADMINISTRATOR, TECHNOLOGY SERVICES
+  Location:    IN TN CHENNAI Home Office Capita Land
+  Department:  N/A
+  Experience:  2+ years (from description)
+  Job Link:    https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/SYSTEMS-ADMINISTRATOR--TECHNOLOGY-SERVICES_R-2694458
+  Career Site: https://careers.walmart.com
+--------------------------------------------------------------------------------
+
+================================================================================
+SOURCE HEALTH (this run)
+================================================================================
+  Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
+  Amazon               OK              1964   1572    426    80    42   24.5
+  ANZ                  OK                31     31      3     2     0    0.7
+  Apple                OK               192    192     87    10     0  118.8
+  Carl Zeiss           OK               129    100     12     0     9   29.1
+  Cisco                OK               339    322     88     0    43   89.2
+  Ericsson             OK               112    112     41     2     0   12.8
+  EY                   OK               250    177      6     2     0   69.9
+  FourKites            OK                11      5      0     0     0    0.5
+  GlobalFoundries      OK                81     74      6     0     6   24.9
+  Honda                OK (0)             0      0      0     0     0   35.7
+  IBM                  OK                 6      5      1     0     0    0.8
+  LG                   OK                22     22      5     1     0    9.1
+  LinkedIn             OK                45     45      0     0     0    9.9
+  Marvell              OK                52     45      5     0     4    8.8
+  Mathworks            OK                25     25      6     1     0   22.4
+  Microsoft            OK               190    190     37     5     0  202.7
+  NielsenIQ            OK                84      9      1     1     0    0.6
+  Nvidia               OK               228    220     15     0     8   59.3
+  Oracle               OK               387    306     25     2     4   14.7
+  Pimic AI             OK                 4      3      1     0     0    1.9
+  Qualcomm             OK               555    553     56     2     0  139.5
+  Samsung              OK                29     29      0     0     0    4.7
+  SAP                  OK                77     77     13     2     0   16.4
+  Texas Instruments    OK               125    125     40     0    10    3.1
+  Visa                 OK                93     92      6     1     1   12.6
+  Walmart              OK               188    186      4     2     0   20.6
+  Western Digital      OK                 3      3      1     0     0    0.4
+
+  Fetched = postings returned by the source, InLoc = in your target cities,
+  Match = passed role filters, New = not seen before, >Exp = new but the full
+  description asks for more years than max_years_experience_allowed.

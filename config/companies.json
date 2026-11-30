@@ -1,0 +1,244 @@
+{
+  "_readme": "One entry per company. ats_type picks the fetcher in scripts/fetchers.py; ats_identifier + optional ats_options are passed to it. india_locations is the city filter (word match against the posting's location; 'India' matches any India location). confidence: 'confirmed' = verified fetch method, 'fallback_source' = not the company's own careers site (see note). Set \"enabled\": false to pause a company.",
+  "companies": [
+    {
+      "name": "Microsoft",
+      "careers_url": "https://careers.microsoft.com",
+      "ats_type": "eightfold",
+      "ats_identifier": "microsoft",
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "Hyderabad", "Noida", "India"]
+    },
+    {
+      "name": "SAP",
+      "careers_url": "https://jobs.sap.com/en/jobs/?country=India",
+      "ats_type": "sap",
+      "ats_identifier": "sap",
+      "ats_options": {"country": "India", "legacy_base_url": "https://careers.sap.com"},
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "Gurgaon", "Gurugram", "Mumbai", "India"],
+      "note": "SAP is migrating to a new SmartRecruiters-backed jobs.sap.com; some roles are still on the old careers.sap.com (SuccessFactors). Both are fetched."
+    },
+    {
+      "name": "Cisco",
+      "careers_url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers",
+      "ats_type": "workday",
+      "ats_identifier": "cisco.wd5.myworkdayjobs.com/Cisco_Careers",
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "Pune"]
+    },
+    {
+      "name": "Walmart",
+      "careers_url": "https://careers.walmart.com",
+      "ats_type": "workday",
+      "ats_identifier": "walmart.wd504.myworkdayjobs.com/WalmartExternal",
+      "ats_options": {"fallback_search_terms": ["Bangalore", "Bengaluru", "Chennai"]},
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "Chennai", "India"]
+    },
+    {
+      "name": "Qualcomm",
+      "careers_url": "https://careers.qualcomm.com",
+      "ats_type": "eightfold",
+      "ats_identifier": "qualcomm",
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "Hyderabad", "Noida", "Delhi", "Chennai"]
+    },
+    {
+      "name": "Apple",
+      "careers_url": "https://jobs.apple.com/en-in/search?location=india-INDC",
+      "ats_type": "apple_playwright",
+      "ats_identifier": "jobs.apple.com",
+      "ats_options": {"max_pages": 15},
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "Hyderabad", "India"],
+      "exclude_title_regex": "^IN-",
+      "note": "No public API; rendered with headless Playwright, page by page. Titles starting 'IN-' are Apple Store retail roles and are skipped."
+    },
+    {
+      "name": "LinkedIn",
+      "careers_url": "https://careers.linkedin.com",
+      "ats_type": "linkedin_guest",
+      "ats_identifier": "1337",
+      "ats_options": {"company_id": "1337", "keywords": "LinkedIn", "max_results": 100},
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "Mumbai", "India"]
+    },
+    {
+      "name": "Amazon",
+      "careers_url": "https://www.amazon.jobs/en/search?country=IND",
+      "ats_type": "amazon_custom",
+      "ats_identifier": "amazon.jobs",
+      "ats_options": {"country": "IND", "max_results": 2500},
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "Hyderabad", "Noida", "Delhi", "Chennai", "Pune"]
+    },
+    {
+      "name": "GlobalFoundries",
+      "careers_url": "https://globalfoundries.wd1.myworkdayjobs.com/External",
+      "ats_type": "workday",
+      "ats_identifier": "globalfoundries.wd1.myworkdayjobs.com/External",
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru"]
+    },
+    {
+      "name": "Texas Instruments",
+      "careers_url": "https://careers.ti.com/en/sites/CX/requisitions",
+      "ats_type": "oracle_orc",
+      "ats_identifier": "edbz.fa.us2.oraclecloud.com/CX",
+      "ats_options": {"country": "India", "job_url": "https://careers.ti.com/en/sites/CX/job/{id}"},
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "India"],
+      "note": "careers.ti.com is Oracle Recruiting Cloud; its public REST API is used directly (no browser needed)."
+    },
+    {
+      "name": "IBM",
+      "careers_url": "https://www.ibm.com/careers/search?field_keyword_05[0]=India",
+      "ats_type": "ibm",
+      "ats_identifier": "careers.ibm.com",
+      "ats_options": {"country": "India", "levels": ["Entry Level", "Internship"]},
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "Hyderabad", "Pune", "Kochi", "India"],
+      "note": "IBM's public search API (www-api.ibm.com/search/api/v2). Limited to IBM's own 'Entry Level' and 'Internship' levels: almost every other India role is 'Professional' (~3,600) and IBM's job pages can't be read to check years. Remove 'levels' to see all."
+    },
+    {
+      "name": "Mathworks",
+      "careers_url": "https://in.mathworks.com/company/jobs/opportunities/search",
+      "ats_type": "linkedin_guest",
+      "ats_identifier": null,
+      "ats_options": {"company_name": "MathWorks", "keywords": "MathWorks", "max_results": 150},
+      "confidence": "fallback_source",
+      "india_locations": ["Bangalore", "Bengaluru", "Hyderabad"],
+      "note": "mathworks.com blocks all automated access (Akamai 403 even for robots.txt), so this reads MathWorks' own job posts on LinkedIn. Check the official site for the EDG fresher program."
+    },
+    {
+      "name": "Marvell",
+      "careers_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
+      "ats_type": "workday",
+      "ats_identifier": "marvell.wd1.myworkdayjobs.com/MarvellCareers",
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "Noida", "Pune"]
+    },
+    {
+      "name": "Honda",
+      "careers_url": "https://www.hondacarindia.com/careers",
+      "ats_type": "honda_india",
+      "ats_identifier": null,
+      "confidence": "confirmed",
+      "india_locations": ["Delhi", "New Delhi", "Noida", "Greater Noida", "Gurgaon", "Gurugram", "Manesar", "India"],
+      "note": "Covers Honda Cars India (hondacarindia.com JSON feed) and Honda Motorcycle & Scooter India (TurboHire page, watched for openings). Both had 0 openings on 2026-11-28."
+    },
+    {
+      "name": "Nvidia",
+      "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+      "ats_type": "workday",
+      "ats_identifier": "nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "Hyderabad", "Pune", "Delhi"]
+    },
+    {
+      "name": "Ericsson",
+      "careers_url": "https://jobs.ericsson.com/careers",
+      "ats_type": "eightfold",
+      "ats_identifier": "ericsson",
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "Noida", "Gurgaon", "Gurugram", "India"]
+    },
+    {
+      "name": "LG",
+      "careers_url": "https://globalcareers.lge.com",
+      "ats_type": "lg_custom",
+      "ats_identifier": "globalcareers.lge.com",
+      "confidence": "confirmed",
+      "india_locations": ["Noida", "Delhi", "Bangalore", "Bengaluru", "India"]
+    },
+    {
+      "name": "FourKites",
+      "careers_url": "https://job-boards.greenhouse.io/fourkites",
+      "ats_type": "greenhouse",
+      "ats_identifier": "fourkites",
+      "confidence": "confirmed",
+      "india_locations": ["Chennai", "Bangalore", "Bengaluru"]
+    },
+    {
+      "name": "Samsung",
+      "careers_url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers?Location_Country=c4f78be1a8f14da0ab49ce1162348a5e",
+      "ats_type": "workday",
+      "ats_identifier": "sec.wd3.myworkdayjobs.com/Samsung_Careers",
+      "confidence": "confirmed",
+      "india_locations": ["Delhi", "New Delhi", "Noida", "Bangalore", "Bengaluru"],
+      "note": "Samsung's global Workday board (linked from samsung.com/in careers and research.samsung.com/sri-b). Covers SRI-Bangalore, SRI-Noida, SRI-Delhi and Samsung Semiconductor India; limited to Delhi/Noida/Bengaluru as requested."
+    },
+    {
+      "name": "Oracle",
+      "careers_url": "https://careers.oracle.com/en/sites/jobsearch/jobs?location=India",
+      "ats_type": "oracle_orc",
+      "ats_identifier": "eeho.fa.us2.oraclecloud.com/CX_45001",
+      "ats_options": {"country": "India", "job_url": "https://careers.oracle.com/en/sites/jobsearch/job/{id}"},
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "Hyderabad", "Noida", "Gurgaon", "Gurugram", "Delhi"]
+    },
+    {
+      "name": "Visa",
+      "careers_url": "https://www.visa.com/careers",
+      "ats_type": "workday",
+      "ats_identifier": "visa.wd5.myworkdayjobs.com/Visa",
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "India"]
+    },
+    {
+      "name": "Western Digital",
+      "careers_url": "https://jobs.smartrecruiters.com/WesternDigital",
+      "ats_type": "smartrecruiters",
+      "ats_identifier": "WesternDigital",
+      "ats_options": {"country": "in"},
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru"]
+    },
+    {
+      "name": "Pimic AI",
+      "careers_url": "https://www.pimic.ai/careers",
+      "ats_type": "squarespace_careers",
+      "ats_identifier": "https://www.pimic.ai/careers",
+      "confidence": "confirmed",
+      "india_locations": ["India", "Bangalore", "Bengaluru", "Hyderabad"],
+      "note": "PIMIC - processing-in-memory edge-AI chip startup (Cupertino). Lists roles on its own Squarespace site; several are 'India or USA (remote)'."
+    },
+    {
+      "name": "NielsenIQ",
+      "careers_url": "https://jobs.smartrecruiters.com/NielsenIQ",
+      "ats_type": "smartrecruiters",
+      "ats_identifier": "NielsenIQ",
+      "ats_options": {"country": "in"},
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "Noida", "Gurgaon"]
+    },
+    {
+      "name": "EY",
+      "careers_url": "https://careers.ey.com/ey/search/?locationsearch=India",
+      "ats_type": "successfactors",
+      "ats_identifier": "ey",
+      "ats_options": {"base_url": "https://careers.ey.com/ey", "location_search": "India", "max_results": 250, "sort_newest": true},
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "Noida", "Gurgaon", "Delhi", "Hyderabad", "Chennai", "Mumbai", "India"],
+      "note": "EY has 3,000+ India postings and the site is slow (~25s/page), so only the newest 250 are read each run."
+    },
+    {
+      "name": "ANZ",
+      "careers_url": "https://careers.anz.com",
+      "ats_type": "successfactors",
+      "ats_identifier": "anz",
+      "ats_options": {"base_url": "https://careers.anz.com", "location_search": "India", "max_results": 300},
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "India"]
+    },
+    {
+      "name": "Carl Zeiss",
+      "careers_url": "https://www.zeiss.com/career",
+      "ats_type": "workday",
+      "ats_identifier": "zeissgroup.wd3.myworkdayjobs.com/External",
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "India"]
+    }
+  ]
+}

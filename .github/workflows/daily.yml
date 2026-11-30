@@ -1,0 +1,53 @@
+name: Daily job check
+
+on:
+  schedule:
+    # 08:00 and 18:00 IST (02:30 and 12:30 UTC)
+    - cron: "30 2 * * *"
+    - cron: "30 12 * * *"
+  workflow_dispatch: {}   # "Run workflow" button - works from the GitHub mobile app
+
+# Never let a manual run and a scheduled run overlap (they'd fight over data/).
+concurrency:
+  group: job-monitor
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Install Playwright Browsers
+        run: python -m playwright install --with-deps chromium
+
+      - name: Run monitor
+        env:
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+        run: python scripts/main.py
+
+      - name: Show report on the run page
+        if: always()
+        run: |
+          if [ -f data/latest_job_postings.md ]; then cat data/latest_job_postings.md >> "$GITHUB_STEP_SUMMARY"; fi
+
+      - name: Commit updated state and reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/seen_postings.json data/fetch_health.json data/experience_cache.json \
+                  data/latest_job_postings.txt data/latest_job_postings.html data/latest_job_postings.md
+          git diff --staged --quiet && exit 0
+          git commit -m "Update seen postings and latest job report [skip ci]"
+          git pull --rebase --autostash
+          git push
