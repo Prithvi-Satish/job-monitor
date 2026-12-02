@@ -1,0 +1,30 @@
+# ==========================================================================
+#  ADD COMPANIES TO MONITOR - one per line:
+#
+#      Company name | careers page link | cities (optional)
+#
+#  Examples:
+#      Honeywell | https://careers.honeywell.com
+#      Adobe     | https://adobe.wd5.myworkdayjobs.com/external_experienced
+#      Razorpay  | https://jobs.lever.co/razorpay | Bangalore, Bengaluru
+#      Postman                       (name only: tries Greenhouse / Lever /
+#                                     Ashby / SmartRecruiters boards)
+#
+#  The next run works out which careers system the link uses (Workday,
+#  Oracle, Greenhouse, Lever, SmartRecruiters, Ashby, Eightfold,
+#  SuccessFactors), tests it, adds the company to companies.json and starts
+#  monitoring it. You get a notification either way, and the report's
+#  "Source health" table shows NEEDS SETUP + the reason if it couldn't.
+#  Tip: if a link doesn't work, try the link of the company's job-SEARCH
+#  page (the page that lists the jobs), not its careers home page.
+#
+#  Cities default to: Bangalore/Bengaluru, Hyderabad, Pune, Chennai, Mumbai,
+#  Noida, Greater Noida, Delhi/New Delhi, Gurgaon/Gurugram.
+#  Write "India" as the city to accept anywhere in India.
+#
+#  Lines starting with # are ignored. Leaving a line here after it's been
+#  added is fine. To stop monitoring a company, set "enabled": false for it
+#  in companies.json.
+# ==========================================================================
+
+Honeywell | https://careers.honeywell.com

@@ -86,7 +86,10 @@
       "careers_url": "https://careers.ti.com/en/sites/CX/requisitions",
       "ats_type": "oracle_orc",
       "ats_identifier": "edbz.fa.us2.oraclecloud.com/CX",
-      "ats_options": {"country": "India", "job_url": "https://careers.ti.com/en/sites/CX/job/{id}"},
+      "ats_options": {
+        "country": "India",
+        "job_url": "https://careers.ti.com/en/sites/CX/job/{id}"
+      },
       "confidence": "confirmed",
       "india_locations": ["Bangalore", "Bengaluru", "India"],
       "note": "careers.ti.com is Oracle Recruiting Cloud; its public REST API is used directly (no browser needed)."
@@ -174,7 +177,10 @@
       "careers_url": "https://careers.oracle.com/en/sites/jobsearch/jobs?location=India",
       "ats_type": "oracle_orc",
       "ats_identifier": "eeho.fa.us2.oraclecloud.com/CX_45001",
-      "ats_options": {"country": "India", "job_url": "https://careers.oracle.com/en/sites/jobsearch/job/{id}"},
+      "ats_options": {
+        "country": "India",
+        "job_url": "https://careers.oracle.com/en/sites/jobsearch/job/{id}"
+      },
       "confidence": "confirmed",
       "india_locations": ["Bangalore", "Bengaluru", "Hyderabad", "Noida", "Gurgaon", "Gurugram", "Delhi"]
     },
@@ -239,6 +245,19 @@
       "ats_identifier": "zeissgroup.wd3.myworkdayjobs.com/External",
       "confidence": "confirmed",
       "india_locations": ["Bangalore", "Bengaluru", "India"]
+    },
+    {
+      "name": "Honeywell",
+      "careers_url": "https://careers.honeywell.com",
+      "ats_type": "oracle_orc",
+      "ats_identifier": "ibqbjb.fa.ocs.oraclecloud.com/Honeywell",
+      "ats_options": {
+        "country": "India",
+        "job_url": "https://careers.honeywell.com/en/sites/Honeywell/job/{id}"
+      },
+      "confidence": "confirmed",
+      "india_locations": ["Bangalore", "Bengaluru", "Hyderabad", "Pune", "Chennai", "Mumbai", "Noida", "Greater Noida", "Delhi", "New Delhi", "Gurgaon", "Gurugram"],
+      "note": "Added from add_companies.txt on 2026-12-02 (auto-detected oracle_orc, 270 postings at setup)."
     }
   ]
 }

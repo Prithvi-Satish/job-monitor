@@ -30,9 +30,10 @@ if hasattr(sys.stderr, "reconfigure"):
 
 sys.path.insert(0, str(Path(__file__).parent))
 
-from fetchers import ENRICHERS, FETCHERS, PLAYWRIGHT_TYPES, PlatformMaintenance, _session
+from fetchers import ENRICHERS, FETCHERS, PLAYWRIGHT_TYPES, PlatformMaintenance, _session, out_of_time, set_deadline
 from filters import _CFG, classify_job_tier, matches, parse_min_years, required_years
 import notify
+import add_companies
 
 ROOT = Path(__file__).parent.parent
 COMPANIES_PATH = ROOT / "config" / "companies.json"
@@ -154,7 +155,7 @@ def run_company(company: dict, seen: set, exp_cache: dict) -> dict:
                 years = exp_cache[key]
             else:
                 text = p.get("_experience_text")
-                if text is None and enricher and p.get("_detail_url"):
+                if text is None and enricher and p.get("_detail_url") and not out_of_time():
                     try:
                         text = enricher(p, sess)
                     except Exception:
@@ -209,6 +210,10 @@ def update_health(health: dict, results: list) -> list:
             if h["consecutive_failures"] == FAILURE_ALERT_THRESHOLD:
                 what = "returned incomplete results" if r["status"] == "partial" else "failed"
                 alerts.append(f"⚠️ {r['name']} has {what} {FAILURE_ALERT_THRESHOLD} runs in a row: {r['error']}")
+        elif r["status"] == "needs_setup":
+            if h.get("last_error") != r["error"]:  # tell once, not every run
+                alerts.append(f"⚠️ Couldn't add {r['name']} from add_companies.txt: {r['error']}")
+            h["last_error"] = r["error"]
         else:
             h["last_error"] = r["error"]
     return alerts
@@ -218,7 +223,7 @@ def health_lines(results: list) -> list:
     lines = ["=" * 80, "SOURCE HEALTH (this run)", "=" * 80,
              f"  {'Company':<20} {'Status':<12} {'Fetched':>7} {'InLoc':>6} {'Match':>6} {'New':>5} {'>Exp':>5} {'Secs':>6}"]
     for r in sorted(results, key=lambda r: (r["status"] != "ok", r["name"].lower())):
-        status = r["status"].upper()
+        status = r["status"].upper().replace("_", " ")
         if r["status"] == "ok" and r["raw"] == 0:
             status = "OK (0)"
         lines.append(f"  {r['name']:<20} {status:<12} {r['raw']:>7} {r['in_location']:>6} {r['matched']:>6} "
@@ -433,7 +438,7 @@ def save_postings_to_md(postings: list, output_path: Path, results: list = None,
         lines += ["<details><summary>Source health (this run)</summary>", "",
                   "| Company | Status | Fetched | In cities | Matched | New |", "|---|---|---:|---:|---:|---:|"]
         for r in sorted(results, key=lambda r: (r["status"] != "ok", r["name"].lower())):
-            status = r["status"].upper() + (f" — {cell(r['error'], 120)}" if r.get("error") else "")
+            status = r["status"].upper().replace("_", " ") + (f" — {cell(r['error'], 120)}" if r.get("error") else "")
             lines.append(f"| {r['name']} | {status} | {r['raw']} | {r['in_location']} | {r['matched']} | {len(r['new'])} |")
         lines += ["", "</details>", ""]
     output_path.parent.mkdir(parents=True, exist_ok=True)
@@ -463,7 +468,7 @@ def save_postings_to_html(postings: list, output_path: Path, results: list = Non
         for r in sorted(results, key=lambda r: (r["status"] != "ok", r["name"].lower())):
             cls = "" if r["status"] == "ok" else ' class="bad"'
             err = f" - {html_lib.escape(r['error'])}" if r.get("error") else ""
-            trs.append(f"<tr><td>{html_lib.escape(r['name'])}</td><td class=\"st\"{cls}>{r['status'].upper()}{err}</td>"
+            trs.append(f"<tr><td>{html_lib.escape(r['name'])}</td><td class=\"st\"{cls}>{r['status'].upper().replace('_', ' ')}{err}</td>"
                        f"<td>{r['raw']}</td><td>{r['in_location']}</td><td>{r['matched']}</td>"
                        f"<td>{len(r['new'])}</td><td>{r['too_experienced']}</td></tr>")
         health = ("<details><summary>Source health (this run)</summary><table><tr><th>Company</th><th>Status</th>"
@@ -486,6 +491,8 @@ def main():
     parser.add_argument("--tech-only", action="store_true", help="Enforce tech category filtering")
     parser.add_argument("--all", action="store_true", help="Show all job listings (disable experience and tech filtering)")
     parser.add_argument("--workers", type=int, default=8, help="Companies fetched in parallel (default 8)")
+    parser.add_argument("--time-budget", type=float, default=25,
+                        help="Minutes before slow sources are cut short so the run can finish and save (default 25)")
     parser.add_argument("--output", help="Custom text file path to write formatted postings", default=str(DEFAULT_REPORT_PATH))
     args = parser.parse_args()
 
@@ -497,10 +504,19 @@ def main():
         _CFG.update(require_entry_level=False, require_tech_role=False, exclude_hardware=False,
                     exclude_senior_management=False, max_years_experience_allowed=99)
 
+    set_deadline(args.time_budget * 60)
     config = json.loads(COMPANIES_PATH.read_text(encoding="utf-8"))
     seen = load_seen()
     exp_cache = _load_json(EXPERIENCE_CACHE_PATH, {})
     health = _load_json(HEALTH_PATH, {})
+
+    # New lines in config/add_companies.txt -> detect their careers system and
+    # add them to companies.json before fetching (saved only on real runs).
+    added, setup_problems = add_companies.process(config, save=not (args.dry_run or args.test_fetch), log=log)
+    setup_rows = [{"name": n, "status": "needs_setup", "error": reason, "raw": 0, "in_location": 0, "matched": 0,
+                   "new": [], "current": [], "too_experienced": 0, "seconds": 0.0, "cache": {}}
+                  for n, reason in setup_problems
+                  if not args.test_fetch or n.lower() == args.test_fetch.lower()]
 
     companies, skipped = [], []
     for company in config["companies"]:
@@ -513,7 +529,10 @@ def main():
         companies.append(company)
 
     if args.test_fetch and not companies and not skipped:
-        print(f"No company named '{args.test_fetch}' in {COMPANIES_PATH}")
+        if setup_rows:
+            print("\n".join(health_lines(setup_rows)))
+        else:
+            print(f"No company named '{args.test_fetch}' in {COMPANIES_PATH} or config/add_companies.txt")
         return
 
     def job(company):
@@ -534,6 +553,7 @@ def main():
 
     order = {c["name"]: i for i, c in enumerate(config["companies"])}
     results.sort(key=lambda r: order.get(r["name"], 999))
+    results.extend(setup_rows)
 
     all_new = [p for r in results for p in r["new"]]
     for p in all_new:
@@ -562,7 +582,9 @@ def main():
         for r in results:
             new_cache.update(r["cache"])
         _save_json(EXPERIENCE_CACHE_PATH, new_cache)
-        alerts = update_health(health, results)
+        alerts = [f"➕ Now monitoring {n} (from add_companies.txt): {ats}, {cnt} postings found."
+                  for n, ats, cnt in added]
+        alerts += update_health(health, results)
         _save_json(HEALTH_PATH, health)
         if all_new or alerts:
             notify.send(all_new, alerts=alerts)

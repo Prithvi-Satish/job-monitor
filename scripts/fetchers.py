@@ -73,20 +73,47 @@ def _partial(postings: list, reason: str) -> list:
     return out
 
 
-class _Throttle:
-    """Spaces out requests to one platform across *all* threads and backs off
-    together on HTTP 429. Workday rate-limits shared cloud IPs (GitHub
-    Actions) hard when 8 boards are paged in parallel."""
+# ---- run time budget ------------------------------------------------------
+# main.py sets a deadline so a run always finishes and saves its results
+# (GitHub Actions kills a job at its timeout and then nothing gets committed).
+_DEADLINE = None
 
-    def __init__(self, min_interval: float, max_tries: int = 6):
+
+def set_deadline(seconds_from_now: float):
+    global _DEADLINE
+    _DEADLINE = time.monotonic() + seconds_from_now
+
+
+def out_of_time() -> bool:
+    return _DEADLINE is not None and time.monotonic() >= _DEADLINE
+
+
+class RateLimited(FetchError):
+    pass
+
+
+class _Throttle:
+    """Spaces out requests to one platform across *all* threads, backs off
+    together on HTTP 429, and - if the platform keeps refusing - trips a
+    breaker so the rest of the run fails fast instead of crawling. (Workday
+    rate-limits GitHub's shared servers; long back-offs pushed runs past
+    GitHub's 45-minute timeout.)"""
+
+    def __init__(self, name: str, min_interval: float, retry_delays=(5, 15), trip_seconds: float = 900):
+        self.name = name
         self.min_interval = min_interval
-        self.max_tries = max_tries
+        self.retry_delays = retry_delays
+        self.trip_seconds = trip_seconds
         self._lock = threading.Lock()
         self._next_ok = 0.0
+        self._tripped_until = 0.0
 
     def request(self, sess, method, url, **kw):
-        resp = None
-        for attempt in range(self.max_tries):
+        for attempt in range(len(self.retry_delays) + 1):
+            if out_of_time():
+                raise FetchError("run time budget reached")
+            if time.monotonic() < self._tripped_until:
+                raise RateLimited(f"{self.name} is rate-limiting this machine (HTTP 429) - skipped for this run")
             with self._lock:
                 wait = self._next_ok - time.monotonic()
                 if wait > 0:
@@ -95,14 +122,16 @@ class _Throttle:
             resp = sess.request(method, url, **kw)
             if resp.status_code != 429:
                 return resp
-            ra = resp.headers.get("Retry-After", "")
-            delay = float(ra) if ra.isdigit() else 10 * (2 ** attempt)   # 10, 20, 40, 80, 120s
-            with self._lock:
-                self._next_ok = max(self._next_ok, time.monotonic() + min(delay, 120))
-        return resp
+            if attempt < len(self.retry_delays):
+                ra = resp.headers.get("Retry-After", "")
+                delay = min(float(ra), 30) if ra.isdigit() else self.retry_delays[attempt]
+                with self._lock:
+                    self._next_ok = max(self._next_ok, time.monotonic() + delay)
+        self._tripped_until = time.monotonic() + self.trip_seconds
+        raise RateLimited(f"{self.name} is rate-limiting this machine (HTTP 429) - skipped for this run")
 
 
-WORKDAY_THROTTLE = _Throttle(min_interval=0.75)
+WORKDAY_THROTTLE = _Throttle("Workday", min_interval=0.75)
 
 
 def _session(retries: int = 3, retry_429: bool = True) -> requests.Session:
@@ -340,6 +369,8 @@ def fetch_oracle_orc(ats_identifier: str, job_url: str = None, country: str = "I
     postings, seen_ids = [], set()
     offset, total, page_size = 0, None, 200
     while offset < max_results:
+        if out_of_time():
+            return _partial(postings, "run time budget reached")
         try:
             page = _orc_search(sess, host, site, page_size, offset, extra)
         except Exception as e:
@@ -408,6 +439,26 @@ def fetch_lever(ats_identifier: str, **_) -> list:
             job.get("id"), job.get("text"), cats.get("location", ""), job.get("hostedUrl", ""),
             department=cats.get("team", ""), description=job.get("descriptionPlain", ""),
             structured_level=cats.get("commitment"),
+        ))
+    return out
+
+
+def fetch_ashby(ats_identifier: str, **_) -> list:
+    """ats_identifier = Ashby job-board name (jobs.ashbyhq.com/<name>)."""
+    resp = _session().get(f"https://api.ashbyhq.com/posting-api/job-board/{ats_identifier}",
+                          params={"includeCompensation": "false"}, timeout=30)
+    resp.raise_for_status()
+    out = []
+    for job in resp.json().get("jobs", []):
+        if job.get("isListed") is False:
+            continue
+        locs = [job.get("location")] + [s.get("location") for s in job.get("secondaryLocations") or []]
+        out.append(_posting(
+            job.get("id"), job.get("title"), "; ".join(dict.fromkeys(l for l in locs if l)),
+            job.get("jobUrl") or f"https://jobs.ashbyhq.com/{ats_identifier}/{job.get('id')}",
+            department=job.get("department") or job.get("team") or "",
+            structured_level=job.get("employmentType"),
+            _experience_text=job.get("descriptionPlain") or None,
         ))
     return out
 
@@ -502,6 +553,8 @@ def fetch_successfactors(ats_identifier: str, base_url: str = None, location_sea
     results = list(first)
     if starts:
         def grab(start):
+            if out_of_time():
+                return []
             try:
                 return _sf_page(sess, base, location_search, start, sort_newest)[0]
             except Exception:
@@ -515,6 +568,8 @@ def fetch_successfactors(ats_identifier: str, base_url: str = None, location_sea
         if p["id"] not in seen_ids:
             seen_ids.add(p["id"])
             out.append(p)
+    if starts and out_of_time() and len(results) < limit - 25:
+        return _partial(out, f"run time budget reached after {len(results)}/{limit} jobs")
     return out
 
 
@@ -606,6 +661,8 @@ def fetch_ibm(ats_identifier: str = "careers.ibm.com", country: str = "India", l
               "field_keyword_18", "field_keyword_19", "field_text_01"]
     postings, seen_ids, frm, total = [], set(), 0, None
     while frm < max_results:
+        if out_of_time():
+            return _partial(postings, "run time budget reached")
         body = {
             "appId": "careers", "scopes": ["careers2"], "query": {"bool": {"must": []}},
             "post_filter": {"bool": {"must": must}},
@@ -654,6 +711,8 @@ def fetch_amazon_custom(ats_identifier: str = None, country: str = "IND", max_re
     sess = _session()
     postings, seen_ids, offset, total = [], set(), 0, None
     while offset < max_results:
+        if out_of_time():
+            return _partial(postings, "run time budget reached")
         params = {"country": country, "result_limit": 100, "offset": offset, "sort": "recent"}
         try:
             resp = sess.get("https://www.amazon.jobs/en/search.json", params=params, timeout=30)
@@ -700,6 +759,8 @@ def _eightfold_page(url):
     """GET one PCSX page, riding out the frequent 429s (about 1 in 4 requests)."""
     last_err = None
     for attempt in range(7):
+        if out_of_time():
+            raise FetchError("run time budget reached")
         try:
             resp = requests.get(url, headers=HEADERS, timeout=20)
             if resp.status_code == 429:
@@ -727,6 +788,8 @@ def fetch_eightfold(ats_identifier: str, country: str = "India", max_results: in
         domain = domain or f"{ident}.com"
         postings, seen_ids, start, total = [], set(), 0, None
         while start < max_results:
+            if out_of_time():
+                return _partial(postings, "run time budget reached")
             url = f"https://{base_host}/api/pcsx/search?domain={domain}&query=&location={quote(country)}&start={start}"
             try:
                 data = _eightfold_page(url)
@@ -786,6 +849,8 @@ def fetch_linkedin_guest(ats_identifier: str = None, company_id: str = None, key
     sess = _session(retries=2)
     postings, seen_ids, start = [], set(), 0
     while start < max_results:
+        if out_of_time():
+            return _partial(postings, "run time budget reached")
         params = {"keywords": keywords, "location": location, "start": start}
         if company_id:
             params["f_C"] = company_id
@@ -1021,6 +1086,8 @@ def fetch_apple_playwright(ats_identifier: str = "jobs.apple.com", max_pages: in
             page = await browser.new_page(user_agent=UA)
             try:
                 for page_no in range(1, max_pages + 1):
+                    if out_of_time():
+                        break
                     await page.goto(f"https://jobs.apple.com/en-in/search?location=india-INDC&page={page_no}",
                                     wait_until="domcontentloaded", timeout=30000)
                     await page.wait_for_timeout(3500)
@@ -1058,6 +1125,7 @@ FETCHERS = {
     "oracle_orc": fetch_oracle_orc,
     "greenhouse": fetch_greenhouse,
     "lever": fetch_lever,
+    "ashby": fetch_ashby,
     "smartrecruiters": fetch_smartrecruiters,
     "successfactors": fetch_successfactors,
     "sap": fetch_sap,

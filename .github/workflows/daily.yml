@@ -2,9 +2,11 @@ name: Daily job check
 
 on:
   schedule:
-    # 08:00 and 18:00 IST (02:30 and 12:30 UTC)
-    - cron: "30 2 * * *"
-    - cron: "30 12 * * *"
+    # ~08:10 and ~18:10 IST (02:41 / 12:41 UTC). GitHub can start scheduled
+    # runs late (hours, when busy); an off-peak minute helps a little.
+    # "Run workflow" (below) always starts right away.
+    - cron: "41 2 * * *"
+    - cron: "41 12 * * *"
   workflow_dispatch: {}   # "Run workflow" button - works from the GitHub mobile app
 
 # Never let a manual run and a scheduled run overlap (they'd fight over data/).
@@ -20,6 +22,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # latest saved state, not the commit the run was queued on
 
       - uses: actions/setup-python@v5
         with:
@@ -34,7 +38,7 @@ jobs:
       - name: Run monitor
         env:
           WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
-        run: python scripts/main.py
+        run: python scripts/main.py --time-budget 25   # always leaves time to save (job limit is 45)
 
       - name: Show report on the run page
         if: always()
@@ -45,9 +49,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/seen_postings.json data/fetch_health.json data/experience_cache.json \
+          git add config/companies.json \
+                  data/seen_postings.json data/fetch_health.json data/experience_cache.json \
                   data/latest_job_postings.txt data/latest_job_postings.html data/latest_job_postings.md
           git diff --staged --quiet && exit 0
-          git commit -m "Update seen postings and latest job report [skip ci]"
-          git pull --rebase --autostash
+          git commit -m "Update job report (and any companies added from add_companies.txt) [skip ci]"
+          # if another run saved in the meantime, keep this run's (newer) results
+          git pull --rebase -X theirs --autostash
           git push

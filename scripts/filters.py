@@ -26,7 +26,7 @@ _YEAR_SINGLE_RE = re.compile(r"(\d+)\s*(?:yr|yrs|year|years)\b", re.IGNORECASE)
 
 SENIOR_LEVEL_PATTERNS = [
     re.compile(r"\b(?:level\s*[3-9]|band\s*[3-9]|grade\s*[3-9]|l[4-9]|ic[4-9]|e[4-9])\b", re.IGNORECASE),
-    re.compile(r"\b(?:engineer|developer|scientist|specialist)\s+(?:iii|iv|v|vi|3|4|5)\b", re.IGNORECASE)
+    re.compile(r"\b(?:engineer|engr|developer|scientist|specialist)\s+(?:iii|iv|v|vi|3|4|5)\b", re.IGNORECASE)
 ]
 
 DEV_ROLE_PATTERNS = [
@@ -339,7 +339,7 @@ FRESHER_KEYWORDS = [
 ]
 
 FRESHER_PATTERNS = [
-    re.compile(r"\b(?:engineer|developer|analyst|scientist)\s+(?:i|1)\b", re.IGNORECASE),
+    re.compile(r"\b(?:engineer|engr|developer|analyst|scientist)\s+(?:i|1)\b", re.IGNORECASE),
     re.compile(r"\b(?:sde|swe)\s*(?:i|1)\b", re.IGNORECASE),
     re.compile(r"\b(?:associate|junior|entry\s*level|graduate)\b", re.IGNORECASE),
 ]
