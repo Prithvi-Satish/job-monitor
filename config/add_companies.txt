@@ -6,9 +6,12 @@
 #  Examples:
 #      Honeywell | https://careers.honeywell.com
 #      Adobe     | https://adobe.wd5.myworkdayjobs.com/external_experienced
-#      Razorpay  | https://jobs.lever.co/razorpay | Bangalore, Bengaluru
-#      Postman                       (name only: tries Greenhouse / Lever /
+#      Palantir  | https://jobs.lever.co/palantir | Bangalore, Bengaluru
+#      OpenAI                        (name only: tries Greenhouse / Lever /
 #                                     Ashby / SmartRecruiters boards)
+#
+#  Full guide (syntax, which link to use, troubleshooting): README.md
+#  -> section "Add a company".
 #
 #  The next run works out which careers system the link uses (Workday,
 #  Oracle, Greenhouse, Lever, SmartRecruiters, Ashby, Eightfold,

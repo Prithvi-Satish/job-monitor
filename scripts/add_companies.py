@@ -6,7 +6,7 @@ Set up the companies listed in config/add_companies.txt.
            start of every run, so editing the list on GitHub is enough)
 
     python scripts/add_companies.py "Adobe" https://adobe.wd5.myworkdayjobs.com/external_experienced
-    python scripts/add_companies.py "Razorpay" https://jobs.lever.co/razorpay "Bangalore, Bengaluru"
+    python scripts/add_companies.py "Palantir" https://jobs.lever.co/palantir "Bangalore, Bengaluru"
         -> appends the line to the list and sets it up right away
 
 A company is "new" if no entry in config/companies.json has the same name.
