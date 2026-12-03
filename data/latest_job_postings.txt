@@ -1,83 +1,1128 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-11-30 14:39:31
-Total Postings Found: 3 | Internships: 0 | Freshers (0-1y): 1 | Full-Time (1-3y): 2
+JOB MONITOR RESULTS — 2026-12-03 15:21:18
+Total Postings Found: 114 | Internships: 7 | Freshers (0-1y): 15 | Full-Time (1-3y): 92
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
 In VS Code, Ctrl+Click a link below to open it.
 ================================================================================
 
 ================================================================================
+⭐ SECTION 1: INTERNSHIPS & APPRENTICESHIPS (Priority 1)
+================================================================================
+
+[1] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Intern Bachelors AI
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161176
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[2] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Intern Bachelors Software Eng
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161703
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[3] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Intern Bachelors Software Eng
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161711
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[4] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Intern Bachelors Software Eng
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161639
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[5] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Intern Bachelors Software Eng
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161641
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[6] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Intern Bachelors Software Eng
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161637
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[7] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Intern Bachelors Software Eng
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161636
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+================================================================================
 🎓 SECTION 2: FRESHERS & EARLY TALENT (0-1 YRS) (Priority 2)
 ================================================================================
 
-[1] ORACLE
+[8] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Support Engineer 1
-  Location:    BENGALURU, KARNATAKA, India
+  Title:       Applied Scientist I, Print On Demand Science
+  Location:    Bengaluru, Karnataka, IND
+  Department:  amazon-business
+  Job Link:    https://www.amazon.jobs/en/jobs/10618216/applied-scientist-i-print-on-demand-science
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[9] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Data Engineer, DIGI - Ads Marketing Finance
+  Location:    Bengaluru, Karnataka, IND
+  Department:  finance
+  Experience:  1+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10617967/data-engineer-digi-ads-marketing-finance
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[10] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)
+  Location:    Bengaluru, Karnataka, IND
+  Department:  amazon-business
+  Job Link:    https://www.amazon.jobs/en/jobs/10591279/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[11] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)
+  Location:    Bengaluru, Karnataka, IND
+  Department:  amazon-business
+  Job Link:    https://www.amazon.jobs/en/jobs/10591255/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[12] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Quality Assurance Engineer I, Key For Business
+  Location:    Bengaluru, Karnataka, IND
+  Department:  alexa-and-amazon-devices
+  Experience:  1+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10554386/quality-assurance-engineer-i-key-for-business
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[13] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility
+  Location:    Chennai, Tamil Nadu, IND
+  Department:  alexa-and-amazon-devices
+  Job Link:    https://www.amazon.jobs/en/jobs/10616638/testing-associate-accessibility-trust-privacy-accessibility-accessibility
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[14] EY
+--------------------------------------------------------------------------------
+  Title:       Associate Consultant - Tech Consulting - National - CNS - TC - AI and Data - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
   Department:  N/A
-  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/349175
-  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Associate-Consultant-Tech-Consulting-National-CNS-TC-AI-and-Data-Bangalore-KA-560001/1463021133/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[15] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Cyber Sec Archt/Engr I
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/160533
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[16] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Software Engr I
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161459
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[17] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Software Engr I
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Experience:  1+ years (from description)
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/162850
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[18] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Software Engr I
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161543
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[19] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Software Engr I
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/160453
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[20] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Systems Engr I
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/160103
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[21] QUALCOMM
+--------------------------------------------------------------------------------
+  Title:       Associate Engineer
+  Location:    Bangalore, India
+  Department:  Software Engineering
+  Job Link:    https://careers.qualcomm.com/careers/job/446722449458
+  Career Site: https://careers.qualcomm.com
+--------------------------------------------------------------------------------
+
+[22] TEXAS INSTRUMENTS
+--------------------------------------------------------------------------------
+  Title:       Digital Validation/AVV Engineer
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Experience:  0+ years (from description)
+  Job Link:    https://careers.ti.com/en/sites/CX/job/25020541
+  Career Site: https://careers.ti.com/en/sites/CX/requisitions
 --------------------------------------------------------------------------------
 
 ================================================================================
 💼 SECTION 3: FULL-TIME TECH ROLES (1-3 YRS) (Priority 3)
 ================================================================================
 
-[2] MICROSOFT
+[23] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Digital Solution Engineering
-  Location:    India, Karnataka, Bangalore
-  Department:  Digital Solution Engineering
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557055541
+  Title:       Applied Scientist II, Advertising Trust
+  Location:    Bengaluru, Karnataka, IND
+  Department:  advertising
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10611891/applied-scientist-ii-advertising-trust
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[24] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Applied Scientist, Cross Border Science and Analytics
+  Location:    Bengaluru, Karnataka, IND
+  Department:  amazon-business
+  Job Link:    https://www.amazon.jobs/en/jobs/10619815/applied-scientist-cross-border-science-and-analytics
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[25] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Applied Scientist, Print On Demand Science
+  Location:    Bengaluru, Karnataka, IND
+  Department:  amazon-business
+  Job Link:    https://www.amazon.jobs/en/jobs/10618215/applied-scientist-print-on-demand-science
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[26] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Data Engineer II, Conversational Shopping Data Engineering
+  Location:    Bengaluru, Karnataka, IND
+  Department:  consumer_engagement
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10615110/data-engineer-ii-conversational-shopping-data-engineering
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[27] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Data Scientist II, International Seller Services
+  Location:    Hyderabad, Telangana, IND
+  Department:  amazon-business
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10617553/data-scientist-ii-international-seller-services
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[28] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Quality Assurance Engineer I, Amazon Leo
+  Location:    Bengaluru, Karnataka, IND
+  Department:  alexa-and-amazon-devices
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10606572/quality-assurance-engineer-i-amazon-leo
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[29] AMAZON
+--------------------------------------------------------------------------------
+  Title:       SDE II, Central Shopping Experience,IES - Shopping aids and Trust
+  Location:    Bengaluru, Karnataka, IND
+  Department:  retail
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10618696/sde-ii-central-shopping-experience-ies-shopping-aids-and-trust
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[30] AMAZON
+--------------------------------------------------------------------------------
+  Title:       SDE II, Seller Fulfillment Technology (International FBA Team)
+  Location:    Bengaluru, Karnataka, IND
+  Department:  no-business-category
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10612742/sde-ii-seller-fulfillment-technology-international-fba-team
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[31] AMAZON
+--------------------------------------------------------------------------------
+  Title:       SDE II, Seller Fulfillment Technology (International FBA Team)
+  Location:    Bengaluru, Karnataka, IND
+  Department:  no-business-category
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10612729/sde-ii-seller-fulfillment-technology-international-fba-team
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[32] AMAZON
+--------------------------------------------------------------------------------
+  Title:       SDE II, Seller Fulfillment Technology (International FBA Team)
+  Location:    Bengaluru, Karnataka, IND
+  Department:  no-business-category
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10612719/sde-ii-seller-fulfillment-technology-international-fba-team
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[33] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Dev Engineer II, Amazon Commute Solutions, GREF Tech
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10619831/software-dev-engineer-ii-amazon-commute-solutions-gref-tech
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[34] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II
+  Location:    Chennai, Tamil Nadu, IND
+  Department:  international-stores
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10614382/software-development-engineer-ii
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[35] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, AB ESI
+  Location:    Hyderabad, Telangana, IND
+  Department:  amazon-business
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10617521/software-development-engineer-ii-ab-esi
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[36] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, Featured Merchant Algorithm
+  Location:    Bengaluru, Karnataka, IND
+  Department:  amazon-business
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10617926/software-development-engineer-ii-featured-merchant-algorithm
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[37] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, FinTech
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10617178/software-development-engineer-ii-fintech
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[38] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer II, Prime Benefits
+  Location:    Bengaluru, Karnataka, IND
+  Department:  no-business-category
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10615108/software-development-engineer-ii-prime-benefits
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[39] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer, Buyer Fraud Prevention
+  Location:    Bengaluru, Karnataka, IND
+  Department:  selling-partner-services
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10596193/software-development-engineer-buyer-fraud-prevention
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[40] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer, ESI
+  Location:    Hyderabad, Telangana, IND
+  Department:  amazon-business
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10601865/software-development-engineer-esi
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[41] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer, FinTech General Ledger
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10618395/software-development-engineer-fintech-general-ledger
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[42] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer, FinTech, FinTech, FinCompass
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10564097/software-development-engineer-fintech-fintech-fincompass
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[43] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development II, Core Services OTF Team
+  Location:    Bengaluru, Karnataka, IND
+  Department:  selling-partner-services
+  Job Link:    https://www.amazon.jobs/en/jobs/10616719/software-development-ii-core-services-otf-team
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[44] AMAZON
+--------------------------------------------------------------------------------
+  Title:       System Dev Engineer, WWRR Tech - F Fixed
+  Location:    Hyderabad, Telangana, IND
+  Department:  transportation-and-logistics
+  Job Link:    https://www.amazon.jobs/en/jobs/10616709/system-dev-engineer-wwrr-tech-f-fixed
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[45] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Technical Care Associate, AMZ Leo Global Business OPs
+  Location:    Hyderabad, Telangana, IND
+  Department:  alexa-and-amazon-devices
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10617802/technical-care-associate-amz-leo-global-business-ops
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[46] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Technical Care Associate, AMZ Leo Global Business OPs
+  Location:    Hyderabad, Telangana, IND
+  Department:  alexa-and-amazon-devices
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10617800/technical-care-associate-amz-leo-global-business-ops
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[47] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Technical Care Associate, AMZ Leo Global Business OPs
+  Location:    Hyderabad, Telangana, IND
+  Department:  alexa-and-amazon-devices
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10617796/technical-care-associate-amz-leo-global-business-ops
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[48] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Technical Care Associate, AMZ Leo Global Business OPs
+  Location:    Hyderabad, Telangana, IND
+  Department:  alexa-and-amazon-devices
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10617803/technical-care-associate-amz-leo-global-business-ops
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[49] AMAZON
+--------------------------------------------------------------------------------
+  Title:       WiFi Test Engineer, eero
+  Location:    Chennai, Tamil Nadu, IND
+  Department:  alexa-and-amazon-devices
+  Job Link:    https://www.amazon.jobs/en/jobs/10617042/wifi-test-engineer-eero
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[50] APPLE
+--------------------------------------------------------------------------------
+  Title:       Security Operations (SecOps) Engineer
+  Location:    India
+  Department:  N/A
+  Job Link:    https://jobs.apple.com/en-in/details/200696589-0321/security-operations-secops-engineer?team=SFTWR
+  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
+--------------------------------------------------------------------------------
+
+[51] ERICSSON
+--------------------------------------------------------------------------------
+  Title:       Automation SME
+  Location:    Noida,Uttar Pradesh,India
+  Department:  82 Service Delivery
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777563348
+  Career Site: https://jobs.ericsson.com/careers
+--------------------------------------------------------------------------------
+
+[52] ERICSSON
+--------------------------------------------------------------------------------
+  Title:       CORE ENGINEER
+  Location:    Noida,Uttar Pradesh,India
+  Department:  82 Service Delivery
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777089199
+  Career Site: https://jobs.ericsson.com/careers
+--------------------------------------------------------------------------------
+
+[53] ERICSSON
+--------------------------------------------------------------------------------
+  Title:       Data Center Engineer
+  Location:    Noida,Uttar Pradesh,India
+  Department:  82 Service Delivery
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777377498
+  Career Site: https://jobs.ericsson.com/careers
+--------------------------------------------------------------------------------
+
+[54] ERICSSON
+--------------------------------------------------------------------------------
+  Title:       L2 operations Engineer-NRM
+  Location:    Noida,Uttar Pradesh,India
+  Department:  82 Service Delivery
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777157524
+  Career Site: https://jobs.ericsson.com/careers
+--------------------------------------------------------------------------------
+
+[55] ERICSSON
+--------------------------------------------------------------------------------
+  Title:       Service Monitoring Engineer
+  Location:    Noida,Uttar Pradesh,India
+  Department:  82 Service Delivery
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777699290
+  Career Site: https://jobs.ericsson.com/careers
+--------------------------------------------------------------------------------
+
+[56] EY
+--------------------------------------------------------------------------------
+  Title:       DE-ET-Full Stack Developer with AI - Microsoft
+  Location:    Bengaluru, KA, IN, 560016
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-DE-ET-Full-Stack-Developer-with-AI-Microsoft-KA-560016/1463021733/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[57] EY
+--------------------------------------------------------------------------------
+  Title:       DE-NCLC-Power Platform Develop-GDSN02
+  Location:    Bengaluru, KA, IN, 560016
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-DE-NCLC-Power-Platform-Develop-GDSN02-KA-560016/1454104633/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[58] HONDA
+--------------------------------------------------------------------------------
+  Title:       HMSI (Honda 2-Wheelers India) careers page now lists openings - check it
+  Location:    Gurugram, India
+  Department:  N/A
+  Job Link:    https://hmsi.turbohire.co/careerpage/ac210007-77a2-4e11-91b9-79697a126680
+  Career Site: https://www.hondacarindia.com/careers
+--------------------------------------------------------------------------------
+
+[59] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Advanced Software Engr
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161357
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[60] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Advanced Software Engr
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/160951
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[61] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Advanced Software Engr
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Experience:  3+ years (from description)
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161673
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[62] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Advanced Software Engr
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Experience:  3+ years (from description)
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/160653
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[63] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Advanced Systems Engr
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161816
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[64] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Advanced Systems Engr
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/159464
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[65] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Cloud Developer II
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Experience:  2+ years (from description)
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/162196
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[66] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Data Scientist II
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Experience:  3+ years (from description)
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161174
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[67] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       IT Analyst II
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/162705
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[68] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Software Engr I
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Experience:  3+ years (from description)
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/162690
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[69] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Software Engr II
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Experience:  3+ years (from description)
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/162766
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[70] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Software Engr II
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Experience:  3+ years (from description)
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/162787
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[71] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Software Engr II
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Experience:  3+ years (from description)
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161151
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[72] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Software Engr II
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Experience:  3+ years (from description)
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/160192
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[73] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Software Engr II
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Experience:  3+ years (from description)
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161707
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[74] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Systems Engr I
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Experience:  3+ years (from description)
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161701
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[75] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Systems Engr I
+  Location:    Chennai, Tamil Nadu, India
+  Department:  N/A
+  Experience:  3+ years (from description)
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/160911
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[76] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Systems Engr II
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/162713
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[77] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Systems Engr II
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/162711
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[78] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Systems Engr II
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/162848
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[79] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Systems Engr II
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/162575
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[80] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Systems Engr II
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/159462
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[81] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Systems Engr II
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/158872
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[82] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Systems Engr II
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161414
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[83] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Systems Engr II
+  Location:    Chennai, Tamil Nadu, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/159664
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[84] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Technical Solution Consultant for Storage and Power Systems ECM
+  Location:    Pune, Maharashtra, India; Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/160297
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[85] LINKEDIN
+--------------------------------------------------------------------------------
+  Title:       Software Engineer - Fullstack (GTM)
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://in.linkedin.com/jobs/view/software-engineer-fullstack-gtm-at-linkedin-4495151104
+  Career Site: https://careers.linkedin.com
+--------------------------------------------------------------------------------
+
+[86] MATHWORKS
+--------------------------------------------------------------------------------
+  Title:       Online Course Developer
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://in.linkedin.com/jobs/view/online-course-developer-at-mathworks-4494573088
+  Career Site: https://in.mathworks.com/company/jobs/opportunities/search
+--------------------------------------------------------------------------------
+
+[87] MATHWORKS
+--------------------------------------------------------------------------------
+  Title:       Training Engineer
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://in.linkedin.com/jobs/view/training-engineer-at-mathworks-4494570151
+  Career Site: https://in.mathworks.com/company/jobs/opportunities/search
+--------------------------------------------------------------------------------
+
+[88] MICROSOFT
+--------------------------------------------------------------------------------
+  Title:       Applied Scientist II - Machine Learning
+  Location:    India, Telangana, Hyderabad
+  Department:  Applied Sciences
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557045191
   Career Site: https://careers.microsoft.com
 --------------------------------------------------------------------------------
 
-[3] MICROSOFT
+[89] MICROSOFT
 --------------------------------------------------------------------------------
-  Title:       Technical Support Engineering Azure App Services OSS
-  Location:    India, Karnataka, Bangalore
-  Department:  Technical Support Engineering
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557050148
+  Title:       Software Engineering
+  Location:    India, Multiple Locations, Multiple Locations; India, Telangana, Hyderabad; India, Karnataka, Bangalore
+  Department:  Software Engineering
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557108813
   Career Site: https://careers.microsoft.com
+--------------------------------------------------------------------------------
+
+[90] MICROSOFT
+--------------------------------------------------------------------------------
+  Title:       Software Engineering IC3
+  Location:    India, Telangana, Hyderabad
+  Department:  Software Engineering
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557109483
+  Career Site: https://careers.microsoft.com
+--------------------------------------------------------------------------------
+
+[91] MICROSOFT
+--------------------------------------------------------------------------------
+  Title:       Strategic Account Technology Strategist
+  Location:    India, Karnataka, Bangalore
+  Department:  Strategic Account Technology
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557113744
+  Career Site: https://careers.microsoft.com
+--------------------------------------------------------------------------------
+
+[92] MICROSOFT
+--------------------------------------------------------------------------------
+  Title:       Technical Support Engineering
+  Location:    India, Uttar Pradesh, Noida
+  Department:  Technical Support Engineering
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557112744
+  Career Site: https://careers.microsoft.com
+--------------------------------------------------------------------------------
+
+[93] ORACLE
+--------------------------------------------------------------------------------
+  Title:       Advanced Services Engineer 2
+  Location:    BENGALURU, KARNATAKA, India
+  Department:  N/A
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/351421
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+--------------------------------------------------------------------------------
+
+[94] ORACLE
+--------------------------------------------------------------------------------
+  Title:       Advanced Services Engineer 2
+  Location:    BENGALURU, KARNATAKA, India
+  Department:  N/A
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/351432
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+--------------------------------------------------------------------------------
+
+[95] ORACLE
+--------------------------------------------------------------------------------
+  Title:       Advanced Services Engineer 2
+  Location:    BENGALURU, KARNATAKA, India
+  Department:  N/A
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/351431
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+--------------------------------------------------------------------------------
+
+[96] ORACLE
+--------------------------------------------------------------------------------
+  Title:       Advanced Services Engineer 2
+  Location:    BENGALURU, KARNATAKA, India
+  Department:  N/A
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/351433
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+--------------------------------------------------------------------------------
+
+[97] ORACLE
+--------------------------------------------------------------------------------
+  Title:       Advanced Services Engineer 2
+  Location:    BENGALURU, KARNATAKA, India
+  Department:  N/A
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/351436
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+--------------------------------------------------------------------------------
+
+[98] ORACLE
+--------------------------------------------------------------------------------
+  Title:       Data Migration Engineer II
+  Location:    BENGALURU, KARNATAKA, India
+  Department:  N/A
+  Experience:  2+ years (from description)
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/351843
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+--------------------------------------------------------------------------------
+
+[99] ORACLE
+--------------------------------------------------------------------------------
+  Title:       Data Systems Software Engineer 2
+  Location:    BENGALURU, KARNATAKA, India
+  Department:  N/A
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/351420
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+--------------------------------------------------------------------------------
+
+[100] ORACLE
+--------------------------------------------------------------------------------
+  Title:       Oracle Autonomous Database Site Reliability Engineer
+  Location:    India; BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, India
+  Department:  N/A
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/351336
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+--------------------------------------------------------------------------------
+
+[101] ORACLE
+--------------------------------------------------------------------------------
+  Title:       Oracle Autonomous Database Site Reliability Engineer
+  Location:    India; HYDERABAD, TELANGANA, India
+  Department:  N/A
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/350520
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+--------------------------------------------------------------------------------
+
+[102] ORACLE
+--------------------------------------------------------------------------------
+  Title:       Oracle Autonomous Database Site Reliability Engineer
+  Location:    India; BENGALURU, KARNATAKA, India
+  Department:  N/A
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/350308
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+--------------------------------------------------------------------------------
+
+[103] ORACLE
+--------------------------------------------------------------------------------
+  Title:       Oracle Autonomous Database Site Reliability Engineer
+  Location:    India; BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, India
+  Department:  N/A
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/350290
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+--------------------------------------------------------------------------------
+
+[104] ORACLE
+--------------------------------------------------------------------------------
+  Title:       Platform Software Engineer 2
+  Location:    BENGALURU, KARNATAKA, India
+  Department:  N/A
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/352278
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+--------------------------------------------------------------------------------
+
+[105] QUALCOMM
+--------------------------------------------------------------------------------
+  Title:       SerDes SI/PI & IBIS-AMI Modeling
+  Location:    Bangalore, India
+  Department:  ASICS Engineering
+  Job Link:    https://careers.qualcomm.com/careers/job/446721627021
+  Career Site: https://careers.qualcomm.com
+--------------------------------------------------------------------------------
+
+[106] QUALCOMM
+--------------------------------------------------------------------------------
+  Title:       Support Engineer
+  Location:    Chennai, Tamil Nādu, India
+  Department:  Support Engineering
+  Job Link:    https://careers.qualcomm.com/careers/job/446722326149
+  Career Site: https://careers.qualcomm.com
+--------------------------------------------------------------------------------
+
+[107] SAP
+--------------------------------------------------------------------------------
+  Title:       ABAP AI Developer - Industry AI - Energy and Natural Resources
+  Location:    Gurgaon, India
+  Department:  Accounting/Auditing
+  Job Link:    https://jobs.sap.com/en/jobs/744000164722679/abap-ai-developer-industry-ai-energy-and-natural-resources/
+  Career Site: https://jobs.sap.com/en/jobs/?country=India
+--------------------------------------------------------------------------------
+
+[108] SAP
+--------------------------------------------------------------------------------
+  Title:       ABAP Developer with AI
+  Location:    Bangalore, IN, 560066
+  Department:  N/A
+  Job Link:    https://careers.sap.com/job/Bangalore-ABAP-Developer-with-AI-560066/1463016133/
+  Career Site: https://jobs.sap.com/en/jobs/?country=India
+--------------------------------------------------------------------------------
+
+[109] SAP
+--------------------------------------------------------------------------------
+  Title:       Application Engineering Specialist -  Java, Node.js & REST or GraphQL
+  Location:    Bengaluru, India
+  Department:  Accounting/Auditing
+  Job Link:    https://jobs.sap.com/en/jobs/744000164726868/application-engineering-specialist-java-nodejs-rest-or-graphql/
+  Career Site: https://jobs.sap.com/en/jobs/?country=India
+--------------------------------------------------------------------------------
+
+[110] SAP
+--------------------------------------------------------------------------------
+  Title:       Data and Applied Scientist
+  Location:    Bangalore, India
+  Department:  Engineering
+  Job Link:    https://jobs.sap.com/en/jobs/744000165037209/data-and-applied-scientist/
+  Career Site: https://jobs.sap.com/en/jobs/?country=India
+--------------------------------------------------------------------------------
+
+[111] SAP
+--------------------------------------------------------------------------------
+  Title:       Forward Deployed Data Scientist
+  Location:    Bengaluru, India
+  Department:  Engineering
+  Job Link:    https://jobs.sap.com/en/jobs/744000164960640/forward-deployed-data-scientist/
+  Career Site: https://jobs.sap.com/en/jobs/?country=India
+--------------------------------------------------------------------------------
+
+[112] SAP
+--------------------------------------------------------------------------------
+  Title:       IT Technology Services Specialist
+  Location:    Bangalore, IN, 560066
+  Department:  N/A
+  Job Link:    https://careers.sap.com/job/Bangalore-IT-Technology-Services-Specialist-560066/1426916233/
+  Career Site: https://jobs.sap.com/en/jobs/?country=India
+--------------------------------------------------------------------------------
+
+[113] SAP
+--------------------------------------------------------------------------------
+  Title:       Platform Engineer
+  Location:    Bengaluru, India
+  Department:  Engineering
+  Job Link:    https://jobs.sap.com/en/jobs/744000164486034/platform-engineer/
+  Career Site: https://jobs.sap.com/en/jobs/?country=India
+--------------------------------------------------------------------------------
+
+[114] TEXAS INSTRUMENTS
+--------------------------------------------------------------------------------
+  Title:       AI/ML Engineer
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://careers.ti.com/en/sites/CX/job/25020450
+  Career Site: https://careers.ti.com/en/sites/CX/requisitions
 --------------------------------------------------------------------------------
 
 ================================================================================
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              1963   1572    426     0    42   16.5
-  ANZ                  OK                31     31      3     0     0    0.8
-  Apple                OK               192    192     87     0     0   50.8
-  Cisco                OK                40     36     10     0     3   23.3
-  Ericsson             OK               112    112     41     0     0   11.1
-  EY                   OK               250    177      6     0     0    3.4
-  FourKites            OK                11      5      0     0     0    0.2
-  Honda                OK (0)             0      0      0     0     0    8.8
-  IBM                  OK                 3      2      1     0     0    0.5
-  LG                   OK                22     22      5     0     0   14.6
-  LinkedIn             OK                30     30      0     0     0    6.5
-  Mathworks            OK                20     20      5     0     0    7.2
-  Microsoft            OK               212    212     44     2     0  104.7
-  NielsenIQ            OK                84      9      1     0     0    0.2
-  Oracle               OK               388    307     26     1     4    9.2
-  Pimic AI             OK                 4      3      1     0     0    0.6
-  Qualcomm             OK               552    550     54     0     0  110.1
-  SAP                  OK                76     76     12     0     0    4.6
-  Texas Instruments    OK               125    125     40     0    10    2.1
-  Walmart              OK               188    186      4     0     0   15.0
-  Western Digital      OK                 3      3      1     0     0    0.3
-  Carl Zeiss           ERROR              0      0      0     0     0    7.9
-      -> HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs
-  GlobalFoundries      ERROR              0      0      0     0     0    6.3
-      -> HTTPError: 429 Client Error: Too Many Requests for url: https://globalfoundries.wd1.myworkdayjobs.com/wday/cxs/globalfoundries/External/jobs
-  Marvell              ERROR              0      0      0     0     0    6.3
-      -> HTTPError: 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs
-  Nvidia               ERROR              0      0      0     0     0    6.3
-      -> HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
-  Samsung              ERROR              0      0      0     0     0    7.8
-      -> HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs
-  Visa                 ERROR              0      0      0     0     0    6.3
-      -> HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs
+  Amazon               OK              2009   1606    425    33    41   18.4
+  ANZ                  OK                19     19      1     0     0    0.6
+  Apple                OK               191    191     88     1     0   49.1
+  Ericsson             OK               108    108     38     5     0   10.3
+  EY                   OK               250    191      3     3     0    3.9
+  FourKites            OK                 9      3      0     0     0    0.2
+  Honda                OK                 1      1      1     1     0   16.5
+  Honeywell            OK               260    239     88    39    49   40.0
+  IBM                  OK                 2      1      1     0     0    0.5
+  LG                   OK                22     22      5     0     0   10.5
+  LinkedIn             OK                47     47      1     1     0    7.4
+  Mathworks            OK                28     28      8     2     0   19.6
+  Microsoft            OK               192    192     37     5     0   90.4
+  NielsenIQ            OK                86      7      0     0     0    0.3
+  Oracle               OK               470    385     38    12     5   16.0
+  Pimic AI             OK                 4      3      1     0     0    1.6
+  Qualcomm             OK               504    502     50     3     0   57.4
+  SAP                  OK                89     88     16     7     0    5.3
+  Texas Instruments    OK               113    113     35     2     7    3.5
+  Western Digital      OK                 6      6      1     0     0    0.3
+  Carl Zeiss           ERROR              0      0      0     0     0    0.0
+      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Cisco                ERROR              0      0      0     0     0   26.7
+      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  GlobalFoundries      ERROR              0      0      0     0     0   28.0
+      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Marvell              ERROR              0      0      0     0     0   34.2
+      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Nvidia               ERROR              0      0      0     0     0   26.2
+      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Samsung              ERROR              0      0      0     0     0    0.0
+      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Visa                 ERROR              0      0      0     0     0    0.0
+      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Walmart              PARTIAL           20     20      0     0     0   29.1
+      -> stopped at 20/190 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
   Match = passed role filters, New = not seen before, >Exp = dropped because the
