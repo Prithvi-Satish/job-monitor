@@ -1,17 +1,14 @@
-# Job monitor — 2026-12-04 03:34
+# Job monitor — 2026-12-04 21:15
 
-**729 open roles** match your filters · **9 new** since the last run (🆕). Tap a role to open it.
+**721 open roles** match your filters · **22 new** since the last run (🆕). Tap a role to open it.
 
-## ⭐ Internships & apprenticeships (12)
+## ⭐ Internships & apprenticeships (9)
 
 | | Role | Company | Location |
 |---|---|---|---|
 |  | [Intern Bachelors AI](<https://careers.honeywell.com/en/sites/Honeywell/job/161176>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Intern Bachelors Software Eng](<https://careers.honeywell.com/en/sites/Honeywell/job/161703>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Intern Bachelors Software Eng](<https://careers.honeywell.com/en/sites/Honeywell/job/161711>) | Honeywell | Bengaluru, Karnataka, India |
-|  | [Intern Bachelors Software Eng](<https://careers.honeywell.com/en/sites/Honeywell/job/161639>) | Honeywell | Bengaluru, Karnataka, India |
-|  | [Intern Bachelors Software Eng](<https://careers.honeywell.com/en/sites/Honeywell/job/161641>) | Honeywell | Bengaluru, Karnataka, India |
-|  | [Intern Bachelors Software Eng](<https://careers.honeywell.com/en/sites/Honeywell/job/161637>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Intern Bachelors Software Eng](<https://careers.honeywell.com/en/sites/Honeywell/job/161636>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Applied Sciences INTERN](<https://apply.careers.microsoft.com/careers/job/1970393556917519>) | Microsoft | India, Multiple Locations, Multiple Locations |
 |  | [Post Doc Researcher](<https://apply.careers.microsoft.com/careers/job/1970393556972332>) | Microsoft | India, Karnataka, Bangalore |
@@ -19,13 +16,12 @@
 |  | [Security Research INTERN](<https://apply.careers.microsoft.com/careers/job/1970393557043380>) | Microsoft | India, Multiple Locations, Multiple Locations |
 |  | [Software Engineer Apprenticeship](<https://apply.careers.microsoft.com/careers/job/1970393557022190>) | Microsoft | India, Multiple Locations, Multiple Locations |
 
-## 🎓 Freshers / early talent (0-1 yrs) (84)
+## 🎓 Freshers / early talent (0-1 yrs) (81)
 
 | | Role | Company | Location |
 |---|---|---|---|
-| 🆕 | [Associate Consultant - Business Consulting Risk - TMT - CNS - RISK - DIGITAL RISK - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Associate-Consultant-Business-Consulting-Risk-TMT-CNS-RISK-DIGITAL-RISK-Bangalore-KA-560001/1445365533/>) | EY | Bengaluru, KA, IN, 560001 |
-| 🆕 | [Associate Consultant - Business Consulting Risk - TMT - CNS - RISK - DIGITAL RISK - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Associate-Consultant-Business-Consulting-Risk-TMT-CNS-RISK-DIGITAL-RISK-Bangalore-KA-560001/1445362933/>) | EY | Bengaluru, KA, IN, 560001 |
-| 🆕 | [Platform Software Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/351031>) | Oracle | HYDERABAD, TELANGANA, India |
+| 🆕 | [Data Engineer I, ISS Central Science and Analytics](<https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics>) | Amazon | Bengaluru, Karnataka, IND |
+| 🆕 | [Coding Associate (Open End Coding/Verbatim Coding)](<https://jobs.smartrecruiters.com/NielsenIQ/744000165175069>) | NielsenIQ | Gurgaon, in |
 |  | [Applied Scientist I, Buyer Risk Prevention (BRP)](<https://www.amazon.jobs/en/jobs/10596351/applied-scientist-i-buyer-risk-prevention-brp>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Applied Scientist I, International Seller Services](<https://www.amazon.jobs/en/jobs/10595857/applied-scientist-i-international-seller-services>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Applied Scientist I, Print On Demand Science](<https://www.amazon.jobs/en/jobs/10618216/applied-scientist-i-print-on-demand-science>) | Amazon | Bengaluru, Karnataka, IND |
@@ -37,14 +33,11 @@
 |  | [Associate, ML Data Operations, GO-AI Operations](<https://www.amazon.jobs/en/jobs/10611291/associate-ml-data-operations-go-ai-operations>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Associate, ML Data Operations, GO-AI Operations](<https://www.amazon.jobs/en/jobs/10611253/associate-ml-data-operations-go-ai-operations>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Associate, Quality Services, Auto Software (Smart Vehicles), Amazon Smart Vehicles](<https://www.amazon.jobs/en/jobs/10585314/associate-quality-services-auto-software-smart-vehicles-amazon-smart-vehicles>) | Amazon | Bengaluru, Karnataka, IND |
-|  | [Associate, Quality Services, Device Tech support](<https://www.amazon.jobs/en/jobs/10602426/associate-quality-services-device-tech-support>) | Amazon | Chennai, Tamil Nadu, IND |
-|  | [Business Analyst, Amazon Pay, Data Products](<https://www.amazon.jobs/en/jobs/10578343/business-analyst-amazon-pay-data-products>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Analyst, RBS ARTS (Automation Reporting and Tech Sciences)](<https://www.amazon.jobs/en/jobs/10521536/business-analyst-rbs-arts-automation-reporting-and-tech-sciences>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Analyst, WHS Data](<https://www.amazon.jobs/en/jobs/10615630/business-analyst-whs-data>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Intel Engineer I, AOP](<https://www.amazon.jobs/en/jobs/10565269/business-intel-engineer-i-aop>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Business Intel Engineer I, FinOps](<https://www.amazon.jobs/en/jobs/10557558/business-intel-engineer-i-finops>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Intel Engineer I, FinOps](<https://www.amazon.jobs/en/jobs/10555779/business-intel-engineer-i-finops>) | Amazon | Bengaluru, Karnataka, IND |
-|  | [Business Intelligence Engineer I, Global Reporting & Standards (GRS)](<https://www.amazon.jobs/en/jobs/10577005/business-intelligence-engineer-i-global-reporting-standards-grs>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Data Engineer I, Business Data Technologies](<https://www.amazon.jobs/en/jobs/10602774/data-engineer-i-business-data-technologies>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Data Engineer I, Business Data Technologies](<https://www.amazon.jobs/en/jobs/10565538/data-engineer-i-business-data-technologies>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Data Engineer I, SPIV Data Engineering](<https://www.amazon.jobs/en/jobs/10597397/data-engineer-i-spiv-data-engineering>) | Amazon | Bengaluru, Karnataka, IND |
@@ -88,9 +81,9 @@
 |  | [Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility](<https://www.amazon.jobs/en/jobs/10608198/testing-associate-accessibility-trust-privacy-accessibility-accessibility>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility](<https://www.amazon.jobs/en/jobs/10608201/testing-associate-accessibility-trust-privacy-accessibility-accessibility>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [Early Career - Software Development Engineer in Test( Web + Server) — Find My](<https://jobs.apple.com/en-in/details/200696475-1052/early-career-software-development-engineer-in-test-web-server-find-my?team=SFTWR>) | Apple | India |
-|  | [Junior Fullstack Engineer - ETS](<https://jobs.apple.com/en-in/details/200694892-1052/junior-fullstack-engineer-ets?team=SFTWR>) | Apple | India |
 |  | [Junior Software Development Engineer in Test, Retail Engineering - IS&T](<https://jobs.apple.com/en-in/details/200682312-0321/junior-software-development-engineer-in-test-retail-engineering-is-t?team=SFTWR>) | Apple | India |
 |  | [Junior Software Development Engineer in Test, Sales Engineering](<https://jobs.apple.com/en-in/details/200694886-0321/junior-software-development-engineer-in-test-sales-engineering?team=SFTWR>) | Apple | India |
+|  | [Associate Consultant - Business Consulting Risk - TMT - CNS - RISK - DIGITAL RISK - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Associate-Consultant-Business-Consulting-Risk-TMT-CNS-RISK-DIGITAL-RISK-Bangalore-KA-560001/1445365533/>) | EY | Bengaluru, KA, IN, 560001 |
 |  | [Cyber Sec Archt/Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/160533>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Software Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/161459>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Software Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/162850>) | Honeywell | Bengaluru, Karnataka, India |
@@ -99,6 +92,7 @@
 |  | [Systems Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/160103>) | Honeywell | Pune, Maharashtra, India |
 |  | [Associate Support Engineer](<https://careers.oracle.com/en/sites/jobsearch/job/343406>) | Oracle | BENGALURU, KARNATAKA, India |
 |  | [Associate Support Engineer](<https://careers.oracle.com/en/sites/jobsearch/job/343797>) | Oracle | BENGALURU, KARNATAKA, India |
+|  | [Platform Software Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/351031>) | Oracle | HYDERABAD, TELANGANA, India |
 |  | [Platform Software Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/351029>) | Oracle | HYDERABAD, TELANGANA, India |
 |  | [2027 Campus Hire_ System Engineer](<https://careers.qualcomm.com/careers/job/446721334828>) | Qualcomm | Bangalore, India |
 |  | [2027 Campus Hire_Engineer_SW](<https://careers.qualcomm.com/careers/job/446719783573>) | Qualcomm | Hyderabad, Telangāna, India |
@@ -108,16 +102,30 @@
 |  | [Engineering Lab Operations Engineer](<https://careers.ti.com/en/sites/CX/job/25018195>) | Texas Instruments | Bengaluru, Karnataka, India |
 |  | [Software Engineer](<https://careers.ti.com/en/sites/CX/job/25008954>) | Texas Instruments | Bengaluru, Karnataka, India |
 
-## 💼 Full-time (1-3 yrs) (633)
+## 💼 Full-time (1-3 yrs) (631)
 
 | | Role | Company | Location |
 |---|---|---|---|
-| 🆕 | [Business Intel Engineer II, IN Prime](<https://www.amazon.jobs/en/jobs/10620691/business-intel-engineer-ii-in-prime>) | Amazon | Bengaluru, Karnataka, IND |
-| 🆕 | [Data Engineer, DIGI - Ads Marketing Finance](<https://www.amazon.jobs/en/jobs/10620674/data-engineer-digi-ads-marketing-finance>) | Amazon | Bengaluru, Karnataka, IND |
-| 🆕 | [German AI Benchmarking Specialist, SP Support , International Seller Growth](<https://www.amazon.jobs/en/jobs/10620601/german-ai-benchmarking-specialist-sp-support-international-seller-growth>) | Amazon | Bengaluru, Karnataka, IND |
-| 🆕 | [Software Development Engineer II, AFT Flow, AFT OB&Flow](<https://www.amazon.jobs/en/jobs/10620123/software-development-engineer-ii-aft-flow-aft-ob-flow>) | Amazon | Bengaluru, Karnataka, IND |
-| 🆕 | [Software Development Engineer II, AFT Flow, AFT OB&Flow](<https://www.amazon.jobs/en/jobs/10620122/software-development-engineer-ii-aft-flow-aft-ob-flow>) | Amazon | Bengaluru, Karnataka, IND |
-| 🆕 | [Oracle Autonomous Database Site Reliability Engineer](<https://careers.oracle.com/en/sites/jobsearch/job/352432>) | Oracle | India; HYDERABAD, TELANGANA, India; BENGALURU, KARNATAKA, I… |
+| 🆕 | [Business Intelligence Engineer, eCS Data Engineering and Analytics](<https://www.amazon.jobs/en/jobs/10620789/business-intelligence-engineer-ecs-data-engineering-and-analytics>) | Amazon | Bengaluru, Karnataka, IND |
+| 🆕 | [DCO Tech 3, HYD-Infinity - DCO](<https://www.amazon.jobs/en/jobs/10619840/dco-tech-3-hyd-infinity-dco>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Data Engineer, LeaseTech](<https://www.amazon.jobs/en/jobs/10515087/data-engineer-leasetech>) | Amazon | Bengaluru, Karnataka, IND |
+| 🆕 | [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](<https://www.amazon.jobs/en/jobs/10620866/investigation-specialist-it-psme-abbo-verification-operations-variable>) | Amazon | Bengaluru, Karnataka, IND |
+| 🆕 | [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](<https://www.amazon.jobs/en/jobs/10620865/investigation-specialist-it-psme-abbo-verification-operations-variable>) | Amazon | Bengaluru, Karnataka, IND |
+| 🆕 | [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](<https://www.amazon.jobs/en/jobs/10620864/investigation-specialist-it-psme-abbo-verification-operations-variable>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](<https://www.amazon.jobs/en/jobs/10620863/investigation-specialist-it-psme-abbo-verification-operations-variable>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Software Development Engineer - II, Sales Technology, Amazon Advertising](<https://www.amazon.jobs/en/jobs/10621367/software-development-engineer-ii-sales-technology-amazon-advertising>) | Amazon | Bengaluru, Karnataka, IND |
+| 🆕 | [Software Development Engineer II, Amazon Business](<https://www.amazon.jobs/en/jobs/10620731/software-development-engineer-ii-amazon-business>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Software Development Engineer II, EU Off-Amazon Selection, EU International Technologies (EU INTech)](<https://www.amazon.jobs/en/jobs/10605152/software-development-engineer-ii-eu-off-amazon-selection-eu-international-technologies-eu-intech>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Software Development Engineer II, Selling Partner Promotions, Selling Partner Promotions](<https://www.amazon.jobs/en/jobs/10620766/software-development-engineer-ii-selling-partner-promotions-selling-partner-promotions>) | Amazon | Bengaluru, Karnataka, IND |
+| 🆕 | [Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra)](<https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra>) | Amazon | Bengaluru, Karnataka, IND |
+| 🆕 | [Data Analyst II](<https://apply.careers.microsoft.com/careers/job/1970393557106741>) | Microsoft | India, Telangana, Hyderabad |
+| 🆕 | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557109482>) | Microsoft | India, Telangana, Hyderabad |
+| 🆕 | [Software Engineer II - AI/ML Infrastructure CoreAI](<https://apply.careers.microsoft.com/careers/job/1970393557114738>) | Microsoft | India, Karnataka, Bangalore |
+| 🆕 | [Software Engineer- II](<https://apply.careers.microsoft.com/careers/job/1970393557079376>) | Microsoft | India, Telangana, Hyderabad |
+| 🆕 | [Support Escalation Engineer](<https://apply.careers.microsoft.com/careers/job/1970393557050152>) | Microsoft | India, Telangana, Hyderabad |
+| 🆕 | [Network Developer 2](<https://careers.oracle.com/en/sites/jobsearch/job/341673>) | Oracle | BENGALURU, KARNATAKA, India |
+| 🆕 | [Support Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/348471>) | Oracle | BENGALURU, KARNATAKA, India |
+| 🆕 | [AI Platform Engineering Specialist- 3- 6 yrs.](<https://jobs.sap.com/en/jobs/744000165223584/ai-platform-engineering-specialist-3-6-yrs/>) | SAP | Bangalore, India |
 |  | [Application Engineer, AWS Quick](<https://www.amazon.jobs/en/jobs/10401953/application-engineer-aws-quick>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [Applied Scientist](<https://www.amazon.jobs/en/jobs/10593286/applied-scientist>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Applied Scientist](<https://www.amazon.jobs/en/jobs/10593555/applied-scientist>) | Amazon | Bengaluru, Karnataka, IND |
@@ -156,7 +164,6 @@
 |  | [Applied Scientist, Print On Demand Science](<https://www.amazon.jobs/en/jobs/10618215/applied-scientist-print-on-demand-science>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Applied Scientist, Traffic Quality](<https://www.amazon.jobs/en/jobs/10539787/applied-scientist-traffic-quality>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Applied Scientist-II, Amazon Music - Search Science, Amazon Music – Search Science](<https://www.amazon.jobs/en/jobs/10533954/applied-scientist-ii-amazon-music-search-science-amazon-music-search-science>) | Amazon | Bengaluru, Karnataka, IND |
-|  | [BIE I , FCGT](<https://www.amazon.jobs/en/jobs/10596280/bie-i-fcgt>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [BIE, Speed Benchmarking, CXBT Capability Team](<https://www.amazon.jobs/en/jobs/10560964/bie-speed-benchmarking-cxbt-capability-team>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Analyst II, SPTO Tools, Systems and Automation](<https://www.amazon.jobs/en/jobs/10616235/business-analyst-ii-spto-tools-systems-and-automation>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Business Analyst II, WW FBA, FBA Analytics](<https://www.amazon.jobs/en/jobs/10606827/business-analyst-ii-ww-fba-fba-analytics>) | Amazon | Bengaluru, Karnataka, IND |
@@ -164,6 +171,7 @@
 |  | [Business Analyst Support, AOP Research Science](<https://www.amazon.jobs/en/jobs/10596571/business-analyst-support-aop-research-science>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Analyst-Data Insights, Translation Services Operations](<https://www.amazon.jobs/en/jobs/10460778/business-analyst-data-insights-translation-services-operations>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Business Intel Engineer II, IES CFX & Prime](<https://www.amazon.jobs/en/jobs/10438456/business-intel-engineer-ii-ies-cfx-prime>) | Amazon | Bengaluru, Karnataka, IND |
+|  | [Business Intel Engineer II, IN Prime](<https://www.amazon.jobs/en/jobs/10620691/business-intel-engineer-ii-in-prime>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Intelligence Consultant , AFFS Accounting Onboarding](<https://www.amazon.jobs/en/jobs/10492840/business-intelligence-consultant-affs-accounting-onboarding>) | Amazon | Pune, Maharashtra, IND |
 |  | [Business Intelligence Engineer II](<https://www.amazon.jobs/en/jobs/10594152/business-intelligence-engineer-ii>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Intelligence Engineer II, Compliance Shared Services (CoSS)](<https://www.amazon.jobs/en/jobs/10602691/business-intelligence-engineer-ii-compliance-shared-services-coss>) | Amazon | Bengaluru, Karnataka, IND |
@@ -200,15 +208,16 @@
 |  | [Data Engineer II, CMT](<https://www.amazon.jobs/en/jobs/10499545/data-engineer-ii-cmt>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Data Engineer II, Compliance Shared Services, RISC](<https://www.amazon.jobs/en/jobs/10513733/data-engineer-ii-compliance-shared-services-risc>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Data Engineer II, Conversational Shopping Data Engineering](<https://www.amazon.jobs/en/jobs/10615110/data-engineer-ii-conversational-shopping-data-engineering>) | Amazon | Bengaluru, Karnataka, IND |
-|  | [Data Engineer II, ISS Central Science and Analytics](<https://www.amazon.jobs/en/jobs/10495544/data-engineer-ii-iss-central-science-and-analytics>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Data Engineer II, MIDAS, Digital Acceleration](<https://www.amazon.jobs/en/jobs/10512619/data-engineer-ii-midas-digital-acceleration>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [Data Engineer II, Supply Chain Analytics](<https://www.amazon.jobs/en/jobs/10393550/data-engineer-ii-supply-chain-analytics>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Data Engineer, Agentic Data Platform, Partner Data And Analytics](<https://www.amazon.jobs/en/jobs/10602102/data-engineer-agentic-data-platform-partner-data-and-analytics>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [Data Engineer, Amazon Operations Finance Standardisation and Automation](<https://www.amazon.jobs/en/jobs/10605597/data-engineer-amazon-operations-finance-standardisation-and-automation>) | Amazon | Hyderabad, Telangana, IND |
+|  | [Data Engineer, DIGI - Ads Marketing Finance](<https://www.amazon.jobs/en/jobs/10620674/data-engineer-digi-ads-marketing-finance>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Data Engineer, DIGI - Ads Marketing Finance](<https://www.amazon.jobs/en/jobs/10606082/data-engineer-digi-ads-marketing-finance>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Data Engineer, IN Data Engineering & Analytics](<https://www.amazon.jobs/en/jobs/10609147/data-engineer-in-data-engineering-analytics>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Data Engineer, IN Data Engineering & Analytics](<https://www.amazon.jobs/en/jobs/10576634/data-engineer-in-data-engineering-analytics>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Data Scientist II](<https://www.amazon.jobs/en/jobs/10615771/data-scientist-ii>) | Amazon | Bengaluru, Karnataka, IND |
+|  | [Data Scientist II](<https://www.amazon.jobs/en/jobs/10593723/data-scientist-ii>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Data Scientist II, AWS - Quick](<https://www.amazon.jobs/en/jobs/10602065/data-scientist-ii-aws-quick>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [Data Scientist II, International Seller Services](<https://www.amazon.jobs/en/jobs/10617553/data-scientist-ii-international-seller-services>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Data Scientist II, Seller Fee Science](<https://www.amazon.jobs/en/jobs/10514035/data-scientist-ii-seller-fee-science>) | Amazon | Bengaluru, Karnataka, IND |
@@ -218,6 +227,7 @@
 |  | [Delivery Consultant - Databases, Professional Services](<https://www.amazon.jobs/en/jobs/10459524/delivery-consultant-databases-professional-services>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [EU PPT BI Engineer, EU Production Planning Central Team](<https://www.amazon.jobs/en/jobs/10577126/eu-ppt-bi-engineer-eu-production-planning-central-team>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [FTVx Voice Experience - SDE II, FTVX Team (Voice Experience)](<https://www.amazon.jobs/en/jobs/10466660/ftvx-voice-experience-sde-ii-ftvx-team-voice-experience>) | Amazon | Chennai, Tamil Nadu, IND |
+|  | [German AI Benchmarking Specialist, SP Support , International Seller Growth](<https://www.amazon.jobs/en/jobs/10620601/german-ai-benchmarking-specialist-sp-support-international-seller-growth>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [IT Support Associate](<https://www.amazon.jobs/en/jobs/10516562/it-support-associate>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [IT Support Engineer I](<https://www.amazon.jobs/en/jobs/10454930/it-support-engineer-i>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [IT Support Engineer I](<https://www.amazon.jobs/en/jobs/10447609/it-support-engineer-i>) | Amazon | Bengaluru, Karnataka, IND |
@@ -262,7 +272,6 @@
 |  | [Software Dev Engineer 2](<https://www.amazon.jobs/en/jobs/10535774/software-dev-engineer-2>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Dev Engineer II](<https://www.amazon.jobs/en/jobs/10577073/software-dev-engineer-ii>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Dev Engineer II](<https://www.amazon.jobs/en/jobs/10575745/software-dev-engineer-ii>) | Amazon | Hyderabad, Telangana, IND |
-|  | [Software Dev Engineer II](<https://www.amazon.jobs/en/jobs/10491671/software-dev-engineer-ii>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Dev Engineer II](<https://www.amazon.jobs/en/jobs/10379315/software-dev-engineer-ii>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Dev Engineer II , Last Mile Delivery Prdct&Tech](<https://www.amazon.jobs/en/jobs/10607545/software-dev-engineer-ii-last-mile-delivery-prdct-tech>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Dev Engineer II, Alexa AI](<https://www.amazon.jobs/en/jobs/10603086/software-dev-engineer-ii-alexa-ai>) | Amazon | Bengaluru, Karnataka, IND |
@@ -273,7 +282,6 @@
 |  | [Software Dev Engineer II, Amazon Detail Page](<https://www.amazon.jobs/en/jobs/10579528/software-dev-engineer-ii-amazon-detail-page>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Dev Engineer II, Amazon Freight](<https://www.amazon.jobs/en/jobs/10609140/software-dev-engineer-ii-amazon-freight>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Dev Engineer II, Amazon International Seller Services](<https://www.amazon.jobs/en/jobs/10616301/software-dev-engineer-ii-amazon-international-seller-services>) | Amazon | Hyderabad, Telangana, IND |
-|  | [Software Dev Engineer II, Amazon International Seller Services](<https://www.amazon.jobs/en/jobs/10598513/software-dev-engineer-ii-amazon-international-seller-services>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Dev Engineer II, Amazon Leo](<https://www.amazon.jobs/en/jobs/10572111/software-dev-engineer-ii-amazon-leo>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Dev Engineer II, Amazon Now (Tez)](<https://www.amazon.jobs/en/jobs/10590988/software-dev-engineer-ii-amazon-now-tez>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Dev Engineer II, Amazon Payment Services](<https://www.amazon.jobs/en/jobs/10558766/software-dev-engineer-ii-amazon-payment-services>) | Amazon | Chennai, Tamil Nadu, IND |
@@ -314,6 +322,8 @@
 |  | [Software Development Engineer II , Amazon Pay](<https://www.amazon.jobs/en/jobs/3202055/software-development-engineer-ii-amazon-pay>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II , DA FRK](<https://www.amazon.jobs/en/jobs/10582086/software-development-engineer-ii-da-frk>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, AB ESI](<https://www.amazon.jobs/en/jobs/10617521/software-development-engineer-ii-ab-esi>) | Amazon | Hyderabad, Telangana, IND |
+|  | [Software Development Engineer II, AFT Flow, AFT OB&Flow](<https://www.amazon.jobs/en/jobs/10620123/software-development-engineer-ii-aft-flow-aft-ob-flow>) | Amazon | Bengaluru, Karnataka, IND |
+|  | [Software Development Engineer II, AFT Flow, AFT OB&Flow](<https://www.amazon.jobs/en/jobs/10620122/software-development-engineer-ii-aft-flow-aft-ob-flow>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, AFT Flow, AFT OB&Flow](<https://www.amazon.jobs/en/jobs/10594535/software-development-engineer-ii-aft-flow-aft-ob-flow>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, AFT Sortation, AFT Mansort](<https://www.amazon.jobs/en/jobs/10592289/software-development-engineer-ii-aft-sortation-aft-mansort>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, Account Compliance Tech](<https://www.amazon.jobs/en/jobs/10608163/software-development-engineer-ii-account-compliance-tech>) | Amazon | Bengaluru, Karnataka, IND |
@@ -324,7 +334,6 @@
 |  | [Software Development Engineer II, Amazon](<https://www.amazon.jobs/en/jobs/10403403/software-development-engineer-ii-amazon>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer II, Amazon](<https://www.amazon.jobs/en/jobs/3172711/software-development-engineer-ii-amazon>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, Amazon Business](<https://www.amazon.jobs/en/jobs/10587550/software-development-engineer-ii-amazon-business>) | Amazon | Hyderabad, Telangana, IND |
-|  | [Software Development Engineer II, Amazon FinAuto - Travel & Events](<https://www.amazon.jobs/en/jobs/10580070/software-development-engineer-ii-amazon-finauto-travel-events>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer II, Amazon FinAuto - Travel & Events](<https://www.amazon.jobs/en/jobs/10580072/software-development-engineer-ii-amazon-finauto-travel-events>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer II, Amazon FinAuto - Travel & Events](<https://www.amazon.jobs/en/jobs/10580066/software-development-engineer-ii-amazon-finauto-travel-events>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer II, Amazon FinAuto - Travel & Events](<https://www.amazon.jobs/en/jobs/10565717/software-development-engineer-ii-amazon-finauto-travel-events>) | Amazon | Hyderabad, Telangana, IND |
@@ -342,7 +351,6 @@
 |  | [Software Development Engineer II, EU INTech - Prime and Marketing Tech](<https://www.amazon.jobs/en/jobs/10473120/software-development-engineer-ii-eu-intech-prime-and-marketing-tech>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, EU INTech - Prime and Marketing Tech](<https://www.amazon.jobs/en/jobs/10473118/software-development-engineer-ii-eu-intech-prime-and-marketing-tech>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, Edge Intelli](<https://www.amazon.jobs/en/jobs/10607819/software-development-engineer-ii-edge-intelli>) | Amazon | Bengaluru, Karnataka, IND |
-|  | [Software Development Engineer II, FAI Asset Creation Technology (FACT)](<https://www.amazon.jobs/en/jobs/10609505/software-development-engineer-ii-fai-asset-creation-technology-fact>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer II, FGBS](<https://www.amazon.jobs/en/jobs/10411242/software-development-engineer-ii-fgbs>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer II, Featured Merchant Algorithm](<https://www.amazon.jobs/en/jobs/10617926/software-development-engineer-ii-featured-merchant-algorithm>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, FinTech](<https://www.amazon.jobs/en/jobs/10617178/software-development-engineer-ii-fintech>) | Amazon | Hyderabad, Telangana, IND |
@@ -362,7 +370,6 @@
 |  | [Software Development Engineer II, Timehub Pay Extract](<https://www.amazon.jobs/en/jobs/10562899/software-development-engineer-ii-timehub-pay-extract>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer II, Unified Auth SDK](<https://www.amazon.jobs/en/jobs/10562604/software-development-engineer-ii-unified-auth-sdk>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer II, Workplace Productivity](<https://www.amazon.jobs/en/jobs/10564385/software-development-engineer-ii-workplace-productivity>) | Amazon | Hyderabad, Telangana, IND |
-|  | [Software Development Engineer, AFFS, Amazon](<https://www.amazon.jobs/en/jobs/10425596/software-development-engineer-affs-amazon>) | Amazon | Pune, Maharashtra, IND |
 |  | [Software Development Engineer, AFT External Fulfillment](<https://www.amazon.jobs/en/jobs/10589217/software-development-engineer-aft-external-fulfillment>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer, AFT External Fulfillment](<https://www.amazon.jobs/en/jobs/10589205/software-development-engineer-aft-external-fulfillment>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer, AFT External Fulfillment](<https://www.amazon.jobs/en/jobs/10589197/software-development-engineer-aft-external-fulfillment>) | Amazon | Bengaluru, Karnataka, IND |
@@ -376,12 +383,12 @@
 |  | [Software Development Engineer, Alexa LLM Inference, Capacity, & Efficiency](<https://www.amazon.jobs/en/jobs/10586505/software-development-engineer-alexa-llm-inference-capacity-efficiency>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer, Alexa for Shopping](<https://www.amazon.jobs/en/jobs/10558895/software-development-engineer-alexa-for-shopping>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer, Amazon](<https://www.amazon.jobs/en/jobs/10572015/software-development-engineer-amazon>) | Amazon | Bengaluru, Karnataka, IND |
-|  | [Software Development Engineer, Amazon](<https://www.amazon.jobs/en/jobs/10573003/software-development-engineer-amazon>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer, Amazon Books](<https://www.amazon.jobs/en/jobs/3193935/software-development-engineer-amazon-books>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [Software Development Engineer, Amazon Business India](<https://www.amazon.jobs/en/jobs/10605712/software-development-engineer-amazon-business-india>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer, Amazon Flex](<https://www.amazon.jobs/en/jobs/10568413/software-development-engineer-amazon-flex>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer, Amazon Fulfillment Technology (AFT), Platform Engineering and Services](<https://www.amazon.jobs/en/jobs/10570248/software-development-engineer-amazon-fulfillment-technology-aft-platform-engineering-and-services>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer, Amazon OpenSearch Service - Plugins and Security](<https://www.amazon.jobs/en/jobs/10497207/software-development-engineer-amazon-opensearch-service-plugins-and-security>) | Amazon | Bengaluru, Karnataka, IND |
+|  | [Software Development Engineer, Amazon Photos](<https://www.amazon.jobs/en/jobs/10587759/software-development-engineer-amazon-photos>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer, Amazon Regulatory and Trade Services (ARTS Tech)](<https://www.amazon.jobs/en/jobs/10590891/software-development-engineer-amazon-regulatory-and-trade-services-arts-tech>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer, Amazon Time & Pay Innovation](<https://www.amazon.jobs/en/jobs/10427781/software-development-engineer-amazon-time-pay-innovation>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer, Buyer Fraud Prevention](<https://www.amazon.jobs/en/jobs/10596193/software-development-engineer-buyer-fraud-prevention>) | Amazon | Bengaluru, Karnataka, IND |
@@ -436,9 +443,9 @@
 |  | [Technical Care Associate, AMZ Leo Global Business OPs](<https://www.amazon.jobs/en/jobs/10617803/technical-care-associate-amz-leo-global-business-ops>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Technical Care Associate, AMZ Leo Global Business OPs](<https://www.amazon.jobs/en/jobs/10610095/technical-care-associate-amz-leo-global-business-ops>) | Amazon | Hyderabad, Telangana, IND |
 |  | [WiFi Software Development Engineer, eero](<https://www.amazon.jobs/en/jobs/10558338/wifi-software-development-engineer-eero>) | Amazon | Chennai, Tamil Nadu, IND |
-|  | [WiFi Software Development Engineer, eero](<https://www.amazon.jobs/en/jobs/10558339/wifi-software-development-engineer-eero>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [WiFi Test Engineer, eero](<https://www.amazon.jobs/en/jobs/10617042/wifi-test-engineer-eero>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [Wireless Network Development Engineer, Corporate Network Engineering](<https://www.amazon.jobs/en/jobs/10532199/wireless-network-development-engineer-corporate-network-engineering>) | Amazon | Bengaluru, Karnataka, IND |
+|  | [Risk Modelling Development Specialist](<https://careers.anz.com/job/Bengaluru-Risk-Modelling-Development-Specialist/1370870966/>) | ANZ | Bengaluru, IN |
 |  | [Risk Modelling Validation & Insights Specialist](<https://careers.anz.com/job/Bengaluru-Risk-Modelling-Validation-&-Insights-Specialist/1370766666/>) | ANZ | Bengaluru, IN |
 |  | [Analytics Engineer — Supply Chain (Business Process Re-engineering)](<https://jobs.apple.com/en-in/details/200671360-1052/analytics-engineer-supply-chain-business-process-re-engineering?team=OPMFG>) | Apple | India |
 |  | [Application Reliability Engineer](<https://jobs.apple.com/en-in/details/200683493-0321/application-reliability-engineer?team=SFTWR>) | Apple | India |
@@ -492,7 +499,6 @@
 |  | [Security Operations (SecOps) Engineer](<https://jobs.apple.com/en-in/details/200696589-0321/security-operations-secops-engineer?team=SFTWR>) | Apple | India |
 |  | [Service Reliability Engineer - Applications Support](<https://jobs.apple.com/en-in/details/200608564-0321/service-reliability-engineer-applications-support?team=SFTWR>) | Apple | India |
 |  | [Service Reliability Engineer- Apple Data Platforms](<https://jobs.apple.com/en-in/details/200690961-0321/service-reliability-engineer-apple-data-platforms?team=SFTWR>) | Apple | India |
-|  | [Site Reliability Engineer](<https://jobs.apple.com/en-in/details/200690092-1052/site-reliability-engineer?team=SFTWR>) | Apple | India |
 |  | [Site Reliability Engineer](<https://jobs.apple.com/en-in/details/200684775-1052/site-reliability-engineer?team=SFTWR>) | Apple | India |
 |  | [Site Reliability Engineer](<https://jobs.apple.com/en-in/details/200684782-1052/site-reliability-engineer?team=SFTWR>) | Apple | India |
 |  | [Site Reliability Engineer](<https://jobs.apple.com/en-in/details/200647012-1052/site-reliability-engineer?team=SFTWR>) | Apple | India |
@@ -524,10 +530,6 @@
 |  | [Tableau Developer Analyst, Retail Customer Care](<https://jobs.apple.com/en-in/details/200683195-1052/tableau-developer-analyst-retail-customer-care?team=CORSV>) | Apple | India |
 |  | [Tooling Engineer - Chennai](<https://jobs.apple.com/en-in/details/200637488-3541/tooling-engineer-chennai?team=OPMFG>) | Apple | India |
 |  | [Voice Platform Engineer](<https://jobs.apple.com/en-in/details/200680900-1052/voice-platform-engineer?team=SFTWR>) | Apple | India |
-|  | [Alarm Monitoring Engineer](<https://jobs.ericsson.com/careers/job/563121776386262>) | Ericsson | Noida,Uttar Pradesh,India |
-|  | [Antenna Developer - Resident Engineer](<https://jobs.ericsson.com/careers/job/563121777587544>) | Ericsson | Gurgaon,Haryana,India |
-|  | [Assistant Engineer](<https://jobs.ericsson.com/careers/job/563121777587353>) | Ericsson | Noida,Uttar Pradesh,India |
-|  | [Assistant Engineer - AO](<https://jobs.ericsson.com/careers/job/563121777394707>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [Automation SME](<https://jobs.ericsson.com/careers/job/563121777563348>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [BMC Remedy Developer](<https://jobs.ericsson.com/careers/job/563121777173828>) | Ericsson | Pune,Maharashtra,India |
 |  | [CIAM Engineer (ISIGNUM)](<https://jobs.ericsson.com/careers/job/563121777091200>) | Ericsson | Noida,Uttar Pradesh,India |
@@ -537,15 +539,13 @@
 |  | [Data Scientist](<https://jobs.ericsson.com/careers/job/563121777080585>) | Ericsson | Bangalore,Karnataka,India |
 |  | [Data Scientist](<https://jobs.ericsson.com/careers/job/563121777565837>) | Ericsson | Kolkata,West Bengal,India |
 |  | [DataRobot Platform L2 Operations Support Engineer](<https://jobs.ericsson.com/careers/job/563121777619759>) | Ericsson | Bangalore,Karnataka,India |
-|  | [Domain Support Specialist-RAN](<https://jobs.ericsson.com/careers/job/563121777642927>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [Engineer Packet Core](<https://jobs.ericsson.com/careers/job/563121777668578>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [Engineer- IP](<https://jobs.ericsson.com/careers/job/563121777633375>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [Engineer- IP](<https://jobs.ericsson.com/careers/job/563121777681870>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [Engineer- IP](<https://jobs.ericsson.com/careers/job/563121777633710>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [Experienced 5G Baseband Developer - Layer 2](<https://jobs.ericsson.com/careers/job/563121775783811>) | Ericsson | Bangalore,Karnataka,India |
 |  | [Grafana Developer](<https://jobs.ericsson.com/careers/job/563121777078974>) | Ericsson | Bangalore,Karnataka,India |
-|  | [IAM Engineer- Entra ID](<https://jobs.ericsson.com/careers/job/563121776995022>) | Ericsson | Noida,Uttar Pradesh,India |
-|  | [IAM- on prem AD](<https://jobs.ericsson.com/careers/job/563121776459189>) | Ericsson | Bangalore,Karnataka,India |
+|  | [IP Security Engineer](<https://jobs.ericsson.com/careers/job/563121777553587>) | Ericsson | Noida,Uttar Pradesh,India; Gurgaon,Haryana,India; Pune,Maha… |
 |  | [Integration Engineer -ELK](<https://jobs.ericsson.com/careers/job/563121777597781>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [L2 Operation Engineer-NC BSS Suite](<https://jobs.ericsson.com/careers/job/563121777289364>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [L2 Support Engineer(OCS)](<https://jobs.ericsson.com/careers/job/563121777605134>) | Ericsson | Noida,Uttar Pradesh,India; Bangalore,Karnataka,India |
@@ -570,7 +570,6 @@
 |  | [Cloud Developer II](<https://careers.honeywell.com/en/sites/Honeywell/job/162196>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Data Scientist II](<https://careers.honeywell.com/en/sites/Honeywell/job/161174>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [IT Analyst II](<https://careers.honeywell.com/en/sites/Honeywell/job/162705>) | Honeywell | Bengaluru, Karnataka, India |
-|  | [Software Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/162690>) | Honeywell | Pune, Maharashtra, India |
 |  | [Software Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/162766>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Software Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/162787>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Software Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/161151>) | Honeywell | Bengaluru, Karnataka, India |
@@ -578,7 +577,6 @@
 |  | [Software Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/161707>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Systems Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/161701>) | Honeywell | Pune, Maharashtra, India |
 |  | [Systems Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/160911>) | Honeywell | Chennai, Tamil Nadu, India |
-|  | [Systems Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/162713>) | Honeywell | Pune, Maharashtra, India |
 |  | [Systems Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/162711>) | Honeywell | Pune, Maharashtra, India |
 |  | [Systems Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/162848>) | Honeywell | Pune, Maharashtra, India |
 |  | [Systems Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/162575>) | Honeywell | Pune, Maharashtra, India |
@@ -594,6 +592,7 @@
 |  | [Research Engineer](<https://globalcareers.lge.com/jobs/a69e9d8c75b99e>) | LG | Bengaluru, India |
 |  | [Application Engineer - Signal Processing & HDL](<https://in.linkedin.com/jobs/view/application-engineer-signal-processing-hdl-at-mathworks-4485091383>) | Mathworks | Bengaluru, Karnataka, India |
 |  | [Application Engineer: AI - Industrial Automation](<https://in.linkedin.com/jobs/view/application-engineer-ai-industrial-automation-at-mathworks-4478612360>) | Mathworks | Bengaluru, Karnataka, India |
+|  | [Information Security Analyst - Cloud & AppSec](<https://in.linkedin.com/jobs/view/information-security-analyst-cloud-appsec-at-mathworks-4484914333>) | Mathworks | Hyderabad, Telangana, India |
 |  | [Information Security Analyst - Exposure Management](<https://in.linkedin.com/jobs/view/information-security-analyst-exposure-management-at-mathworks-4470562361>) | Mathworks | Hyderabad, Telangana, India |
 |  | [Online Course Developer](<https://in.linkedin.com/jobs/view/online-course-developer-at-mathworks-4494573088>) | Mathworks | Bengaluru, Karnataka, India |
 |  | [Software Engineer - Simulation Deployment Agentic Workflows](<https://in.linkedin.com/jobs/view/software-engineer-simulation-deployment-agentic-workflows-at-mathworks-4420122950>) | Mathworks | Bengaluru, Karnataka, India |
@@ -612,21 +611,18 @@
 |  | [Security Researcher II](<https://apply.careers.microsoft.com/careers/job/1970393557074545>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Site Reliability Engineer 2](<https://apply.careers.microsoft.com/careers/job/1970393556926840>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Site Reliability Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393556955821>) | Microsoft | India, Telangana, Hyderabad; India, Karnataka, Bangalore; I… |
-|  | [Software Engineer](<https://apply.careers.microsoft.com/careers/job/1970393557050960>) | Microsoft | India, Telangana, Hyderabad |
-|  | [Software Engineer](<https://apply.careers.microsoft.com/careers/job/1970393556913319>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Software Engineer - II - Windows Systems](<https://apply.careers.microsoft.com/careers/job/1970393556971410>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Software Engineer 2](<https://apply.careers.microsoft.com/careers/job/1970393557106306>) | Microsoft | India, Telangana, Hyderabad; India, Uttar Pradesh, Noida |
 |  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557041948>) | Microsoft | India, Telangana, Hyderabad; India, Uttar Pradesh, Noida; I… |
-|  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557084048>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557078654>) | Microsoft | India, Karnataka, Bangalore |
+|  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557084048>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Software Engineering](<https://apply.careers.microsoft.com/careers/job/1970393557050388>) | Microsoft | India, Multiple Locations, Multiple Locations |
 |  | [Software Engineering](<https://apply.careers.microsoft.com/careers/job/1970393557108813>) | Microsoft | India, Multiple Locations, Multiple Locations; India, Telan… |
-|  | [Software Engineering IC3](<https://apply.careers.microsoft.com/careers/job/1970393557109483>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Solution Engineering](<https://apply.careers.microsoft.com/careers/job/1970393556997822>) | Microsoft | India, Haryana, Gurgaon |
 |  | [Solution Engineering - Security](<https://apply.careers.microsoft.com/careers/job/1970393557023662>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Strategic Account Technology Strategist](<https://apply.careers.microsoft.com/careers/job/1970393557113744>) | Microsoft | India, Karnataka, Bangalore |
-|  | [Technical Support Engineering](<https://apply.careers.microsoft.com/careers/job/1970393557112744>) | Microsoft | India, Uttar Pradesh, Noida |
 |  | [Technical Support Engineering - Directory Services](<https://apply.careers.microsoft.com/careers/job/1970393557041447>) | Microsoft | India, Karnataka, Bangalore |
+|  | [Technical Support Engineering Azure App Services OSS](<https://apply.careers.microsoft.com/careers/job/1970393557050148>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Advanced Services Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/351421>) | Oracle | BENGALURU, KARNATAKA, India |
 |  | [Advanced Services Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/351432>) | Oracle | BENGALURU, KARNATAKA, India |
 |  | [Advanced Services Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/351431>) | Oracle | BENGALURU, KARNATAKA, India |
@@ -644,9 +640,9 @@
 |  | [Data Migration Engineer II](<https://careers.oracle.com/en/sites/jobsearch/job/351843>) | Oracle | BENGALURU, KARNATAKA, India |
 |  | [Data Systems Software Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/351420>) | Oracle | BENGALURU, KARNATAKA, India |
 |  | [Oracle Autonomous Database Site Reliability Engineer](<https://careers.oracle.com/en/sites/jobsearch/job/348044>) | Oracle | India; BENGALURU, KARNATAKA, India |
+|  | [Oracle Autonomous Database Site Reliability Engineer](<https://careers.oracle.com/en/sites/jobsearch/job/352432>) | Oracle | India; HYDERABAD, TELANGANA, India; BENGALURU, KARNATAKA, I… |
 |  | [Oracle Autonomous Database Site Reliability Engineer](<https://careers.oracle.com/en/sites/jobsearch/job/351336>) | Oracle | India; BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, I… |
 |  | [Oracle Autonomous Database Site Reliability Engineer](<https://careers.oracle.com/en/sites/jobsearch/job/350520>) | Oracle | India; HYDERABAD, TELANGANA, India |
-|  | [Oracle Autonomous Database Site Reliability Engineer](<https://careers.oracle.com/en/sites/jobsearch/job/350308>) | Oracle | India; BENGALURU, KARNATAKA, India |
 |  | [Oracle Autonomous Database Site Reliability Engineer](<https://careers.oracle.com/en/sites/jobsearch/job/350289>) | Oracle | India; BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, I… |
 |  | [Oracle Autonomous Database Site Reliability Engineer](<https://careers.oracle.com/en/sites/jobsearch/job/350290>) | Oracle | India; BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, I… |
 |  | [Platform Software Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/352278>) | Oracle | BENGALURU, KARNATAKA, India |
@@ -704,14 +700,11 @@
 |  | [XR Software Engineer (All Levels - Multiple Positions)](<https://careers.qualcomm.com/careers/job/446721052756>) | Qualcomm | Bangalore, India |
 |  | [XR System Test Engineer](<https://careers.qualcomm.com/careers/job/446721035926>) | Qualcomm | Bangalore, India |
 |  | [ABAP AI Developer - Industry AI - Energy and Natural Resources](<https://jobs.sap.com/en/jobs/744000164722679/abap-ai-developer-industry-ai-energy-and-natural-resources/>) | SAP | Gurgaon, India |
-|  | [ABAP Developer with AI](<https://careers.sap.com/job/Bangalore-ABAP-Developer-with-AI-560066/1463016133/>) | SAP | Bangalore, IN, 560066 |
 |  | [Application Engineering Specialist](<https://jobs.sap.com/en/jobs/744000163653490/application-engineering-specialist/>) | SAP | Bangalore, India |
 |  | [Application Engineering Specialist](<https://jobs.sap.com/en/jobs/744000163272234/application-engineering-specialist/>) | SAP | Bangalore, India |
 |  | [Application Engineering Specialist - Java, Node.js & REST or GraphQL](<https://jobs.sap.com/en/jobs/744000164726868/application-engineering-specialist-java-nodejs-rest-or-graphql/>) | SAP | Bengaluru, India |
 |  | [Business Processes Consultant-SAP Cloud Application Services-T2-Pune](<https://jobs.sap.com/en/jobs/744000163804709/business-processes-consultant-sap-cloud-application-services-t2-pune/>) | SAP | Pune, India |
 |  | [Consultant in Data Analytics, Datasphere & AI Domain - Bangalore/Gurgaon](<https://careers.sap.com/job/Gurgaon-Consultant-in-Data-Analytics%2C-Datasphere-&-AI-Domain-BangaloreGurgaon-122002/1403950833/>) | SAP | Gurgaon, IN, 122002 |
-|  | [Data and Applied Scientist](<https://jobs.sap.com/en/jobs/744000165037209/data-and-applied-scientist/>) | SAP | Bangalore, India |
-|  | [Data and Applied Scientist](<https://jobs.sap.com/en/jobs/744000163749359/data-and-applied-scientist/>) | SAP | Bengaluru, India |
 |  | [Data and Applied Scientist](<https://jobs.sap.com/en/jobs/744000163697124/data-and-applied-scientist/>) | SAP | Bangalore, India |
 |  | [Forward Deployed Data Scientist](<https://jobs.sap.com/en/jobs/744000164960640/forward-deployed-data-scientist/>) | SAP | Bengaluru, India |
 |  | [IT Technology Services Specialist](<https://careers.sap.com/job/Bangalore-IT-Technology-Services-Specialist-560066/1426916233/>) | SAP | Bangalore, IN, 560066 |
@@ -719,7 +712,6 @@
 |  | [Platform Engineer - Java Developer & Elastic Search](<https://careers.sap.com/job/Bangalore-Platform-Engineer-Java-Developer-&-Elastic-Search-560103/1400329933/>) | SAP | Bangalore, IN, 560103 |
 |  | [Platform Engineering Specialist](<https://jobs.sap.com/en/jobs/744000163809521/platform-engineering-specialist/>) | SAP | Bangalore, India |
 |  | [Security AI Developer](<https://careers.sap.com/job/Bangalore-Security-AI-Developer-560066/1452354533/>) | SAP | Bangalore, IN, 560066 |
-|  | [AI/ML Engineer](<https://careers.ti.com/en/sites/CX/job/25020450>) | Texas Instruments | Bengaluru, Karnataka, India |
 |  | [AVV Engineer](<https://careers.ti.com/en/sites/CX/job/25018765>) | Texas Instruments | Bengaluru, Karnataka, India |
 |  | [Application Developer](<https://careers.ti.com/en/sites/CX/job/25018046>) | Texas Instruments | Bengaluru, Karnataka, India |
 |  | [Applications Engineer](<https://careers.ti.com/en/sites/CX/job/25017673>) | Texas Instruments | Bengaluru, Karnataka, India |
@@ -750,33 +742,33 @@
 
 | Company | Status | Fetched | In cities | Matched | New |
 |---|---|---:|---:|---:|---:|
-| Amazon | OK | 2005 | 1602 | 428 | 5 |
-| ANZ | OK | 12 | 12 | 1 | 0 |
-| Apple | OK | 191 | 191 | 88 | 0 |
-| Ericsson | OK | 101 | 101 | 36 | 0 |
-| EY | OK | 250 | 232 | 2 | 2 |
+| Amazon | OK | 2015 | 1616 | 431 | 13 |
+| ANZ | OK | 12 | 12 | 2 | 0 |
+| Apple | OK | 190 | 190 | 86 | 0 |
+| Ericsson | OK | 93 | 93 | 30 | 0 |
+| EY | OK | 250 | 235 | 1 | 0 |
 | FourKites | OK | 9 | 3 | 0 | 0 |
 | Honda | OK | 1 | 1 | 1 | 0 |
-| Honeywell | OK | 260 | 239 | 88 | 0 |
+| Honeywell | OK | 259 | 236 | 83 | 0 |
 | IBM | OK | 1 | 0 | 0 | 0 |
 | LG | OK | 22 | 22 | 5 | 0 |
-| Microsoft | OK | 185 | 185 | 33 | 0 |
-| NielsenIQ | OK | 90 | 7 | 0 | 0 |
-| Oracle | OK | 479 | 392 | 39 | 2 |
+| Microsoft | OK | 183 | 183 | 35 | 5 |
+| NielsenIQ | OK | 90 | 9 | 1 | 1 |
+| Oracle | OK | 480 | 394 | 38 | 2 |
 | Pimic AI | OK | 4 | 3 | 1 | 0 |
 | Qualcomm | OK | 509 | 507 | 50 | 0 |
-| SAP | OK | 89 | 88 | 16 | 0 |
-| Texas Instruments | OK | 113 | 113 | 35 | 0 |
-| Western Digital | OK | 6 | 6 | 1 | 0 |
+| SAP | OK | 87 | 87 | 14 | 1 |
+| Texas Instruments | OK | 112 | 112 | 34 | 0 |
+| Western Digital | OK | 7 | 7 | 1 | 0 |
 | Carl Zeiss | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | Cisco | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
-| GlobalFoundries | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
-| LinkedIn | PARTIAL — LinkedIn rate-limited (429) after 10 results | 10 | 10 | 0 | 0 |
+| GlobalFoundries | PARTIAL — stopped at 20/80 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 20 | 18 | 1 | 0 |
+| LinkedIn | PARTIAL — LinkedIn rate-limited (429) after 20 results | 20 | 20 | 0 | 0 |
 | Marvell | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
-| Mathworks | PARTIAL — LinkedIn rate-limited (429) after 20 results | 20 | 20 | 7 | 0 |
+| Mathworks | PARTIAL — LinkedIn rate-limited (429) after 80 results | 28 | 28 | 8 | 0 |
 | Nvidia | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | Samsung | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | Visa | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
-| Walmart | PARTIAL — stopped at 20/180 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 20 | 20 | 0 | 0 |
+| Walmart | PARTIAL — stopped at 40/181 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 40 | 40 | 0 | 0 |
 
 </details>
