@@ -1,6 +1,6 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-12-04 21:15:17
-Total Postings Found: 22 | Internships: 0 | Freshers (0-1y): 2 | Full-Time (1-3y): 20
+JOB MONITOR RESULTS — 2026-12-05 11:10:50
+Total Postings Found: 7 | Internships: 0 | Freshers (0-1y): 1 | Full-Time (1-3y): 6
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
 In VS Code, Ctrl+Click a link below to open it.
@@ -10,259 +10,119 @@ In VS Code, Ctrl+Click a link below to open it.
 🎓 SECTION 2: FRESHERS & EARLY TALENT (0-1 YRS) (Priority 2)
 ================================================================================
 
-[1] AMAZON
+[1] ORACLE
 --------------------------------------------------------------------------------
-  Title:       Data Engineer I, ISS Central Science and Analytics
-  Location:    Bengaluru, Karnataka, IND
-  Department:  no-business-category
-  Experience:  1+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[2] NIELSENIQ
---------------------------------------------------------------------------------
-  Title:       Coding Associate (Open End Coding/Verbatim Coding)
-  Location:    Gurgaon, in
+  Title:       Application Solution Developer 1
+  Location:    BENGALURU, KARNATAKA, India
   Department:  N/A
-  Job Link:    https://jobs.smartrecruiters.com/NielsenIQ/744000165175069
-  Career Site: https://jobs.smartrecruiters.com/NielsenIQ
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/352828
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
 --------------------------------------------------------------------------------
 
 ================================================================================
 💼 SECTION 3: FULL-TIME TECH ROLES (1-3 YRS) (Priority 3)
 ================================================================================
 
+[2] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Intelligence Engineer
+  Location:    Hyderabad, Telangana, IND
+  Department:  operations
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10621548/business-intelligence-engineer
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
 [3] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Business Intelligence Engineer, eCS Data Engineering and Analytics
+  Title:       Quality Assurance Engineer, IES Prime Tech
   Location:    Bengaluru, Karnataka, IND
-  Department:  ecp
-  Job Link:    https://www.amazon.jobs/en/jobs/10620789/business-intelligence-engineer-ecs-data-engineering-and-analytics
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[4] AMAZON
---------------------------------------------------------------------------------
-  Title:       DCO Tech 3, HYD-Infinity - DCO
-  Location:    Hyderabad, Telangana, IND
-  Department:  aws
+  Department:  retail
   Experience:  2+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10619840/dco-tech-3-hyd-infinity-dco
+  Job Link:    https://www.amazon.jobs/en/jobs/10600973/quality-assurance-engineer-ies-prime-tech
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[5] AMAZON
+[4] EY
 --------------------------------------------------------------------------------
-  Title:       Data Engineer, LeaseTech
-  Location:    Bengaluru, Karnataka, IND
-  Department:  finance
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10515087/data-engineer-leasetech
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[6] AMAZON
---------------------------------------------------------------------------------
-  Title:       Investigation Specialist-IT, PSME ABBO Verification Operations-Variable
-  Location:    Bengaluru, Karnataka, IND
-  Department:  kindlecontent
-  Job Link:    https://www.amazon.jobs/en/jobs/10620866/investigation-specialist-it-psme-abbo-verification-operations-variable
-  Career Site: https://www.amazon.jobs/en/search?country=IND
+  Title:       Consultant - Assurance - ASU - TR - Technology Risk - Mumbai/ Pune/ Gurgaon/Chennai / BLR
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Assurance-ASU-TR-Technology-Risk-Mumbai-Pune-GurgaonChennai-BLR-MH-400028/1454981833/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
-[7] AMAZON
+[5] EY
 --------------------------------------------------------------------------------
-  Title:       Investigation Specialist-IT, PSME ABBO Verification Operations-Variable
-  Location:    Bengaluru, Karnataka, IND
-  Department:  kindlecontent
-  Job Link:    https://www.amazon.jobs/en/jobs/10620865/investigation-specialist-it-psme-abbo-verification-operations-variable
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[8] AMAZON
---------------------------------------------------------------------------------
-  Title:       Investigation Specialist-IT, PSME ABBO Verification Operations-Variable
-  Location:    Hyderabad, Telangana, IND
-  Department:  kindlecontent
-  Job Link:    https://www.amazon.jobs/en/jobs/10620864/investigation-specialist-it-psme-abbo-verification-operations-variable
-  Career Site: https://www.amazon.jobs/en/search?country=IND
+  Title:       QE_Automation Testing_HYD
+  Location:    Chennai, TN, IN, 600089 +1 more…
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Chennai-QE_Automation-Testing_HYD-TN-600089/1455022533/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
-[9] AMAZON
+[6] ORACLE
 --------------------------------------------------------------------------------
-  Title:       Investigation Specialist-IT, PSME ABBO Verification Operations-Variable
-  Location:    Hyderabad, Telangana, IND
-  Department:  kindlecontent
-  Job Link:    https://www.amazon.jobs/en/jobs/10620863/investigation-specialist-it-psme-abbo-verification-operations-variable
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[10] AMAZON
---------------------------------------------------------------------------------
-  Title:       Software Development Engineer - II, Sales Technology, Amazon Advertising
-  Location:    Bengaluru, Karnataka, IND
-  Department:  advertising
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10621367/software-development-engineer-ii-sales-technology-amazon-advertising
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[11] AMAZON
---------------------------------------------------------------------------------
-  Title:       Software Development Engineer II, Amazon Business
-  Location:    Hyderabad, Telangana, IND
-  Department:  amazon-business
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10620731/software-development-engineer-ii-amazon-business
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[12] AMAZON
---------------------------------------------------------------------------------
-  Title:       Software Development Engineer II, EU Off-Amazon Selection, EU International Technologies (EU INTech)
-  Location:    Hyderabad, Telangana, IND
-  Department:  amazon-business
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10605152/software-development-engineer-ii-eu-off-amazon-selection-eu-international-technologies-eu-intech
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[13] AMAZON
---------------------------------------------------------------------------------
-  Title:       Software Development Engineer II, Selling Partner Promotions, Selling Partner Promotions
-  Location:    Bengaluru, Karnataka, IND
-  Department:  no-business-category
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10620766/software-development-engineer-ii-selling-partner-promotions-selling-partner-promotions
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[14] AMAZON
---------------------------------------------------------------------------------
-  Title:       Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra)
-  Location:    Bengaluru, Karnataka, IND
-  Department:  advertising
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[15] MICROSOFT
---------------------------------------------------------------------------------
-  Title:       Data Analyst II
-  Location:    India, Telangana, Hyderabad
-  Department:  Data Analytics
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557106741
-  Career Site: https://careers.microsoft.com
---------------------------------------------------------------------------------
-
-[16] MICROSOFT
---------------------------------------------------------------------------------
-  Title:       Software Engineer II
-  Location:    India, Telangana, Hyderabad
-  Department:  Software Engineering
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557109482
-  Career Site: https://careers.microsoft.com
---------------------------------------------------------------------------------
-
-[17] MICROSOFT
---------------------------------------------------------------------------------
-  Title:       Software Engineer II - AI/ML Infrastructure CoreAI
-  Location:    India, Karnataka, Bangalore
-  Department:  Software Engineering
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557114738
-  Career Site: https://careers.microsoft.com
---------------------------------------------------------------------------------
-
-[18] MICROSOFT
---------------------------------------------------------------------------------
-  Title:       Software Engineer- II
-  Location:    India, Telangana, Hyderabad
-  Department:  Software Engineering
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557079376
-  Career Site: https://careers.microsoft.com
---------------------------------------------------------------------------------
-
-[19] MICROSOFT
---------------------------------------------------------------------------------
-  Title:       Support Escalation Engineer
-  Location:    India, Telangana, Hyderabad
-  Department:  Technical Support Engineering
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557050152
-  Career Site: https://careers.microsoft.com
---------------------------------------------------------------------------------
-
-[20] ORACLE
---------------------------------------------------------------------------------
-  Title:       Network Developer 2
+  Title:       Application Software Engineer 2
   Location:    BENGALURU, KARNATAKA, India
   Department:  N/A
-  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/341673
+  Experience:  2+ years (from description)
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/352779
   Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
 --------------------------------------------------------------------------------
 
-[21] ORACLE
+[7] ORACLE
 --------------------------------------------------------------------------------
-  Title:       Support Engineer 2
+  Title:       Application Software Engineer 2
   Location:    BENGALURU, KARNATAKA, India
   Department:  N/A
-  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/348471
+  Experience:  2+ years (from description)
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/352783
   Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
---------------------------------------------------------------------------------
-
-[22] SAP
---------------------------------------------------------------------------------
-  Title:       AI Platform Engineering Specialist- 3- 6 yrs.
-  Location:    Bangalore, India
-  Department:  Accounting/Auditing
-  Experience:  3+ years (from description)
-  Job Link:    https://jobs.sap.com/en/jobs/744000165223584/ai-platform-engineering-specialist-3-6-yrs/
-  Career Site: https://jobs.sap.com/en/jobs/?country=India
 --------------------------------------------------------------------------------
 
 ================================================================================
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              2015   1616    431    13    41   17.2
-  ANZ                  OK                12     12      2     0     0    0.7
-  Apple                OK               190    190     86     0     0   46.2
-  Ericsson             OK                93     93     30     0     0    8.9
-  EY                   OK               250    235      1     0     0    3.8
+  Amazon               OK              2010   1611    432     2    41   15.3
+  ANZ                  OK                12     12      2     0     0    0.9
+  Apple                OK               190    190     86     0     0   45.1
+  Ericsson             OK                92     92     30     0     0    8.3
+  EY                   OK               250    212      2     2     0    2.8
   FourKites            OK                 9      3      0     0     0    0.2
-  Honda                OK                 1      1      1     0     0   16.4
-  Honeywell            OK               259    236     83     0    49    5.6
-  IBM                  OK                 1      0      0     0     0    0.8
-  LG                   OK                22     22      5     0     0    9.7
-  Microsoft            OK               183    183     35     5     0  100.8
-  NielsenIQ            OK                90      9      1     1     0    0.3
-  Oracle               OK               480    394     38     2     3   11.7
-  Pimic AI             OK                 4      3      1     0     0    2.5
-  Qualcomm             OK               509    507     50     0     0   62.6
-  SAP                  OK                87     87     14     1     0    5.0
-  Texas Instruments    OK               112    112     34     0     7    2.7
+  Honda                OK                 1      1      1     0     0   16.9
+  Honeywell            OK               254    232     83     0    49    5.0
+  IBM                  OK                 1      0      0     0     0    0.7
+  LG                   OK                22     22      5     0     0   10.5
+  Microsoft            OK               183    183     35     0     0   69.9
+  NielsenIQ            OK                90      9      1     0     0    0.3
+  Oracle               OK               500    414     41     3     3   11.4
+  Pimic AI             OK                 4      3      1     0     0    0.8
+  Qualcomm             OK               509    507     50     0     0  160.3
+  SAP                  OK                87     87     14     0     0    4.7
+  Texas Instruments    OK               112    112     34     0     7    2.1
   Western Digital      OK                 7      7      1     0     0    0.3
   Carl Zeiss           ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Cisco                ERROR              0      0      0     0     0   27.3
+  Cisco                ERROR              0      0      0     0     0   47.3
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  GlobalFoundries      PARTIAL           20     18      1     0     1   29.3
-      -> stopped at 20/80 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  LinkedIn             PARTIAL           20     20      0     0     0    5.1
-      -> LinkedIn rate-limited (429) after 20 results
-  Marvell              ERROR              0      0      0     0     0   20.8
+  GlobalFoundries      ERROR              0      0      0     0     0   48.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Mathworks            PARTIAL           28     28      8     0     0   20.2
-      -> LinkedIn rate-limited (429) after 80 results
-  Nvidia               ERROR              0      0      0     0     0   14.3
+  LinkedIn             PARTIAL           10     10      0     0     0    3.8
+      -> LinkedIn rate-limited (429) after 10 results
+  Marvell              ERROR              0      0      0     0     0   42.1
+      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Mathworks            PARTIAL           28     28      8     0     0    6.3
+      -> LinkedIn rate-limited (429) after 30 results
+  Nvidia               ERROR              0      0      0     0     0   36.3
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Samsung              ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Visa                 ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Walmart              PARTIAL           40     40      0     0     0   30.7
-      -> stopped at 40/181 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Walmart              ERROR              0      0      0     0     0   32.4
+      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
   Match = passed role filters, New = not seen before, >Exp = dropped because the
