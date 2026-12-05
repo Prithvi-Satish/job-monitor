@@ -1,128 +1,220 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-12-05 11:10:50
-Total Postings Found: 7 | Internships: 0 | Freshers (0-1y): 1 | Full-Time (1-3y): 6
+JOB MONITOR RESULTS — 2026-12-05 20:57:30
+Total Postings Found: 18 | Internships: 0 | Freshers (0-1y): 0 | Full-Time (1-3y): 18
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
 In VS Code, Ctrl+Click a link below to open it.
 ================================================================================
 
 ================================================================================
-🎓 SECTION 2: FRESHERS & EARLY TALENT (0-1 YRS) (Priority 2)
-================================================================================
-
-[1] ORACLE
---------------------------------------------------------------------------------
-  Title:       Application Solution Developer 1
-  Location:    BENGALURU, KARNATAKA, India
-  Department:  N/A
-  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/352828
-  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
---------------------------------------------------------------------------------
-
-================================================================================
 💼 SECTION 3: FULL-TIME TECH ROLES (1-3 YRS) (Priority 3)
 ================================================================================
 
-[2] AMAZON
+[1] CISCO
 --------------------------------------------------------------------------------
-  Title:       Business Intelligence Engineer
-  Location:    Hyderabad, Telangana, IND
-  Department:  operations
-  Experience:  2+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10621548/business-intelligence-engineer
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[3] AMAZON
---------------------------------------------------------------------------------
-  Title:       Quality Assurance Engineer, IES Prime Tech
-  Location:    Bengaluru, Karnataka, IND
-  Department:  retail
-  Experience:  2+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10600973/quality-assurance-engineer-ies-prime-tech
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[4] EY
---------------------------------------------------------------------------------
-  Title:       Consultant - Assurance - ASU - TR - Technology Risk - Mumbai/ Pune/ Gurgaon/Chennai / BLR
-  Location:    Mumbai, MH, IN, 400028
+  Title:       Cloud Engineer
+  Location:    Bangalore, India
   Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Assurance-ASU-TR-Technology-Risk-Mumbai-Pune-GurgaonChennai-BLR-MH-400028/1454981833/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Cloud-Engineer_2031649-1
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
 --------------------------------------------------------------------------------
 
-[5] EY
+[2] CISCO
 --------------------------------------------------------------------------------
-  Title:       QE_Automation Testing_HYD
-  Location:    Chennai, TN, IN, 600089 +1 more…
+  Title:       Software Engineer
+  Location:    Bangalore, India
   Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Chennai-QE_Automation-Testing_HYD-TN-600089/1455022533/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031359
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
 --------------------------------------------------------------------------------
 
-[6] ORACLE
+[3] CISCO
 --------------------------------------------------------------------------------
-  Title:       Application Software Engineer 2
-  Location:    BENGALURU, KARNATAKA, India
+  Title:       Software Engineer
+  Location:    Bangalore, India
   Department:  N/A
-  Experience:  2+ years (from description)
-  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/352779
-  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031357
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
 --------------------------------------------------------------------------------
 
-[7] ORACLE
+[4] CISCO
 --------------------------------------------------------------------------------
-  Title:       Application Software Engineer 2
-  Location:    BENGALURU, KARNATAKA, India
+  Title:       Software Engineer
+  Location:    Bangalore, India
   Department:  N/A
-  Experience:  2+ years (from description)
-  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/352783
-  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027886
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[5] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031516-2
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[6] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030521
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[7] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031354
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[8] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031208-1
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[9] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030565
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[10] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030911
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[11] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027860
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[12] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer (SRE)
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer--SRE-_2029076
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[13] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer (Test, Automation,Wireless)
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer--Test--Automation-Wireless-_2030252
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[14] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer - Python, RAG, LLM, AI/Gen AI, Snowflake
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030402-1
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[15] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer - Wi-Fi QA test automation
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---Wi-Fi-QA-test-automation_2030040-1
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[16] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer - Wi-Fi QA test automation
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---Wi-Fi-QA-test-automation_2031257-1
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[17] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer - Wi-Fi QA test automation (Open)
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---Wi-Fi-QA-test-automation--Open-_2031259
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[18] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer- QA, Automation, Python, L2, L3, Network layer, Dataplane
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer--QA--Automation--Python--L2--L3--Network-layer--Dataplane_2032549-1
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
 --------------------------------------------------------------------------------
 
 ================================================================================
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              2010   1611    432     2    41   15.3
-  ANZ                  OK                12     12      2     0     0    0.9
-  Apple                OK               190    190     86     0     0   45.1
+  Amazon               OK              2010   1611    432     0    41   18.8
+  ANZ                  OK                11     11      2     0     0    1.1
+  Apple                OK               190    190     86     0     0   45.5
   Ericsson             OK                92     92     30     0     0    8.3
-  EY                   OK               250    212      2     2     0    2.8
-  FourKites            OK                 9      3      0     0     0    0.2
-  Honda                OK                 1      1      1     0     0   16.9
+  EY                   OK               250    212      2     0     0    3.2
+  FourKites            OK                 9      3      0     0     0    0.3
   Honeywell            OK               254    232     83     0    49    5.0
-  IBM                  OK                 1      0      0     0     0    0.7
-  LG                   OK                22     22      5     0     0   10.5
-  Microsoft            OK               183    183     35     0     0   69.9
-  NielsenIQ            OK                90      9      1     0     0    0.3
-  Oracle               OK               500    414     41     3     3   11.4
-  Pimic AI             OK                 4      3      1     0     0    0.8
-  Qualcomm             OK               509    507     50     0     0  160.3
+  IBM                  OK                 1      0      0     0     0    0.5
+  LG                   OK                22     22      5     0     0    5.2
+  Microsoft            OK               181    181     34     0     0   34.6
+  NielsenIQ            OK                89      9      1     0     0    0.2
+  Oracle               OK               501    415     41     0     3   10.6
+  Pimic AI             OK                 4      3      1     0     0    1.7
+  Qualcomm             OK               509    507     50     0     0   98.2
   SAP                  OK                87     87     14     0     0    4.7
-  Texas Instruments    OK               112    112     34     0     7    2.1
+  Texas Instruments    OK               112    112     34     0     7    2.0
   Western Digital      OK                 7      7      1     0     0    0.3
   Carl Zeiss           ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Cisco                ERROR              0      0      0     0     0   47.3
+  Cisco                PARTIAL           60     56     20    18     0   27.5
+      -> stopped at 60/367 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  GlobalFoundries      ERROR              0      0      0     0     0   24.5
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  GlobalFoundries      ERROR              0      0      0     0     0   48.0
+  Honda                ERROR              0      0      0     0     0   32.3
+      -> FetchError: Honda Cars India: 404 Client Error: Not Found for url: https://www.hondacarindia.com/api/getJobOpenings; HMSI: HMSI careers page did not render
+  LinkedIn             PARTIAL           20     20      0     0     0    7.2
+      -> LinkedIn rate-limited (429) after 20 results
+  Marvell              ERROR              0      0      0     0     0   18.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  LinkedIn             PARTIAL           10     10      0     0     0    3.8
-      -> LinkedIn rate-limited (429) after 10 results
-  Marvell              ERROR              0      0      0     0     0   42.1
-      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Mathworks            PARTIAL           28     28      8     0     0    6.3
-      -> LinkedIn rate-limited (429) after 30 results
-  Nvidia               ERROR              0      0      0     0     0   36.3
+  Mathworks            PARTIAL           28     28      8     0     0   10.1
+      -> LinkedIn rate-limited (429) after 60 results
+  Nvidia               ERROR              0      0      0     0     0   14.7
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Samsung              ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Visa                 ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Walmart              ERROR              0      0      0     0     0   32.4
-      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Walmart              PARTIAL           40     40      0     0     0   31.3
+      -> stopped at 40/179 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
   Match = passed role filters, New = not seen before, >Exp = dropped because the
