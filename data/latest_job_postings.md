@@ -1,6 +1,6 @@
-# Job monitor — 2026-12-05 20:57
+# Job monitor — 2026-12-06 10:52
 
-**744 open roles** match your filters · **18 new** since the last run (🆕). Tap a role to open it.
+**632 open roles** match your filters · **4 new** since the last run (🆕). Tap a role to open it.
 
 ## ⭐ Internships & apprenticeships (9)
 
@@ -16,7 +16,7 @@
 |  | [Security Research INTERN](<https://apply.careers.microsoft.com/careers/job/1970393557043380>) | Microsoft | India, Multiple Locations, Multiple Locations |
 |  | [Software Engineer Apprenticeship](<https://apply.careers.microsoft.com/careers/job/1970393557022190>) | Microsoft | India, Multiple Locations, Multiple Locations |
 
-## 🎓 Freshers / early talent (0-1 yrs) (81)
+## 🎓 Freshers / early talent (0-1 yrs) (78)
 
 | | Role | Company | Location |
 |---|---|---|---|
@@ -79,9 +79,6 @@
 |  | [Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility](<https://www.amazon.jobs/en/jobs/10616638/testing-associate-accessibility-trust-privacy-accessibility-accessibility>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility](<https://www.amazon.jobs/en/jobs/10608198/testing-associate-accessibility-trust-privacy-accessibility-accessibility>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [Testing Associate, Accessibility, Trust, Privacy & Accessibility, Accessibility](<https://www.amazon.jobs/en/jobs/10608201/testing-associate-accessibility-trust-privacy-accessibility-accessibility>) | Amazon | Chennai, Tamil Nadu, IND |
-|  | [Early Career - Software Development Engineer in Test( Web + Server) — Find My](<https://jobs.apple.com/en-in/details/200696475-1052/early-career-software-development-engineer-in-test-web-server-find-my?team=SFTWR>) | Apple | India |
-|  | [Junior Software Development Engineer in Test, Retail Engineering - IS&T](<https://jobs.apple.com/en-in/details/200682312-0321/junior-software-development-engineer-in-test-retail-engineering-is-t?team=SFTWR>) | Apple | India |
-|  | [Junior Software Development Engineer in Test, Sales Engineering](<https://jobs.apple.com/en-in/details/200694886-0321/junior-software-development-engineer-in-test-sales-engineering?team=SFTWR>) | Apple | India |
 |  | [Cyber Sec Archt/Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/160533>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Software Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/161459>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Software Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/162850>) | Honeywell | Bengaluru, Karnataka, India |
@@ -96,34 +93,20 @@
 |  | [Platform Software Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/351029>) | Oracle | HYDERABAD, TELANGANA, India |
 |  | [2027 Campus Hire_ System Engineer](<https://careers.qualcomm.com/careers/job/446721334828>) | Qualcomm | Bangalore, India |
 |  | [2027 Campus Hire_Engineer_SW](<https://careers.qualcomm.com/careers/job/446719783573>) | Qualcomm | Hyderabad, Telangāna, India |
-|  | [Associate Engineer](<https://careers.qualcomm.com/careers/job/446721997186>) | Qualcomm | Bangalore, India |
 |  | [Associate Engineer](<https://careers.qualcomm.com/careers/job/446722449458>) | Qualcomm | Bangalore, India |
+|  | [Associate Engineer](<https://careers.qualcomm.com/careers/job/446721997186>) | Qualcomm | Bangalore, India |
 |  | [Digital Validation/AVV Engineer](<https://careers.ti.com/en/sites/CX/job/25020541>) | Texas Instruments | Bengaluru, Karnataka, India |
 |  | [Engineering Lab Operations Engineer](<https://careers.ti.com/en/sites/CX/job/25018195>) | Texas Instruments | Bengaluru, Karnataka, India |
 |  | [Software Engineer](<https://careers.ti.com/en/sites/CX/job/25008954>) | Texas Instruments | Bengaluru, Karnataka, India |
 
-## 💼 Full-time (1-3 yrs) (654)
+## 💼 Full-time (1-3 yrs) (545)
 
 | | Role | Company | Location |
 |---|---|---|---|
-| 🆕 | [Cloud Engineer](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Cloud-Engineer_2031649-1>) | Cisco | Bangalore, India |
-| 🆕 | [Software Engineer](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031359>) | Cisco | Bangalore, India |
-| 🆕 | [Software Engineer](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031357>) | Cisco | Bangalore, India |
-| 🆕 | [Software Engineer](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027886>) | Cisco | Bangalore, India |
-| 🆕 | [Software Engineer](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031516-2>) | Cisco | Bangalore, India |
-| 🆕 | [Software Engineer](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030521>) | Cisco | Bangalore, India |
-| 🆕 | [Software Engineer](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031354>) | Cisco | Bangalore, India |
-| 🆕 | [Software Engineer](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031208-1>) | Cisco | Bangalore, India |
-| 🆕 | [Software Engineer](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030565>) | Cisco | Bangalore, India |
-| 🆕 | [Software Engineer](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030911>) | Cisco | Bangalore, India |
-| 🆕 | [Software Engineer](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027860>) | Cisco | Bangalore, India |
-| 🆕 | [Software Engineer (SRE)](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer--SRE-_2029076>) | Cisco | Bangalore, India |
-| 🆕 | [Software Engineer (Test, Automation,Wireless)](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer--Test--Automation-Wireless-_2030252>) | Cisco | Bangalore, India |
-| 🆕 | [Software Engineer - Python, RAG, LLM, AI/Gen AI, Snowflake](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030402-1>) | Cisco | Bangalore, India |
-| 🆕 | [Software Engineer - Wi-Fi QA test automation](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---Wi-Fi-QA-test-automation_2030040-1>) | Cisco | Bangalore, India |
-| 🆕 | [Software Engineer - Wi-Fi QA test automation](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---Wi-Fi-QA-test-automation_2031257-1>) | Cisco | Bangalore, India |
-| 🆕 | [Software Engineer - Wi-Fi QA test automation (Open)](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---Wi-Fi-QA-test-automation--Open-_2031259>) | Cisco | Bangalore, India |
-| 🆕 | [Software Engineer- QA, Automation, Python, L2, L3, Network layer, Dataplane](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer--QA--Automation--Python--L2--L3--Network-layer--Dataplane_2032549-1>) | Cisco | Bangalore, India |
+| 🆕 | [GEN AI- SM- AIA](<https://careers.ey.com/ey/job/Bengaluru-GEN-AI-SM-AIA-KA-560016/1419513833/>) | EY | Bengaluru, KA, IN, 560016 |
+| 🆕 | [Secretary - Business Consulting Risk - TMT - CBS - AWS - CNS Executive Assistants - Chennai](<https://careers.ey.com/ey/job/Chennai-Secretary-Business-Consulting-Risk-TMT-CBS-AWS-CNS-Executive-Assistants-Chennai-TN-600113/1446045733/>) | EY | Chennai, TN, IN, 600113 |
+| 🆕 | [Secretary - Business Consulting Risk - TMT - CBS - AWS - CNS Executive Assistants - Chennai](<https://careers.ey.com/ey/job/Chennai-Secretary-Business-Consulting-Risk-TMT-CBS-AWS-CNS-Executive-Assistants-Chennai-TN-600113/1446052333/>) | EY | Chennai, TN, IN, 600113 |
+| 🆕 | [Secretary - Business Consulting Risk - TMT - CBS - AWS - CNS Executive Assistants - Chennai](<https://careers.ey.com/ey/job/Chennai-Secretary-Business-Consulting-Risk-TMT-CBS-AWS-CNS-Executive-Assistants-Chennai-TN-600113/1446050033/>) | EY | Chennai, TN, IN, 600113 |
 |  | [Application Engineer, AWS Quick](<https://www.amazon.jobs/en/jobs/10401953/application-engineer-aws-quick>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [Applied Scientist II (AiRES)](<https://www.amazon.jobs/en/jobs/10579253/applied-scientist-ii-aires>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Applied Scientist II, Advertising Trust](<https://www.amazon.jobs/en/jobs/10611891/applied-scientist-ii-advertising-trust>) | Amazon | Bengaluru, Karnataka, IND |
@@ -176,7 +159,6 @@
 |  | [Business Intelligence Engineer II, Compliance Shared Services (CoSS)](<https://www.amazon.jobs/en/jobs/10602691/business-intelligence-engineer-ii-compliance-shared-services-coss>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Intelligence Engineer II, Customer Returns , Amazon](<https://www.amazon.jobs/en/jobs/10530730/business-intelligence-engineer-ii-customer-returns-amazon>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Intelligence Engineer II, MENA Product](<https://www.amazon.jobs/en/jobs/10493904/business-intelligence-engineer-ii-mena-product>) | Amazon | Bengaluru, Karnataka, IND |
-|  | [Business Intelligence Engineer II, Worldwide Operations Security (WWOS), APAC S&LP](<https://www.amazon.jobs/en/jobs/10570038/business-intelligence-engineer-ii-worldwide-operations-security-wwos-apac-s-lp>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Intelligence Engineer, AOP - ROW APEX](<https://www.amazon.jobs/en/jobs/10464524/business-intelligence-engineer-aop-row-apex>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Business Intelligence Engineer, Amazon Last Mile](<https://www.amazon.jobs/en/jobs/10408712/business-intelligence-engineer-amazon-last-mile>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Business Intelligence Engineer, Amazon Shipping](<https://www.amazon.jobs/en/jobs/10583222/business-intelligence-engineer-amazon-shipping>) | Amazon | Hyderabad, Telangana, IND |
@@ -377,7 +359,6 @@
 |  | [Software Development Engineer II, Seller Partner Services Tech](<https://www.amazon.jobs/en/jobs/10558934/software-development-engineer-ii-seller-partner-services-tech>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, Selling Partner Promotions, Selling Partner Promotions](<https://www.amazon.jobs/en/jobs/10620766/software-development-engineer-ii-selling-partner-promotions-selling-partner-promotions>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, TFS](<https://www.amazon.jobs/en/jobs/10531789/software-development-engineer-ii-tfs>) | Amazon | Bengaluru, Karnataka, IND |
-|  | [Software Development Engineer II, Tax Services](<https://www.amazon.jobs/en/jobs/10541335/software-development-engineer-ii-tax-services>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer II, Timehub Pay Extract](<https://www.amazon.jobs/en/jobs/10562899/software-development-engineer-ii-timehub-pay-extract>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer II, Workplace Productivity](<https://www.amazon.jobs/en/jobs/10564385/software-development-engineer-ii-workplace-productivity>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer, AFT External Fulfillment](<https://www.amazon.jobs/en/jobs/10589217/software-development-engineer-aft-external-fulfillment>) | Amazon | Bengaluru, Karnataka, IND |
@@ -458,91 +439,6 @@
 |  | [Wireless Network Development Engineer, Corporate Network Engineering](<https://www.amazon.jobs/en/jobs/10532199/wireless-network-development-engineer-corporate-network-engineering>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Risk Modelling Development Specialist](<https://careers.anz.com/job/Bengaluru-Risk-Modelling-Development-Specialist/1370870966/>) | ANZ | Bengaluru, IN |
 |  | [Risk Modelling Validation & Insights Specialist](<https://careers.anz.com/job/Bengaluru-Risk-Modelling-Validation-&-Insights-Specialist/1370766666/>) | ANZ | Bengaluru, IN |
-|  | [Analytics Engineer — Supply Chain (Business Process Re-engineering)](<https://jobs.apple.com/en-in/details/200671360-1052/analytics-engineer-supply-chain-business-process-re-engineering?team=OPMFG>) | Apple | India |
-|  | [Application Reliability Engineer](<https://jobs.apple.com/en-in/details/200683493-0321/application-reliability-engineer?team=SFTWR>) | Apple | India |
-|  | [Applied AI Engineer](<https://jobs.apple.com/en-in/details/200692393-0321/applied-ai-engineer?team=SFTWR>) | Apple | India |
-|  | [Applied Machine Learning Engineer, Apple Intelligence](<https://jobs.apple.com/en-in/details/200682189-0321/applied-machine-learning-engineer-apple-intelligence?team=SFTWR>) | Apple | India |
-|  | [Audio Software Development Engineer — Apple Products](<https://jobs.apple.com/en-in/details/200696416-0321/audio-software-development-engineer-apple-products?team=SFTWR>) | Apple | India |
-|  | [Business system Analyst - SAP HCM Payroll Processing](<https://jobs.apple.com/en-in/details/200692836-0321/business-system-analyst-sap-hcm-payroll-processing?team=CORSV>) | Apple | India |
-|  | [Data & AI Engineer - Find My](<https://jobs.apple.com/en-in/details/200687173-1052/data-ai-engineer-find-my?team=SFTWR>) | Apple | India |
-|  | [Data Engineer - Ads](<https://jobs.apple.com/en-in/details/200677894-1052/data-engineer-ads?team=SFTWR>) | Apple | India |
-|  | [Data Scientist](<https://jobs.apple.com/en-in/details/200692863-1052/data-scientist?team=SFTWR>) | Apple | India |
-|  | [Database Engineer (PostgreSQL SRE)](<https://jobs.apple.com/en-in/details/200686703-0321/database-engineer-postgresql-sre?team=SFTWR>) | Apple | India |
-|  | [Database Engineer (PostgreSQL SRE)](<https://jobs.apple.com/en-in/details/200686703-1052/database-engineer-postgresql-sre?team=SFTWR>) | Apple | India |
-|  | [Database Engineer - Ads](<https://jobs.apple.com/en-in/details/200678050-1052/database-engineer-ads?team=SFTWR>) | Apple | India |
-|  | [Database Infrastructure and Reliability Engineer- Apple Services Engineering](<https://jobs.apple.com/en-in/details/200670839-0321/database-infrastructure-and-reliability-engineer-apple-services-engineering?team=SFTWR>) | Apple | India |
-|  | [Design for Manufacturing (DFM) Engineer - PCBA](<https://jobs.apple.com/en-in/details/200650006-0321/design-for-manufacturing-dfm-engineer-pcba?team=OPMFG>) | Apple | India |
-|  | [DevOps Engineer - Marcom](<https://jobs.apple.com/en-in/details/200684055-1052/devops-engineer-marcom?team=SFTWR>) | Apple | India |
-|  | [DevOps Engineer, Retail Engineering](<https://jobs.apple.com/en-in/details/200682338-1052/devops-engineer-retail-engineering?team=SFTWR>) | Apple | India |
-|  | [Full Stack Engineer - Python](<https://jobs.apple.com/en-in/details/200688733-1052/full-stack-engineer-python?team=SFTWR>) | Apple | India |
-|  | [Fullstack Engineer - ETS](<https://jobs.apple.com/en-in/details/200694893-1052/fullstack-engineer-ets?team=SFTWR>) | Apple | India |
-|  | [Functional Integration Engineer](<https://jobs.apple.com/en-in/details/200688119-1052/functional-integration-engineer?team=SFTWR>) | Apple | India |
-|  | [Functional Software QA Engineer](<https://jobs.apple.com/en-in/details/200691510-0321/functional-software-qa-engineer?team=SFTWR>) | Apple | India |
-|  | [Infrastructure Automation Engineer - Ads](<https://jobs.apple.com/en-in/details/200677828-1052/infrastructure-automation-engineer-ads?team=SFTWR>) | Apple | India |
-|  | [Integration Engineering - Software Engineer](<https://jobs.apple.com/en-in/details/200691504-1052/integration-engineering-software-engineer?team=SFTWR>) | Apple | India |
-|  | [Integration Engineering - Software Engineer](<https://jobs.apple.com/en-in/details/200686704-1052/integration-engineering-software-engineer?team=SFTWR>) | Apple | India |
-|  | [Integration Engineering - Software Engineer](<https://jobs.apple.com/en-in/details/200684375-1052/integration-engineering-software-engineer?team=SFTWR>) | Apple | India |
-|  | [Integration Engineering - Software Engineer](<https://jobs.apple.com/en-in/details/200676516-1052/integration-engineering-software-engineer?team=SFTWR>) | Apple | India |
-|  | [Java Backend Engineer- Retail Engineering](<https://jobs.apple.com/en-in/details/200687867-1052/java-backend-engineer-retail-engineering?team=SFTWR>) | Apple | India |
-|  | [Java Frontend Engineer](<https://jobs.apple.com/en-in/details/200694466-1052/java-frontend-engineer?team=SFTWR>) | Apple | India |
-|  | [Java Fullstack Engineer](<https://jobs.apple.com/en-in/details/200688727-1052/java-fullstack-engineer?team=SFTWR>) | Apple | India |
-|  | [Language Engineer (Hindi)](<https://jobs.apple.com/en-in/details/200678885-1052/language-engineer-hindi?team=SFTWR>) | Apple | India |
-|  | [Language Engineer (Indian English), Global Siri](<https://jobs.apple.com/en-in/details/200694279-1052/language-engineer-indian-english-global-siri?team=MLAI>) | Apple | India |
-|  | [ML Infrastructure Service Reliability Engineer- Apple Services Engineering](<https://jobs.apple.com/en-in/details/200664425-0321/ml-infrastructure-service-reliability-engineer-apple-services-engineering?team=MLAI>) | Apple | India |
-|  | [Machine Learning Engineer - Apple Store Online](<https://jobs.apple.com/en-in/details/200663515-0321/machine-learning-engineer-apple-store-online?team=CORSV>) | Apple | India |
-|  | [Machine Learning Engineer - Experimentation](<https://jobs.apple.com/en-in/details/200696858-1052/machine-learning-engineer-experimentation?team=SFTWR>) | Apple | India |
-|  | [Machine Learning Engineer, Apple Intelligence](<https://jobs.apple.com/en-in/details/200645256-0321/machine-learning-engineer-apple-intelligence?team=SFTWR>) | Apple | India |
-|  | [Machine Learning Engineer, Apple Intelligence](<https://jobs.apple.com/en-in/details/200646177-0321/machine-learning-engineer-apple-intelligence?team=SFTWR>) | Apple | India |
-|  | [Machine Learning Research Engineer, Apple Intelligence](<https://jobs.apple.com/en-in/details/200614863-0321/machine-learning-research-engineer-apple-intelligence?team=MLAI>) | Apple | India |
-|  | [Manufacturing Automation & DFM Engineer – SMT / PCBA](<https://jobs.apple.com/en-in/details/200651596-0321/manufacturing-automation-dfm-engineer-smt-pcba?team=OPMFG>) | Apple | India |
-|  | [Manufacturing Optimization Engineer](<https://jobs.apple.com/en-in/details/200671071-3541/manufacturing-optimization-engineer?team=OPMFG>) | Apple | India |
-|  | [Manufacturing Quality Engineer - Chennai](<https://jobs.apple.com/en-in/details/200633507-0321/manufacturing-quality-engineer-chennai?team=OPMFG>) | Apple | India |
-|  | [Manufacturing Quality Engineer - Chennai](<https://jobs.apple.com/en-in/details/200633507-3541/manufacturing-quality-engineer-chennai?team=OPMFG>) | Apple | India |
-|  | [Operations Engineer](<https://jobs.apple.com/en-in/details/200695144-1052/operations-engineer?team=SFTWR>) | Apple | India |
-|  | [Operations Engineer](<https://jobs.apple.com/en-in/details/200647783-1052/operations-engineer?team=SFTWR>) | Apple | India |
-|  | [Operations NPI Test Engineer](<https://jobs.apple.com/en-in/details/200675610-0321/operations-npi-test-engineer?team=OPMFG>) | Apple | India |
-|  | [Operations NPI Test Engineer](<https://jobs.apple.com/en-in/details/200625011-0321/operations-npi-test-engineer?team=OPMFG>) | Apple | India |
-|  | [Operations NPI Test Engineer](<https://jobs.apple.com/en-in/details/200625014-0321/operations-npi-test-engineer?team=OPMFG>) | Apple | India |
-|  | [Operations NPI Test Engineer](<https://jobs.apple.com/en-in/details/200625003-0321/operations-npi-test-engineer?team=OPMFG>) | Apple | India |
-|  | [Operations NPI Test Engineer](<https://jobs.apple.com/en-in/details/200566920-0321/operations-npi-test-engineer?team=OPMFG>) | Apple | India |
-|  | [Platform Specialist](<https://jobs.apple.com/en-in/details/200689688-0321/platform-specialist?team=SLDEV>) | Apple | India |
-|  | [Python Developer - Web Application Development](<https://jobs.apple.com/en-in/details/200622263-1052/python-developer-web-application-development?team=SFTWR>) | Apple | India |
-|  | [Security Operations (SecOps) Engineer](<https://jobs.apple.com/en-in/details/200696589-0321/security-operations-secops-engineer?team=SFTWR>) | Apple | India |
-|  | [Service Reliability Engineer - Applications Support](<https://jobs.apple.com/en-in/details/200608564-0321/service-reliability-engineer-applications-support?team=SFTWR>) | Apple | India |
-|  | [Service Reliability Engineer- Apple Data Platforms](<https://jobs.apple.com/en-in/details/200690961-0321/service-reliability-engineer-apple-data-platforms?team=SFTWR>) | Apple | India |
-|  | [Site Reliability Engineer](<https://jobs.apple.com/en-in/details/200684775-1052/site-reliability-engineer?team=SFTWR>) | Apple | India |
-|  | [Site Reliability Engineer](<https://jobs.apple.com/en-in/details/200684782-1052/site-reliability-engineer?team=SFTWR>) | Apple | India |
-|  | [Site Reliability Engineer](<https://jobs.apple.com/en-in/details/200647012-1052/site-reliability-engineer?team=SFTWR>) | Apple | India |
-|  | [Site Reliability Engineer](<https://jobs.apple.com/en-in/details/200659302-1052/site-reliability-engineer?team=SFTWR>) | Apple | India |
-|  | [Site Reliability Engineer - AI & Data Platforms](<https://jobs.apple.com/en-in/details/200656049-1052/site-reliability-engineer-ai-data-platforms?team=SFTWR>) | Apple | India |
-|  | [Site Reliability Engineer - Apple Services Engineering](<https://jobs.apple.com/en-in/details/200682920-0321/site-reliability-engineer-apple-services-engineering?team=SFTWR>) | Apple | India |
-|  | [Site Reliability Engineer - Data Platforms, Apple Services Engineering](<https://jobs.apple.com/en-in/details/200696916-0321/site-reliability-engineer-data-platforms-apple-services-engineering?team=SFTWR>) | Apple | India |
-|  | [Snowflake Data Engineer - Ads](<https://jobs.apple.com/en-in/details/200677909-1052/snowflake-data-engineer-ads?team=SFTWR>) | Apple | India |
-|  | [Software Application Support Engineer (Java)](<https://jobs.apple.com/en-in/details/200689656-1052/software-application-support-engineer-java?team=SFTWR>) | Apple | India |
-|  | [Software Development Engineer in Test - IS&T](<https://jobs.apple.com/en-in/details/200678391-0321/software-development-engineer-in-test-is-t?team=SFTWR>) | Apple | India |
-|  | [Software Development Engineer in Test - IS&T](<https://jobs.apple.com/en-in/details/200678391-1052/software-development-engineer-in-test-is-t?team=SFTWR>) | Apple | India |
-|  | [Software Development Engineer in Test, Retail CS&E](<https://jobs.apple.com/en-in/details/200686533-0321/software-development-engineer-in-test-retail-cs-e?team=SFTWR>) | Apple | India |
-|  | [Software Development Engineer in Test, Retail Engineering](<https://jobs.apple.com/en-in/details/200686536-1052/software-development-engineer-in-test-retail-engineering?team=SFTWR>) | Apple | India |
-|  | [Software Engineer - AI & Data Platforms](<https://jobs.apple.com/en-in/details/200696143-1052/software-engineer-ai-data-platforms?team=SFTWR>) | Apple | India |
-|  | [Software Engineer - Agent Development](<https://jobs.apple.com/en-in/details/200690641-1052/software-engineer-agent-development?team=SFTWR>) | Apple | India |
-|  | [Software Engineer - Content Management Systems](<https://jobs.apple.com/en-in/details/200684126-0321/software-engineer-content-management-systems?team=SFTWR>) | Apple | India |
-|  | [Software Engineer - Digital Asset Management](<https://jobs.apple.com/en-in/details/200686075-0321/software-engineer-digital-asset-management?team=SFTWR>) | Apple | India |
-|  | [Software Engineer - Java, Spring Boot and Microservices](<https://jobs.apple.com/en-in/details/200677836-0321/software-engineer-java-spring-boot-and-microservices?team=SFTWR>) | Apple | India |
-|  | [Software Engineer - Java, Spring Boot and Microservices](<https://jobs.apple.com/en-in/details/200677836-1052/software-engineer-java-spring-boot-and-microservices?team=SFTWR>) | Apple | India |
-|  | [Software Engineer : AI](<https://jobs.apple.com/en-in/details/200689026-0321/software-engineer-ai?team=SFTWR>) | Apple | India |
-|  | [Software Engineer : AI](<https://jobs.apple.com/en-in/details/200689026-1052/software-engineer-ai?team=SFTWR>) | Apple | India |
-|  | [Software Engineer : Data & AI](<https://jobs.apple.com/en-in/details/200674511-0321/software-engineer-data-ai?team=SFTWR>) | Apple | India |
-|  | [Software Engineer : Data & AI](<https://jobs.apple.com/en-in/details/200674511-1052/software-engineer-data-ai?team=SFTWR>) | Apple | India |
-|  | [Software Engineer, Cloud Networking (Test Automation)](<https://jobs.apple.com/en-in/details/200685067-0321/software-engineer-cloud-networking-test-automation?team=SFTWR>) | Apple | India |
-|  | [Software Site Reliability Engineer - AI & Data Platforms](<https://jobs.apple.com/en-in/details/200691522-1052/software-site-reliability-engineer-ai-data-platforms?team=SFTWR>) | Apple | India |
-|  | [Software Site Reliability Engineer - AI & Data Platforms](<https://jobs.apple.com/en-in/details/200691519-1052/software-site-reliability-engineer-ai-data-platforms?team=SFTWR>) | Apple | India |
-|  | [Systems Administrator- Fleet Operations Engineering](<https://jobs.apple.com/en-in/details/200639988-1052/systems-administrator-fleet-operations-engineering?team=SFTWR>) | Apple | India |
-|  | [Systems Electronic Integration Engineer (HWEE)](<https://jobs.apple.com/en-in/details/200670297-0321/systems-electronic-integration-engineer-hwee?team=SFTWR>) | Apple | India |
-|  | [Tableau Developer Analyst, Retail Customer Care](<https://jobs.apple.com/en-in/details/200683195-1052/tableau-developer-analyst-retail-customer-care?team=CORSV>) | Apple | India |
-|  | [Tooling Engineer - Chennai](<https://jobs.apple.com/en-in/details/200637488-3541/tooling-engineer-chennai?team=OPMFG>) | Apple | India |
-|  | [Voice Platform Engineer](<https://jobs.apple.com/en-in/details/200680900-1052/voice-platform-engineer?team=SFTWR>) | Apple | India |
-|  | [Software Engineer – Backend & AI Integration](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---Backend---AI-Integration_2023508>) | Cisco | Bangalore, India |
-|  | [Software Engineer-Python, Cloud, K8, Kafka, Exp-3-6 Yrs, Bangalore](<https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer-Python--Cloude--K8--Kafka--Exp-3-6-Yrs--Bangalore_2031307-1>) | Cisco | Bangalore, India |
 |  | [Automation SME](<https://jobs.ericsson.com/careers/job/563121777563348>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [BMC Remedy Developer](<https://jobs.ericsson.com/careers/job/563121777173828>) | Ericsson | Pune,Maharashtra,India |
 |  | [CIAM Engineer (ISIGNUM)](<https://jobs.ericsson.com/careers/job/563121777091200>) | Ericsson | Noida,Uttar Pradesh,India |
@@ -575,6 +471,7 @@
 |  | [UDM Integration Engineer](<https://jobs.ericsson.com/careers/job/563121777564876>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [Consultant - Assurance - ASU - TR - Technology Risk - Mumbai/ Pune/ Gurgaon/Chennai / BLR](<https://careers.ey.com/ey/job/Mumbai-Consultant-Assurance-ASU-TR-Technology-Risk-Mumbai-Pune-GurgaonChennai-BLR-MH-400028/1454981833/>) | EY | Mumbai, MH, IN, 400028 |
 |  | [QE_Automation Testing_HYD](<https://careers.ey.com/ey/job/Chennai-QE_Automation-Testing_HYD-TN-600089/1455022533/>) | EY | Chennai, TN, IN, 600089 +1 more… |
+|  | [HMSI (Honda 2-Wheelers India) careers page now lists openings - check it](<https://hmsi.turbohire.co/careerpage/ac210007-77a2-4e11-91b9-79697a126680>) | Honda | Gurugram, India |
 |  | [Advanced Software Engr](<https://careers.honeywell.com/en/sites/Honeywell/job/161357>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Advanced Software Engr](<https://careers.honeywell.com/en/sites/Honeywell/job/160951>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Advanced Software Engr](<https://careers.honeywell.com/en/sites/Honeywell/job/161673>) | Honeywell | Bengaluru, Karnataka, India |
@@ -630,12 +527,12 @@
 |  | [Software Engineer 2](<https://apply.careers.microsoft.com/careers/job/1970393557106306>) | Microsoft | India, Telangana, Hyderabad; India, Uttar Pradesh, Noida |
 |  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557109482>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557041948>) | Microsoft | India, Telangana, Hyderabad; India, Uttar Pradesh, Noida; I… |
-|  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557084048>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557078654>) | Microsoft | India, Karnataka, Bangalore |
+|  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557084048>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Software Engineer II - AI/ML Infrastructure CoreAI](<https://apply.careers.microsoft.com/careers/job/1970393557114738>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Software Engineer- II](<https://apply.careers.microsoft.com/careers/job/1970393557079376>) | Microsoft | India, Telangana, Hyderabad |
-|  | [Software Engineering](<https://apply.careers.microsoft.com/careers/job/1970393557050388>) | Microsoft | India, Multiple Locations, Multiple Locations |
 |  | [Software Engineering](<https://apply.careers.microsoft.com/careers/job/1970393557108813>) | Microsoft | India, Multiple Locations, Multiple Locations; India, Telan… |
+|  | [Software Engineering](<https://apply.careers.microsoft.com/careers/job/1970393557050388>) | Microsoft | India, Multiple Locations, Multiple Locations |
 |  | [Solution Engineering](<https://apply.careers.microsoft.com/careers/job/1970393556997822>) | Microsoft | India, Haryana, Gurgaon |
 |  | [Solution Engineering - Security](<https://apply.careers.microsoft.com/careers/job/1970393557023662>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Strategic Account Technology Strategist](<https://apply.careers.microsoft.com/careers/job/1970393557113744>) | Microsoft | India, Karnataka, Bangalore |
@@ -678,7 +575,6 @@
 |  | [AI Software Engineer – NPU/Hexagon DSP Kernel Optimization](<https://careers.qualcomm.com/careers/job/446719193740>) | Qualcomm | Bangalore, India |
 |  | [AI and DSP Applications Software Engineer](<https://careers.qualcomm.com/careers/job/446716241943>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Audio Acoustics & Tuning Engineer](<https://careers.qualcomm.com/careers/job/446721334066>) | Qualcomm | Hyderabad, Telangāna, India |
-|  | [Automotive Audio Systems Engineer](<https://careers.qualcomm.com/careers/job/446718623077>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Automotive Display Software Engineer](<https://careers.qualcomm.com/careers/job/446721164775>) | Qualcomm | Bangalore, India |
 |  | [Automotive Multimedia Audio & DSP Engineer](<https://careers.qualcomm.com/careers/job/446722209976>) | Qualcomm | Bangalore, India |
 |  | [CPU - Engineer](<https://careers.qualcomm.com/careers/job/446722024119>) | Qualcomm | Bangalore, India |
@@ -686,30 +582,23 @@
 |  | [Compute Optimization Engineer (DSP/Kernels)](<https://careers.qualcomm.com/careers/job/446717268002>) | Qualcomm | Bangalore, India |
 |  | [DSP Systems Engineer](<https://careers.qualcomm.com/careers/job/446722206529>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Data Management Analyst (EMEA Time Zone)](<https://careers.qualcomm.com/careers/job/446721594560>) | Qualcomm | Bangalore, India |
-|  | [Data Scientist](<https://careers.qualcomm.com/careers/job/446718405394>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Databricks Full Stack AI Developer](<https://careers.qualcomm.com/careers/job/446720751091>) | Qualcomm | Hyderabad, Telangāna, India; Bangalore, India |
 |  | [Engineer](<https://careers.qualcomm.com/careers/job/446722076274>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Engineer](<https://careers.qualcomm.com/careers/job/446720256997>) | Qualcomm | Bangalore, India |
 |  | [Engineer - AI Orchestration (Windows)](<https://careers.qualcomm.com/careers/job/446717035100>) | Qualcomm | Bangalore, India |
-|  | [Engineer - Linker Developer](<https://careers.qualcomm.com/careers/job/446717801058>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Engineer- Modem Development](<https://careers.qualcomm.com/careers/job/446721275984>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Engineer-PPAT](<https://careers.qualcomm.com/careers/job/446720710671>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [GPU AI Performance Engineer](<https://careers.qualcomm.com/careers/job/446716047533>) | Qualcomm | Bangalore, India |
 |  | [GPU Compute & MLIR Compiler Engineer — AI Workloads](<https://careers.qualcomm.com/careers/job/446715259078>) | Qualcomm | Bangalore, India |
-|  | [Graphics Compiler – Python Tool Development](<https://careers.qualcomm.com/careers/job/446718146936>) | Qualcomm | Hyderabad, Telangāna, India |
-|  | [Graphics Modelling Engineer](<https://careers.qualcomm.com/careers/job/446717818596>) | Qualcomm | Bangalore, India |
 |  | [Graphics Software Infrastructure Engineer](<https://careers.qualcomm.com/careers/job/446721050797>) | Qualcomm | Bangalore, India |
 |  | [Linux Kernel Engineer with Coresight experience](<https://careers.qualcomm.com/careers/job/446717365329>) | Qualcomm | Bangalore, India |
 |  | [Linux Software Engineer](<https://careers.qualcomm.com/careers/job/446719814299>) | Qualcomm | Bangalore, India |
 |  | [Memory Circuit Design Engineer](<https://careers.qualcomm.com/careers/job/446721369977>) | Qualcomm | Bangalore, India |
 |  | [Modem/GNSS Systems Engineer](<https://careers.qualcomm.com/careers/job/446720816242>) | Qualcomm | Hyderabad, Telangāna, India |
-|  | [Multimedia System Performance Engineer for Automotive System Performance Team](<https://careers.qualcomm.com/careers/job/446718910575>) | Qualcomm | Bangalore, India |
 |  | [Multimedia System Performance Engineer for Automotive System Performance Team](<https://careers.qualcomm.com/careers/job/446722280220>) | Qualcomm | Bangalore, India |
 |  | [Power Engineer](<https://careers.qualcomm.com/careers/job/446721133897>) | Qualcomm | Noida, Uttar Pradesh, India |
 |  | [R&D Engineer, XR AI Software and Systems](<https://careers.qualcomm.com/careers/job/446715899384>) | Qualcomm | Bangalore, India |
 |  | [SDET - Software Development Engineer in Test](<https://careers.qualcomm.com/careers/job/446722208738>) | Qualcomm | Hyderabad, Telangāna, India |
-|  | [SerDes SI/PI & IBIS-AMI Modeling](<https://careers.qualcomm.com/careers/job/446721627021>) | Qualcomm | Bangalore, India |
-|  | [Server Structural FEA Engineer](<https://careers.qualcomm.com/careers/job/446719156242>) | Qualcomm | Santa Clara, California, United States of America; Bangalor… |
 |  | [Support Engineer](<https://careers.qualcomm.com/careers/job/446722326149>) | Qualcomm | Chennai, Tamil Nādu, India |
 |  | [System Performance Engineer (NSP/NPU, AI/ML)](<https://careers.qualcomm.com/careers/job/446721041865>) | Qualcomm | Bangalore, India |
 |  | [SystemC Modeling Engineer – Turing AI Accelerator Subsystem](<https://careers.qualcomm.com/careers/job/446721212936>) | Qualcomm | Bangalore, India |
@@ -717,7 +606,6 @@
 |  | [Telematics System Performance Engineer for Automotive System Performance Team](<https://careers.qualcomm.com/careers/job/446719560755>) | Qualcomm | Bangalore, India |
 |  | [Thermal Engineer](<https://careers.qualcomm.com/careers/job/446722188443>) | Qualcomm | Bangalore, India |
 |  | [Voice AI Systems Engineer](<https://careers.qualcomm.com/careers/job/446721996927>) | Qualcomm | Hyderabad, Telangāna, India |
-|  | [WLAN- Engineer](<https://careers.qualcomm.com/careers/job/446721334036>) | Qualcomm | Bangalore, India |
 |  | [Wireless Systems Test Engineer (WLAN & Edge AI)](<https://careers.qualcomm.com/careers/job/446719935827>) | Qualcomm | Chennai, Tamil Nādu, India |
 |  | [XR Software Engineer (All Levels - Multiple Positions)](<https://careers.qualcomm.com/careers/job/446721052756>) | Qualcomm | Bangalore, India |
 |  | [XR System Test Engineer](<https://careers.qualcomm.com/careers/job/446721035926>) | Qualcomm | Bangalore, India |
@@ -765,33 +653,33 @@
 
 | Company | Status | Fetched | In cities | Matched | New |
 |---|---|---:|---:|---:|---:|
-| Amazon | OK | 2010 | 1611 | 432 | 0 |
-| ANZ | OK | 11 | 11 | 2 | 0 |
-| Apple | OK | 190 | 190 | 86 | 0 |
+| Amazon | OK | 2005 | 1606 | 430 | 0 |
+| ANZ | OK | 13 | 13 | 2 | 0 |
 | Ericsson | OK | 92 | 92 | 30 | 0 |
-| EY | OK | 250 | 212 | 2 | 0 |
+| EY | OK | 250 | 199 | 6 | 4 |
 | FourKites | OK | 9 | 3 | 0 | 0 |
-| Honeywell | OK | 254 | 232 | 83 | 0 |
+| Honda | OK | 1 | 1 | 1 | 0 |
+| Honeywell | OK | 253 | 231 | 83 | 0 |
 | IBM | OK | 1 | 0 | 0 | 0 |
 | LG | OK | 22 | 22 | 5 | 0 |
-| Microsoft | OK | 181 | 181 | 34 | 0 |
+| LinkedIn | OK | 45 | 45 | 0 | 0 |
+| Microsoft | OK | 180 | 180 | 34 | 0 |
 | NielsenIQ | OK | 89 | 9 | 1 | 0 |
-| Oracle | OK | 501 | 415 | 41 | 0 |
+| Oracle | OK | 517 | 432 | 41 | 0 |
 | Pimic AI | OK | 4 | 3 | 1 | 0 |
-| Qualcomm | OK | 509 | 507 | 50 | 0 |
+| Qualcomm | OK | 433 | 431 | 41 | 0 |
 | SAP | OK | 87 | 87 | 14 | 0 |
 | Texas Instruments | OK | 112 | 112 | 34 | 0 |
 | Western Digital | OK | 7 | 7 | 1 | 0 |
+| Apple | ERROR — TimeoutError: Page.goto: Timeout 30000ms exceeded. Call log: - navigating to "https://jobs.apple.com/en-in/search?locat… | 0 | 0 | 0 | 0 |
 | Carl Zeiss | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
-| Cisco | PARTIAL — stopped at 60/367 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 60 | 56 | 20 | 18 |
+| Cisco | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | GlobalFoundries | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
-| Honda | ERROR — FetchError: Honda Cars India: 404 Client Error: Not Found for url: https://www.hondacarindia.com/api/getJobOpenings; HM… | 0 | 0 | 0 | 0 |
-| LinkedIn | PARTIAL — LinkedIn rate-limited (429) after 20 results | 20 | 20 | 0 | 0 |
 | Marvell | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
-| Mathworks | PARTIAL — LinkedIn rate-limited (429) after 60 results | 28 | 28 | 8 | 0 |
+| Mathworks | PARTIAL — LinkedIn rate-limited (429) after 70 results | 28 | 28 | 8 | 0 |
 | Nvidia | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | Samsung | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | Visa | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
-| Walmart | PARTIAL — stopped at 40/179 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 40 | 40 | 0 | 0 |
+| Walmart | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 
 </details>
