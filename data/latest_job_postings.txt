@@ -1,55 +1,305 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-12-06 20:57:54
-Total Postings Found: 0 | Internships: 0 | Freshers (0-1y): 0 | Full-Time (1-3y): 0
+JOB MONITOR RESULTS — 2026-12-07 12:04:03
+Total Postings Found: 26 | Internships: 2 | Freshers (0-1y): 3 | Full-Time (1-3y): 21
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
 In VS Code, Ctrl+Click a link below to open it.
 ================================================================================
 
-No matching postings found for this query/run.
+================================================================================
+⭐ SECTION 1: INTERNSHIPS & APPRENTICESHIPS (Priority 1)
+================================================================================
+
+[1] ERICSSON
+--------------------------------------------------------------------------------
+  Title:       Assistant Engineer Trainee
+  Location:    Bangalore,Karnataka,India
+  Department:  82 Service Delivery
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777703992
+  Career Site: https://jobs.ericsson.com/careers
+--------------------------------------------------------------------------------
+
+[2] ERICSSON
+--------------------------------------------------------------------------------
+  Title:       Graduate Engineer Trainee
+  Location:    Noida,Uttar Pradesh,India
+  Department:  82 Service Delivery
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777706049
+  Career Site: https://jobs.ericsson.com/careers
+--------------------------------------------------------------------------------
+
+================================================================================
+🎓 SECTION 2: FRESHERS & EARLY TALENT (0-1 YRS) (Priority 2)
+================================================================================
+
+[3] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Associate, ML Data Operations, GO-AI Operations
+  Location:    Hyderabad, Telangana, IND
+  Department:  business-and-corporate-development
+  Job Link:    https://www.amazon.jobs/en/jobs/10616230/associate-ml-data-operations-go-ai-operations
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[4] EY
+--------------------------------------------------------------------------------
+  Title:       Associate Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Associate-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-Bangalore-KA-560001/1463799433/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[5] NIELSENIQ
+--------------------------------------------------------------------------------
+  Title:       Research Associate (Night shift) (Market Research experience mandatory)
+  Location:    Gurgaon, in
+  Department:  N/A
+  Job Link:    https://jobs.smartrecruiters.com/NielsenIQ/744000165703420
+  Career Site: https://jobs.smartrecruiters.com/NielsenIQ
+--------------------------------------------------------------------------------
+
+================================================================================
+💼 SECTION 3: FULL-TIME TECH ROLES (1-3 YRS) (Priority 3)
+================================================================================
+
+[6] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Applied Scientist, CMT
+  Location:    Bengaluru, Karnataka, IND
+  Department:  no-business-category
+  Job Link:    https://www.amazon.jobs/en/jobs/10530901/applied-scientist-cmt
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[7] AMAZON
+--------------------------------------------------------------------------------
+  Title:       DCO Tech 3, HYD-Infinity - DCO
+  Location:    Hyderabad, Telangana, IND
+  Department:  aws
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10621689/dco-tech-3-hyd-infinity-dco
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[8] AMAZON
+--------------------------------------------------------------------------------
+  Title:       DCO Tech 3, HYD-Infinity - DCO
+  Location:    Hyderabad, Telangana, IND
+  Department:  aws
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10621690/dco-tech-3-hyd-infinity-dco
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[9] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Data Engineer I, Worldwide Operations Finance, WW Ops Finance S&A, WW Ops Finance S&A
+  Location:    Bengaluru, Karnataka, IND
+  Department:  finance
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10574806/data-engineer-i-worldwide-operations-finance-ww-ops-finance-s-a-ww-ops-finance-s-a
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[10] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Data Scientist II, Amazon Now
+  Location:    Bengaluru, Karnataka, IND
+  Department:  amazon-business
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10621756/data-scientist-ii-amazon-now
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[11] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Programmer/Analyst
+  Location:    Hyderabad, Telangana, IND
+  Department:  transportation-and-logistics
+  Job Link:    https://www.amazon.jobs/en/jobs/10445885/programmer-analyst
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[12] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Dev Engineer II, Ads AI Core Infra
+  Location:    Bengaluru, Karnataka, IND
+  Department:  advertising
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10621188/software-dev-engineer-ii-ads-ai-core-infra
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[13] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Support Engineer, SCOT WW Long Term Planning and Forecasting
+  Location:    Hyderabad, Telangana, IND
+  Department:  operations
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10621741/support-engineer-scot-ww-long-term-planning-and-forecasting
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[14] APPLE
+--------------------------------------------------------------------------------
+  Title:       Data Engineer - Finance Data and Technology (FDT)
+  Location:    India
+  Department:  N/A
+  Job Link:    https://jobs.apple.com/en-in/details/200698105-0321/data-engineer-finance-data-and-technology-fdt?team=CORSV
+  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
+--------------------------------------------------------------------------------
+
+[15] APPLE
+--------------------------------------------------------------------------------
+  Title:       Machine Learning Engineer - Finance Data and Technology (FDT)
+  Location:    India
+  Department:  N/A
+  Job Link:    https://jobs.apple.com/en-in/details/200698104-0321/machine-learning-engineer-finance-data-and-technology-fdt?team=CORSV
+  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
+--------------------------------------------------------------------------------
+
+[16] APPLE
+--------------------------------------------------------------------------------
+  Title:       Software Engineer - Finance Data and Technology (FDT)
+  Location:    India
+  Department:  N/A
+  Job Link:    https://jobs.apple.com/en-in/details/200698102-0321/software-engineer-finance-data-and-technology-fdt?team=CORSV
+  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
+--------------------------------------------------------------------------------
+
+[17] ERICSSON
+--------------------------------------------------------------------------------
+  Title:       ICT Engineer- PKI Security
+  Location:    Noida,Uttar Pradesh,India
+  Department:  89 IT
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777290927
+  Career Site: https://jobs.ericsson.com/careers
+--------------------------------------------------------------------------------
+
+[18] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-Bangalore-KA-560001/1463696633/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[19] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-Bangalore-KA-560001/1463775133/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[20] EY
+--------------------------------------------------------------------------------
+  Title:       TC - CS - IAM - Consulting - Risk
+  Location:    Bengaluru, KA, IN, 560048 +8 more…
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-TC-CS-IAM-Consulting-Risk-KA-560048/1463832433/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[21] MICROSOFT
+--------------------------------------------------------------------------------
+  Title:       Software Engineer II
+  Location:    India, Telangana, Hyderabad
+  Department:  Software Engineering
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557078593
+  Career Site: https://careers.microsoft.com
+--------------------------------------------------------------------------------
+
+[22] MICROSOFT
+--------------------------------------------------------------------------------
+  Title:       Software Engineer II
+  Location:    India, Karnataka, Bangalore
+  Department:  Software Engineering
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557114739
+  Career Site: https://careers.microsoft.com
+--------------------------------------------------------------------------------
+
+[23] QUALCOMM
+--------------------------------------------------------------------------------
+  Title:       FOSS Engineer (Open Source Engineering)
+  Location:    Hyderabad, Telangāna, India
+  Department:  Software Engineering
+  Job Link:    https://careers.qualcomm.com/careers/job/446722518954
+  Career Site: https://careers.qualcomm.com
+--------------------------------------------------------------------------------
+
+[24] QUALCOMM
+--------------------------------------------------------------------------------
+  Title:       Support Engineer
+  Location:    Chennai, Tamil Nādu, India
+  Department:  Support Engineering
+  Job Link:    https://careers.qualcomm.com/careers/job/446722415073
+  Career Site: https://careers.qualcomm.com
+--------------------------------------------------------------------------------
+
+[25] SAP
+--------------------------------------------------------------------------------
+  Title:       AI Backend Engineer
+  Location:    Bangalore, India
+  Department:  Accounting/Auditing
+  Job Link:    https://jobs.sap.com/en/jobs/744000165676359/ai-backend-engineer/
+  Career Site: https://jobs.sap.com/en/jobs/?country=India
+--------------------------------------------------------------------------------
+
+[26] TEXAS INSTRUMENTS
+--------------------------------------------------------------------------------
+  Title:       Test Engineer
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://careers.ti.com/en/sites/CX/job/25020665
+  Career Site: https://careers.ti.com/en/sites/CX/requisitions
+--------------------------------------------------------------------------------
 
 ================================================================================
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              2010   1612    430     0    41   15.1
-  ANZ                  OK                13     13      1     0     0    0.8
-  Apple                OK               190    190     86     0     0   45.0
-  Ericsson             OK                91     91     30     0     0    9.0
-  EY                   OK               250    198      5     0     0    4.1
-  FourKites            OK                 9      3      0     0     0    0.2
-  Honda                OK                 1      1      1     0     0   17.1
-  Honeywell            OK               250    228     81     0    49    4.8
-  IBM                  OK                 1      0      0     0     0    4.2
-  LG                   OK                22     22      5     0     0    8.3
-  Microsoft            OK               179    179     34     0     0   59.8
-  NielsenIQ            OK                84      6      0     0     0    0.3
-  Oracle               OK               513    431     40     0     3   11.2
-  Pimic AI             OK                 4      3      1     0     0    1.2
-  Qualcomm             OK               510    508     50     0     0   59.7
-  SAP                  OK                85     85     13     0     0    5.6
-  Texas Instruments    OK               112    112     34     0     7    2.6
+  Amazon               OK              2026   1623    436     9    43   17.1
+  ANZ                  OK                16     16      1     0     0    0.8
+  Apple                OK               191    191     88     3     0   45.6
+  Ericsson             OK               106    106     35     3     0    9.1
+  EY                   OK               250    186      9     4     0    3.4
+  FourKites            OK                 9      3      0     0     0    0.3
+  Honda                OK                 1      1      1     0     0   17.2
+  Honeywell            OK               248    226     78     0    48    4.6
+  IBM                  OK                 1      0      0     0     0    1.3
+  LG                   OK                22     22      5     0     0    6.2
+  Microsoft            OK               179    179     36     2     0   95.5
+  NielsenIQ            OK                78      5      1     1     0    0.3
+  Oracle               OK               505    422     36     0     2   11.8
+  Pimic AI             OK                 4      3      1     0     0    0.7
+  Qualcomm             OK               523    521     51     2     0   47.6
+  SAP                  OK                92     92     14     1     0    5.4
+  Texas Instruments    OK               114    114     35     1     7    2.4
   Western Digital      OK                 7      7      1     0     0    0.4
   Carl Zeiss           ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Cisco                ERROR              0      0      0     0     0   27.3
+  Cisco                ERROR              0      0      0     0     0   28.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  GlobalFoundries      ERROR              0      0      0     0     0   28.0
+  GlobalFoundries      ERROR              0      0      0     0     0   43.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   LinkedIn             ERROR              0      0      0     0     0    2.2
       -> FetchError: LinkedIn rate-limited the guest search (429) - retry later
-  Marvell              ERROR              0      0      0     0     0   34.7
+  Marvell              ERROR              0      0      0     0     0   38.6
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Mathworks            PARTIAL           10     10      3     0     0    3.7
       -> LinkedIn rate-limited (429) after 10 results
-  Nvidia               ERROR              0      0      0     0     0   34.4
+  Nvidia               ERROR              0      0      0     0     0   35.3
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Samsung              ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Visa                 ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Walmart              PARTIAL           40     40      1     0     0   44.7
-      -> stopped at 40/177 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Walmart              PARTIAL           40     40      0     0     0   45.5
+      -> stopped at 40/179 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
   Match = passed role filters, New = not seen before, >Exp = dropped because the
