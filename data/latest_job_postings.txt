@@ -1,6 +1,6 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-12-11 06:13:02
-Total Postings Found: 7 | Internships: 0 | Freshers (0-1y): 0 | Full-Time (1-3y): 7
+JOB MONITOR RESULTS — 2026-12-11 18:39:40
+Total Postings Found: 21 | Internships: 0 | Freshers (0-1y): 0 | Full-Time (1-3y): 21
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
 In VS Code, Ctrl+Click a link below to open it.
@@ -12,112 +12,240 @@ In VS Code, Ctrl+Click a link below to open it.
 
 [1] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Business Analyst II, SPTO Tools, Systems and Automation
-  Location:    Hyderabad, Telangana, IND
-  Department:  selling-partner-services
+  Title:       Software Development Engineer II, EU INTech PGX
+  Location:    Bengaluru, Karnataka, IND
+  Department:  amazon-business
   Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10604238/business-analyst-ii-spto-tools-systems-and-automation
+  Job Link:    https://www.amazon.jobs/en/jobs/10626653/software-development-engineer-ii-eu-intech-pgx
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
 [2] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Software Development Engineer II, EU INTech PGX
-  Location:    Bengaluru, Karnataka, IND
-  Department:  amazon-business
+  Title:       Software Development Engineer, Amazon Time & Pay Innovation
+  Location:    Hyderabad, Telangana, IND
+  Department:  pxt
   Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx
+  Job Link:    https://www.amazon.jobs/en/jobs/10624515/software-development-engineer-amazon-time-pay-innovation
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
 [3] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Software Development Engineer in Test II, Amazon Prime Core Services
+  Title:       Software Development Engineer, RBS Tech
   Location:    Bengaluru, Karnataka, IND
-  Department:  amazon-business
-  Experience:  2+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10626644/software-development-engineer-in-test-ii-amazon-prime-core-services
+  Department:  retail
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10590906/software-development-engineer-rbs-tech
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[4] ERICSSON
+[4] CISCO
 --------------------------------------------------------------------------------
-  Title:       Linux Administrator
-  Location:    Noida,Uttar Pradesh,India; Bangalore,Karnataka,India
+  Title:       Cloud Engineer
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Cloud-Engineer_2030951-1
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[5] CISCO
+--------------------------------------------------------------------------------
+  Title:       Cloud Engineer
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Cloud-Engineer_2032632-1
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[6] CISCO
+--------------------------------------------------------------------------------
+  Title:       Data Analyst
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Data-Analyst_2033732
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[7] CISCO
+--------------------------------------------------------------------------------
+  Title:       Security Governance & Compliance Specialist - Cybersecurity, Incident Response/Investigation, Data Security, DLP/DSPM
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Security-Governance---Compliance-Specialist---Cybersecurity--Incident-Response-Investigation--Data-Security--DLP-DSPM_2031530
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[8] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2032194
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[9] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030983
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[10] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031618-2
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[11] CISCO
+--------------------------------------------------------------------------------
+  Title:       Software Engineer
+  Location:    Bangalore, India
+  Department:  N/A
+  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2026657
+  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+--------------------------------------------------------------------------------
+
+[12] ERICSSON
+--------------------------------------------------------------------------------
+  Title:       uCMDB Engineer
+  Location:    Bangalore,Karnataka,India
   Department:  82 Service Delivery
-  Job Link:    https://jobs.ericsson.com/careers/job/563121777208562
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777778666
   Career Site: https://jobs.ericsson.com/careers
 --------------------------------------------------------------------------------
 
-[5] EY
+[13] EY
 --------------------------------------------------------------------------------
-  Title:       Data Analyst - Data Modelling and BI
-  Location:    Bengaluru, KA, IN, 560048
+  Title:       Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
   Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Data-Analyst-Data-Modelling-and-BI-KA-560048/1402869133/
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-Bangalore-KA-560001/1465389333/
   Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
-[6] HONDA
+[14] HONEYWELL
 --------------------------------------------------------------------------------
-  Title:       HMSI (Honda 2-Wheelers India) careers page now lists openings - check it
-  Location:    Gurugram, India
+  Title:       R&D Engr/Scientist II
+  Location:    Pune, Maharashtra, India
   Department:  N/A
-  Job Link:    https://hmsi.turbohire.co/careerpage/ac210007-77a2-4e11-91b9-79697a126680
-  Career Site: https://www.hondacarindia.com/careers
+  Experience:  3+ years (from description)
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/162507
+  Career Site: https://careers.honeywell.com
 --------------------------------------------------------------------------------
 
-[7] MICROSOFT
+[15] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Systems Engr II
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/162448
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[16] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Tech Supp Professional
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Experience:  2+ years (from description)
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/163667
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[17] LINKEDIN
+--------------------------------------------------------------------------------
+  Title:       Software Engineer - GTM
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://in.linkedin.com/jobs/view/software-engineer-gtm-at-linkedin-4501320655
+  Career Site: https://careers.linkedin.com
+--------------------------------------------------------------------------------
+
+[18] MICROSOFT
+--------------------------------------------------------------------------------
+  Title:       Security Researcher II
+  Location:    India, Telangana, Hyderabad
+  Department:  Security Research
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557132303
+  Career Site: https://careers.microsoft.com
+--------------------------------------------------------------------------------
+
+[19] MICROSOFT
 --------------------------------------------------------------------------------
   Title:       Software Engineer II
   Location:    India, Telangana, Hyderabad
   Department:  Software Engineering
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557007064
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557114317
   Career Site: https://careers.microsoft.com
+--------------------------------------------------------------------------------
+
+[20] MICROSOFT
+--------------------------------------------------------------------------------
+  Title:       Software Engineer- II
+  Location:    India, Telangana, Hyderabad
+  Department:  Software Engineering
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557131342
+  Career Site: https://careers.microsoft.com
+--------------------------------------------------------------------------------
+
+[21] SAP
+--------------------------------------------------------------------------------
+  Title:       Application Engineering Specialist
+  Location:    Bengaluru, India
+  Department:  Engineering
+  Job Link:    https://jobs.sap.com/en/jobs/744000166588877/application-engineering-specialist/
+  Career Site: https://jobs.sap.com/en/jobs/?country=India
 --------------------------------------------------------------------------------
 
 ================================================================================
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              1978   1591    437     3    46   15.7
-  ANZ                  OK                25     22      1     0     0   32.1
-  Apple                OK               193    193     90     0     0   45.2
-  Ericsson             OK               127    127     48     1     0   10.6
-  EY                   OK               250    166     14     1     0    3.0
+  Amazon               OK              1959   1579    428     3    45   17.8
+  ANZ                  OK                26     22      1     0     0    1.2
+  Apple                OK               195    195     91     0     0   44.0
+  Ericsson             OK               115    115     43     1     0   11.3
+  EY                   OK               250    164     12     1     0    3.9
   FourKites            OK                12      4      0     0     0    0.2
-  Honda                OK                 1      1      1     1     0   16.2
-  Honeywell            OK               235    210     75     0    45    4.4
-  IBM                  OK                 1      1      0     0     0    0.9
-  LG                   OK                18     18      5     0     0    9.9
-  Microsoft            OK               183    183     40     1     0   71.1
-  NielsenIQ            OK                83      2      0     0     0    0.2
-  Oracle               OK               494    407     30     0     2   10.6
-  Pimic AI             OK                 4      3      1     0     0    1.2
-  Qualcomm             OK               529    527     46     0     0   78.7
-  SAP                  OK                94     93     14     0     0    6.3
-  Texas Instruments    OK               122    122     35     0     7    2.1
+  Honda                OK                 1      1      1     0     0   17.4
+  Honeywell            OK               241    216     76     3    44    6.4
+  IBM                  OK                 1      1      0     0     0    1.1
+  LG                   OK                18     18      5     0     0    8.8
+  Microsoft            OK               196    196     43     3     0   49.4
+  NielsenIQ            OK                75      2      0     0     0    0.2
+  Oracle               OK               494    408     30     0     3   12.3
+  Pimic AI             OK                 4      3      1     0     0    1.4
+  Qualcomm             OK               530    528     45     0     0   49.9
+  SAP                  OK                93     92     14     1     0    5.8
+  Texas Instruments    OK               115    115     31     0     7    2.4
   Western Digital      OK                 7      7      1     0     0    0.3
   Carl Zeiss           ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Cisco                ERROR              0      0      0     0     0   27.3
+  Cisco                PARTIAL           60     48     19     8     0   27.5
+      -> stopped at 60/372 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  GlobalFoundries      ERROR              0      0      0     0     0   24.6
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  GlobalFoundries      ERROR              0      0      0     0     0   42.3
-      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  LinkedIn             PARTIAL           10     10      1     0     0    3.7
+  LinkedIn             PARTIAL           10     10      1     1     0    3.9
       -> LinkedIn rate-limited (429) after 10 results
-  Marvell              ERROR              0      0      0     0     0   41.3
+  Marvell              ERROR              0      0      0     0     0   18.4
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Mathworks            PARTIAL           25     25      8     0     0   22.6
-      -> LinkedIn rate-limited (429) after 100 results
-  Nvidia               ERROR              0      0      0     0     0   32.6
+  Mathworks            PARTIAL           10     10      4     0     0    3.8
+      -> LinkedIn rate-limited (429) after 10 results
+  Nvidia               ERROR              0      0      0     0     0   22.1
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Samsung              ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Visa                 ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Walmart              ERROR              0      0      0     0     0   42.3
-      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Walmart              PARTIAL           40     39      0     0     0   31.2
+      -> stopped at 40/200 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
   Match = passed role filters, New = not seen before, >Exp = dropped because the
