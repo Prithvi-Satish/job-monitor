@@ -1,6 +1,6 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-12-12 06:12:40
-Total Postings Found: 6 | Internships: 0 | Freshers (0-1y): 0 | Full-Time (1-3y): 6
+JOB MONITOR RESULTS — 2026-12-12 17:21:08
+Total Postings Found: 2 | Internships: 0 | Freshers (0-1y): 0 | Full-Time (1-3y): 2
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
 In VS Code, Ctrl+Click a link below to open it.
@@ -10,101 +10,65 @@ In VS Code, Ctrl+Click a link below to open it.
 💼 SECTION 3: FULL-TIME TECH ROLES (1-3 YRS) (Priority 3)
 ================================================================================
 
-[1] EY
+[1] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Client Technology-Engineering-Software Engineering
-  Location:    Bengaluru, KA, IN, 560048
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Client-Technology-Engineering-Software-Engineering-KA-560048/1425710933/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
---------------------------------------------------------------------------------
-
-[2] LINKEDIN
---------------------------------------------------------------------------------
-  Title:       Software Engineer - Fullstack (GTM)
-  Location:    Bengaluru, Karnataka, India
-  Department:  N/A
-  Job Link:    https://in.linkedin.com/jobs/view/software-engineer-fullstack-gtm-at-linkedin-4501321682
-  Career Site: https://careers.linkedin.com
+  Title:       System Development Engineer, Salesforce & AWS Developer, Amazon Shipping
+  Location:    Hyderabad, Telangana, IND
+  Department:  transportation-and-logistics
+  Job Link:    https://www.amazon.jobs/en/jobs/10627482/system-development-engineer-salesforce-aws-developer-amazon-shipping
+  Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[3] MICROSOFT
+[2] MICROSOFT
 --------------------------------------------------------------------------------
   Title:       Technical Support Engineering
-  Location:    India, Maharashtra, Pune
+  Location:    India, Telangana, Hyderabad
   Department:  Technical Support Engineering
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557109196
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557113247
   Career Site: https://careers.microsoft.com
---------------------------------------------------------------------------------
-
-[4] ORACLE
---------------------------------------------------------------------------------
-  Title:       Assoicate Support Engineer
-  Location:    BENGALURU, KARNATAKA, India
-  Department:  N/A
-  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/353443
-  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
---------------------------------------------------------------------------------
-
-[5] ORACLE
---------------------------------------------------------------------------------
-  Title:       Core Infrastructure Engineer 2
-  Location:    BENGALURU, KARNATAKA, India; India
-  Department:  N/A
-  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/352967
-  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
---------------------------------------------------------------------------------
-
-[6] WALMART
---------------------------------------------------------------------------------
-  Title:       Analyst II, Technology Operations
-  Location:    IN KA BANGALORE Home Office PTPP1
-  Department:  N/A
-  Job Link:    https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Analyst-II--Technology-Operations_R-2712670-1
-  Career Site: https://careers.walmart.com
 --------------------------------------------------------------------------------
 
 ================================================================================
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              1959   1578    427     0    46   14.0
-  ANZ                  OK                19     17      1     0     0    1.5
-  Apple                OK               196    196     91     0     0   44.8
-  Ericsson             OK               115    115     43     0     0   10.7
-  EY                   OK               250    192      6     1     0    4.9
+  Amazon               OK              1951   1571    427     1    46   14.2
+  ANZ                  OK                20     18      1     0     0    0.9
+  Apple                OK               196    196     91     0     0   45.9
+  Ericsson             OK               115    115     43     0     0   10.8
+  EY                   OK               250    194      5     0     0    3.7
   FourKites            OK                12      4      0     0     0    0.1
-  Honda                OK                 1      1      1     0     0   17.7
-  Honeywell            OK               242    217     76     0    44    5.0
-  IBM                  OK                 1      1      0     0     0    2.6
-  LG                   OK                18     18      5     0     0    5.7
-  Microsoft            OK               198    198     44     1     0   97.7
+  Honda                OK                 1      1      1     0     0   17.0
+  Honeywell            OK               242    217     76     0    44    4.7
+  IBM                  OK                 1      1      0     0     0    1.4
+  LG                   OK                18     18      5     0     0    5.2
+  Microsoft            OK               200    200     45     1     0   53.3
   NielsenIQ            OK                75      2      0     0     0    0.3
-  Oracle               OK               496    410     31     2     3   11.2
-  Pimic AI             OK                 4      3      1     0     0    1.7
-  Qualcomm             OK               512    510     43     0     0  122.3
-  SAP                  OK                93     92     14     0     0    8.6
-  Texas Instruments    OK               115    115     31     0     7    1.9
+  Oracle               OK               489    403     30     0     3    9.9
+  Pimic AI             OK                 4      3      1     0     0    1.1
+  Qualcomm             OK               532    530     46     0     0  155.6
+  SAP                  OK                93     92     14     0     0    7.9
+  Texas Instruments    OK               115    115     31     0     7    2.1
   Western Digital      OK                 7      7      1     0     0    0.3
   Carl Zeiss           ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Cisco                ERROR              0      0      0     0     0   27.3
+  Cisco                ERROR              0      0      0     0     0   29.6
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  GlobalFoundries      ERROR              0      0      0     0     0   42.3
+  GlobalFoundries      PARTIAL           40     29      3     0     2   36.6
+      -> stopped at 40/79 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  LinkedIn             ERROR              0      0      0     0     0    2.1
+      -> FetchError: LinkedIn rate-limited the guest search (429) - retry later
+  Marvell              ERROR              0      0      0     0     0   23.1
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  LinkedIn             PARTIAL           40     40      2     1     0    7.7
-      -> LinkedIn rate-limited (429) after 40 results
-  Marvell              ERROR              0      0      0     0     0   34.2
-      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Mathworks            PARTIAL           25     25      8     0     0   18.1
-      -> LinkedIn rate-limited (429) after 70 results
-  Nvidia               ERROR              0      0      0     0     0   30.5
+  Mathworks            PARTIAL           25     25      8     0     0   21.7
+      -> LinkedIn rate-limited (429) after 110 results
+  Nvidia               ERROR              0      0      0     0     0   21.8
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Samsung              ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Visa                 ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Walmart              PARTIAL           40     39      1     1     0   44.0
+  Walmart              PARTIAL           40     39      1     0     0   32.1
       -> stopped at 40/200 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
