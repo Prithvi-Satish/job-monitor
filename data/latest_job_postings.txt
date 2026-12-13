@@ -1,5 +1,5 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-12-13 04:56:39
+JOB MONITOR RESULTS — 2026-12-13 16:39:14
 Total Postings Found: 4 | Internships: 0 | Freshers (0-1y): 0 | Full-Time (1-3y): 4
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
@@ -10,84 +10,86 @@ In VS Code, Ctrl+Click a link below to open it.
 💼 SECTION 3: FULL-TIME TECH ROLES (1-3 YRS) (Priority 3)
 ================================================================================
 
-[1] CISCO
+[1] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Cloud Engineer
-  Location:    Bangalore, India
-  Department:  N/A
-  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Cloud-Engineer_2029894-1
-  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
---------------------------------------------------------------------------------
-
-[2] CISCO
---------------------------------------------------------------------------------
-  Title:       Data Engineer
-  Location:    Bangalore, India
-  Department:  N/A
-  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Data-Engineer_2031810-1
-  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+  Title:       ICQA Research Analyst, ICQA
+  Location:    Bengaluru, Karnataka, IND
+  Department:  fulfillment-ops
+  Job Link:    https://www.amazon.jobs/en/jobs/10627519/icqa-research-analyst-icqa
+  Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[3] CISCO
+[2] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Software Engineer
-  Location:    Bangalore, India
-  Department:  N/A
-  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2032669-1
-  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+  Title:       Software Development Engineer II, Timehub Experience
+  Location:    Hyderabad, Telangana, IND
+  Department:  finance
+  Job Link:    https://www.amazon.jobs/en/jobs/10627464/software-development-engineer-ii-timehub-experience
+  Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[4] EY
+[3] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Temenos T24 Testing
-  Location:    Chennai, TN, IN, 600032
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Chennai-Temenos-T24-Testing-TN-600032/1425732933/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+  Title:       Software Development Engineer, Time & Pay Innovation
+  Location:    Hyderabad, Telangana, IND
+  Department:  pxt
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10627463/software-development-engineer-time-pay-innovation
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[4] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer, Time & Pay Innovation
+  Location:    Hyderabad, Telangana, IND
+  Department:  pxt
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10627460/software-development-engineer-time-pay-innovation
+  Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
 ================================================================================
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              1951   1570    427     0    46   19.1
-  ANZ                  OK                19     17      1     0     0    1.2
-  Apple                OK               196    196     91     0     0   45.0
-  Ericsson             OK               100    100     42     0     0    8.9
-  EY                   OK               250    188      2     1     0    3.6
+  Amazon               OK              1952   1571    431     4    46   17.3
+  ANZ                  OK                21     19      2     0     0    1.3
+  Apple                OK               196    196     91     0     0   45.4
+  Ericsson             OK               101    101     42     0     0    8.9
+  EY                   OK               250    172      2     0     0    3.3
   FourKites            OK                12      4      0     0     0    0.2
-  Honda                OK                 1      1      1     0     0   16.9
-  Honeywell            OK               242    217     76     0    44    4.9
-  IBM                  OK                 1      1      0     0     0    1.1
-  LG                   OK                18     18      5     0     0    5.0
-  Microsoft            OK               194    194     41     0     0   58.1
-  NielsenIQ            OK                75      2      0     0     0    0.3
-  Oracle               OK               487    402     29     0     3   10.4
-  Pimic AI             OK                 4      3      1     0     0    1.2
-  Qualcomm             OK               528    526     45     0     0   67.4
-  SAP                  OK                91     90     14     0     0    6.7
-  Texas Instruments    OK               115    115     31     0     7    2.1
-  Western Digital      OK                 7      7      1     0     0    0.4
+  Honda                OK                 1      1      1     0     0   17.4
+  Honeywell            OK               242    217     76     0    44    4.5
+  IBM                  OK                 1      1      0     0     0    0.9
+  LG                   OK                18     18      5     0     0    5.1
+  Microsoft            OK               194    194     41     0     0  104.0
+  NielsenIQ            OK                71      2      0     0     0    0.3
+  Oracle               OK               479    395     28     0     2   10.5
+  Pimic AI             OK                 4      3      1     0     0    1.6
+  Qualcomm             OK               532    530     46     0     0   72.9
+  SAP                  OK                92     91     14     0     0    6.1
+  Texas Instruments    OK               115    115     31     0     7    2.2
+  Western Digital      OK                 7      7      1     0     0    0.2
   Carl Zeiss           ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Cisco                PARTIAL           20     12      4     3     0   70.2
-      -> stopped at 20/378 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  GlobalFoundries      ERROR              0      0      0     0     0   59.9
+  Cisco                ERROR              0      0      0     0     0   23.8
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  LinkedIn             PARTIAL           20     20      2     0     0    4.9
+  GlobalFoundries      PARTIAL           20     17      1     0     0   26.9
+      -> stopped at 20/79 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  LinkedIn             ERROR              0      0      0     0     0    2.3
+      -> FetchError: LinkedIn rate-limited the guest search (429) - retry later
+  Marvell              ERROR              0      0      0     0     0   20.7
+      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Mathworks            PARTIAL           20     20      7     0     0    4.9
       -> LinkedIn rate-limited (429) after 20 results
-  Marvell              ERROR              0      0      0     0     0   56.9
+  Nvidia               ERROR              0      0      0     0     0   16.5
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Mathworks            PARTIAL           20     20      7     0     0    5.0
-      -> LinkedIn rate-limited (429) after 20 results
-  Nvidia               ERROR              0      0      0     0     0   52.7
-      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Samsung              ERROR              0      0      0     0     0   36.5
+  Samsung              ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Visa                 ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Walmart              PARTIAL           80     78      1     0     0   70.9
-      -> stopped at 80/199 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Walmart              PARTIAL           40     39      1     0     0   26.4
+      -> stopped at 40/199 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
   Match = passed role filters, New = not seen before, >Exp = dropped because the
