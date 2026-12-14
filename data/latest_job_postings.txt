@@ -1,6 +1,6 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-12-13 16:39:14
-Total Postings Found: 4 | Internships: 0 | Freshers (0-1y): 0 | Full-Time (1-3y): 4
+JOB MONITOR RESULTS — 2026-12-14 04:01:08
+Total Postings Found: 1 | Internships: 0 | Freshers (0-1y): 0 | Full-Time (1-3y): 1
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
 In VS Code, Ctrl+Click a link below to open it.
@@ -10,86 +10,58 @@ In VS Code, Ctrl+Click a link below to open it.
 💼 SECTION 3: FULL-TIME TECH ROLES (1-3 YRS) (Priority 3)
 ================================================================================
 
-[1] AMAZON
+[1] HONEYWELL
 --------------------------------------------------------------------------------
-  Title:       ICQA Research Analyst, ICQA
-  Location:    Bengaluru, Karnataka, IND
-  Department:  fulfillment-ops
-  Job Link:    https://www.amazon.jobs/en/jobs/10627519/icqa-research-analyst-icqa
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[2] AMAZON
---------------------------------------------------------------------------------
-  Title:       Software Development Engineer II, Timehub Experience
-  Location:    Hyderabad, Telangana, IND
-  Department:  finance
-  Job Link:    https://www.amazon.jobs/en/jobs/10627464/software-development-engineer-ii-timehub-experience
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[3] AMAZON
---------------------------------------------------------------------------------
-  Title:       Software Development Engineer, Time & Pay Innovation
-  Location:    Hyderabad, Telangana, IND
-  Department:  pxt
+  Title:       Software Engineer II
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
   Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10627463/software-development-engineer-time-pay-innovation
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[4] AMAZON
---------------------------------------------------------------------------------
-  Title:       Software Development Engineer, Time & Pay Innovation
-  Location:    Hyderabad, Telangana, IND
-  Department:  pxt
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10627460/software-development-engineer-time-pay-innovation
-  Career Site: https://www.amazon.jobs/en/search?country=IND
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/162991
+  Career Site: https://careers.honeywell.com
 --------------------------------------------------------------------------------
 
 ================================================================================
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              1952   1571    431     4    46   17.3
-  ANZ                  OK                21     19      2     0     0    1.3
-  Apple                OK               196    196     91     0     0   45.4
-  Ericsson             OK               101    101     42     0     0    8.9
-  EY                   OK               250    172      2     0     0    3.3
+  Amazon               OK              1951   1571    431     0    46   15.0
+  ANZ                  OK                20     18      2     0     0    1.3
+  Apple                OK               196    196     91     0     0   44.7
+  Ericsson             OK                97     97     42     0     0    8.1
+  EY                   OK               250    172      2     0     0    2.7
   FourKites            OK                12      4      0     0     0    0.2
   Honda                OK                 1      1      1     0     0   17.4
-  Honeywell            OK               242    217     76     0    44    4.5
+  Honeywell            OK               243    218     77     1    44    5.7
   IBM                  OK                 1      1      0     0     0    0.9
-  LG                   OK                18     18      5     0     0    5.1
-  Microsoft            OK               194    194     41     0     0  104.0
-  NielsenIQ            OK                71      2      0     0     0    0.3
-  Oracle               OK               479    395     28     0     2   10.5
-  Pimic AI             OK                 4      3      1     0     0    1.6
-  Qualcomm             OK               532    530     46     0     0   72.9
-  SAP                  OK                92     91     14     0     0    6.1
-  Texas Instruments    OK               115    115     31     0     7    2.2
-  Western Digital      OK                 7      7      1     0     0    0.2
+  LG                   OK                18     18      5     0     0   10.3
+  Microsoft            OK               193    193     39     0     0   80.3
+  NielsenIQ            OK                71      2      0     0     0    0.4
+  Oracle               OK               480    397     28     0     2   10.5
+  Pimic AI             OK                 4      3      1     0     0    0.7
+  Qualcomm             OK               534    532     46     0     0   95.1
+  SAP                  OK                92     91     14     0     0    5.5
+  Texas Instruments    OK               115    115     31     0     7    2.4
+  Western Digital      OK                 7      7      1     0     0    0.3
   Carl Zeiss           ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Cisco                ERROR              0      0      0     0     0   23.8
+  Cisco                ERROR              0      0      0     0     0   53.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  GlobalFoundries      PARTIAL           20     17      1     0     0   26.9
-      -> stopped at 20/79 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  LinkedIn             ERROR              0      0      0     0     0    2.3
+  GlobalFoundries      ERROR              0      0      0     0     0   55.3
+      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  LinkedIn             ERROR              0      0      0     0     0    2.2
       -> FetchError: LinkedIn rate-limited the guest search (429) - retry later
-  Marvell              ERROR              0      0      0     0     0   20.7
+  Marvell              ERROR              0      0      0     0     0   49.7
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Mathworks            PARTIAL           20     20      7     0     0    4.9
+  Mathworks            PARTIAL           20     20      7     0     0    4.7
       -> LinkedIn rate-limited (429) after 20 results
-  Nvidia               ERROR              0      0      0     0     0   16.5
+  Nvidia               ERROR              0      0      0     0     0   45.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Samsung              ERROR              0      0      0     0     0    0.0
+  Samsung              ERROR              0      0      0     0     0   21.6
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Visa                 ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Walmart              PARTIAL           40     39      1     0     0   26.4
-      -> stopped at 40/199 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Walmart              PARTIAL           20     20      1     0     0   56.7
+      -> stopped at 20/198 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
   Match = passed role filters, New = not seen before, >Exp = dropped because the
