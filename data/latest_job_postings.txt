@@ -1,287 +1,269 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-12-14 17:59:16
-Total Postings Found: 47 | Internships: 1 | Freshers (0-1y): 16 | Full-Time (1-3y): 30
+JOB MONITOR RESULTS — 2026-12-15 10:22:19
+Total Postings Found: 66 | Internships: 0 | Freshers (0-1y): 13 | Full-Time (1-3y): 53
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
 In VS Code, Ctrl+Click a link below to open it.
 ================================================================================
 
 ================================================================================
-⭐ SECTION 1: INTERNSHIPS & APPRENTICESHIPS (Priority 1)
-================================================================================
-
-[1] AMAZON
---------------------------------------------------------------------------------
-  Title:       SDE I Intern, Amazon University Talent Acquisition
-  Location:    Bengaluru, Karnataka, IND
-  Department:  studentprograms
-  Job Link:    https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-================================================================================
 🎓 SECTION 2: FRESHERS & EARLY TALENT (0-1 YRS) (Priority 2)
 ================================================================================
 
-[2] AMAZON
---------------------------------------------------------------------------------
-  Title:       Data Associate, GROCERY ECO
-  Location:    Hyderabad, Telangana, IND
-  Department:  no-business-category
-  Job Link:    https://www.amazon.jobs/en/jobs/10594573/data-associate-grocery-eco
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[3] AMAZON
---------------------------------------------------------------------------------
-  Title:       Quality Assurance Engineer I, Alexa Connectivity Devices
-  Location:    Bengaluru, Karnataka, IND
-  Department:  alexa-and-amazon-devices
-  Experience:  1+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10628059/quality-assurance-engineer-i-alexa-connectivity-devices
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[4] AMAZON
---------------------------------------------------------------------------------
-  Title:       Quality Assurance Engineer I, Alexa Connectivity Devices
-  Location:    Bengaluru, Karnataka, IND
-  Department:  alexa-and-amazon-devices
-  Experience:  1+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10628384/quality-assurance-engineer-i-alexa-connectivity-devices
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[5] AMAZON
---------------------------------------------------------------------------------
-  Title:       Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions
-  Location:    Bengaluru, Karnataka, IND
-  Department:  fulfillment-and-operations
-  Experience:  1+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10627648/support-engineer-intelligent-document-processing-cors-rapid-solutions
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[6] AMAZON
---------------------------------------------------------------------------------
-  Title:       Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions
-  Location:    Bengaluru, Karnataka, IND
-  Department:  fulfillment-and-operations
-  Experience:  1+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10627646/support-engineer-intelligent-document-processing-cors-rapid-solutions
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[7] AMAZON
---------------------------------------------------------------------------------
-  Title:       Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions
-  Location:    Bengaluru, Karnataka, IND
-  Department:  fulfillment-and-operations
-  Experience:  1+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10627647/support-engineer-intelligent-document-processing-cors-rapid-solutions
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[8] AMAZON
---------------------------------------------------------------------------------
-  Title:       Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions
-  Location:    Bengaluru, Karnataka, IND
-  Department:  fulfillment-and-operations
-  Experience:  1+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10627639/support-engineer-intelligent-document-processing-cors-rapid-solutions
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[9] AMAZON
---------------------------------------------------------------------------------
-  Title:       Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions
-  Location:    Bengaluru, Karnataka, IND
-  Department:  fulfillment-and-operations
-  Experience:  1+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10627644/support-engineer-intelligent-document-processing-cors-rapid-solutions
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[10] AMAZON
---------------------------------------------------------------------------------
-  Title:       Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions
-  Location:    Bengaluru, Karnataka, IND
-  Department:  fulfillment-and-operations
-  Experience:  1+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10627624/support-engineer-intelligent-document-processing-cors-rapid-solutions
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[11] AMAZON
---------------------------------------------------------------------------------
-  Title:       Systems Development Engineer I, FO Support, FO Support
-  Location:    Hyderabad, Telangana, IND
-  Department:  operations
-  Experience:  1+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[12] EY
---------------------------------------------------------------------------------
-  Title:       Associate Consultant - Business Consulting Risk - TMT - CNS - RISK - DIGITAL RISK - Delhi
-  Location:    New Delhi, National Capital Territory, IN, 110037
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/New-Delhi-Associate-Consultant-Business-Consulting-Risk-TMT-CNS-RISK-DIGITAL-RISK-Delhi-Nati-110037/1465876133/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
---------------------------------------------------------------------------------
-
-[13] EY
---------------------------------------------------------------------------------
-  Title:       Associate Consultant - Tech Consulting - AMI - CNS - TC - Cyber Security - Mumbai
-  Location:    Mumbai, MH, IN, 400028
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-AMI-CNS-TC-Cyber-Security-Mumbai-MH-400028/1465861533/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
---------------------------------------------------------------------------------
-
-[14] EY
---------------------------------------------------------------------------------
-  Title:       Associate Consultant - Tech Consulting - AMI - CNS - TC - Cyber Security - Mumbai
-  Location:    Mumbai, MH, IN, 400028
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-AMI-CNS-TC-Cyber-Security-Mumbai-MH-400028/1465868233/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
---------------------------------------------------------------------------------
-
-[15] EY
+[1] EY
 --------------------------------------------------------------------------------
   Title:       Associate Consultant - Tech Consulting - FS - CNS - TC - Cyber Security - Mumbai
   Location:    Mumbai, MH, IN, 400028
   Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1465878533/
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1466126833/
   Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
-[16] ORACLE
+[2] EY
 --------------------------------------------------------------------------------
-  Title:       Support Engineer 1
-  Location:    BENGALURU, KARNATAKA, India
+  Title:       Associate Consultant - Tech Consulting - FS - CNS - TC - Cyber Security - Mumbai
+  Location:    Mumbai, MH, IN, 400028
   Department:  N/A
-  Experience:  1+ years (from description)
-  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/353825
-  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1466126733/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
-[17] SAP
+[3] EY
 --------------------------------------------------------------------------------
-  Title:       Application Engineering Associate
-  Location:    Bengaluru, India
-  Department:  Engineering
-  Job Link:    https://jobs.sap.com/en/jobs/744000167000380/application-engineering-associate/
-  Career Site: https://jobs.sap.com/en/jobs/?country=India
+  Title:       Associate Consultant - Tech Consulting - FS - CNS - TC - Cyber Security - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1466127233/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[4] EY
+--------------------------------------------------------------------------------
+  Title:       Associate Consultant - Tech Consulting - National - CNS - TC - Microsoft - Hyderabad
+  Location:    Hyderabad, IN, 500032
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Hyderabad-Associate-Consultant-Tech-Consulting-National-CNS-TC-Microsoft-Hyderabad-500032/1466130433/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[5] EY
+--------------------------------------------------------------------------------
+  Title:       Associate Consultant-Tech Consulting-FS-CNS-TC-Technology Strategy & Transformation-Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466133133/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[6] EY
+--------------------------------------------------------------------------------
+  Title:       Associate Consultant-Tech Consulting-FS-CNS-TC-Technology Strategy & Transformation-Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466131533/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[7] EY
+--------------------------------------------------------------------------------
+  Title:       Associate Consultant-Tech Consulting-FS-CNS-TC-Technology Strategy & Transformation-Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466131633/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[8] EY
+--------------------------------------------------------------------------------
+  Title:       Associate Consultant-Tech Consulting-FS-CNS-TC-Technology Strategy & Transformation-Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466131433/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[9] EY
+--------------------------------------------------------------------------------
+  Title:       Associate Consultant-Tech Consulting-GOV-CNS-TC-Technology Strategy & Transformation-New Delhi
+  Location:    New Delhi, National Capital Territory, IN, 110037
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/New-Delhi-Associate-Consultant-Tech-Consulting-GOV-CNS-TC-Technology-Strategy-&-Transformation-New-Delhi-Nati-110037/1466135433/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[10] EY
+--------------------------------------------------------------------------------
+  Title:       Associate Consultant-Tech Consulting-GOV-CNS-TC-Technology Strategy & Transformation-New Delhi
+  Location:    New Delhi, National Capital Territory, IN, 110037
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/New-Delhi-Associate-Consultant-Tech-Consulting-GOV-CNS-TC-Technology-Strategy-&-Transformation-New-Delhi-Nati-110037/1466142533/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[11] EY
+--------------------------------------------------------------------------------
+  Title:       Associate Consultant-Tech Consulting-GOV-CNS-TC-Technology Strategy & Transformation-New Delhi
+  Location:    New Delhi, National Capital Territory, IN, 110037
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/New-Delhi-Associate-Consultant-Tech-Consulting-GOV-CNS-TC-Technology-Strategy-&-Transformation-New-Delhi-Nati-110037/1466165733/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[12] IBM
+--------------------------------------------------------------------------------
+  Title:       Remote Technical Support Assistant Engineer
+  Location:    PUNE, IN
+  Department:  Infrastructure & Technology
+  Job Link:    https://careers.ibm.com/careers/JobDetail?jobId=146353
+  Career Site: https://www.ibm.com/careers/search?field_keyword_05[0]=India
+--------------------------------------------------------------------------------
+
+[13] QUALCOMM
+--------------------------------------------------------------------------------
+  Title:       Associate Engineer
+  Location:    Hyderabad, Telangāna, India
+  Department:  Software Engineering
+  Job Link:    https://careers.qualcomm.com/careers/job/446722574744
+  Career Site: https://careers.qualcomm.com
 --------------------------------------------------------------------------------
 
 ================================================================================
 💼 SECTION 3: FULL-TIME TECH ROLES (1-3 YRS) (Priority 3)
 ================================================================================
 
-[18] AMAZON
+[14] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Business Intel Engineer, Center of Excellence, MEATR 3P
+  Title:       Software Development Engineer, Prime Video - Linear Experience
   Location:    Bengaluru, Karnataka, IND
-  Department:  retail
-  Experience:  2+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10624234/business-intel-engineer-center-of-excellence-meatr-3p
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[19] AMAZON
---------------------------------------------------------------------------------
-  Title:       SDE II, AFFS, Amazon
-  Location:    Pune, Maharashtra, IND
-  Department:  no-business-category
+  Department:  entertainment
   Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10626634/sde-ii-affs-amazon
+  Job Link:    https://www.amazon.jobs/en/jobs/10618709/software-development-engineer-prime-video-linear-experience
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[20] AMAZON
+[15] APPLE
 --------------------------------------------------------------------------------
-  Title:       Software Dev Engineer II, Amazon Freight
-  Location:    Hyderabad, Telangana, IND
-  Department:  transportation-and-logistics
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10628256/software-dev-engineer-ii-amazon-freight
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[21] AMAZON
---------------------------------------------------------------------------------
-  Title:       Software Development Engineer II
-  Location:    Bengaluru, Karnataka, IND
-  Department:  alexa-and-amazon-devices
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10628058/software-development-engineer-ii
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[22] AMAZON
---------------------------------------------------------------------------------
-  Title:       Software Development Engineer II, Prime Benefits
-  Location:    Bengaluru, Karnataka, IND
-  Department:  no-business-category
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10615107/software-development-engineer-ii-prime-benefits
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[23] AMAZON
---------------------------------------------------------------------------------
-  Title:       System Development Engineer, Salesforce & AWS Developer, Amazon Shipping
-  Location:    Hyderabad, Telangana, IND
-  Department:  transportation-and-logistics
-  Job Link:    https://www.amazon.jobs/en/jobs/10627636/system-development-engineer-salesforce-aws-developer-amazon-shipping
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[24] CISCO
---------------------------------------------------------------------------------
-  Title:       Software Engineer
-  Location:    Bangalore, India
+  Title:       AI Engineer (Platform Engineering)
+  Location:    India
   Department:  N/A
-  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031495
-  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+  Job Link:    https://jobs.apple.com/en-in/details/200699498-1052/ai-engineer-platform-engineering?team=SFTWR
+  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
 --------------------------------------------------------------------------------
 
-[25] CISCO
+[16] APPLE
 --------------------------------------------------------------------------------
-  Title:       Software Engineer
-  Location:    Bangalore, India
+  Title:       Java Full Stack Developer - AiDP
+  Location:    India
   Department:  N/A
-  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031998-1
-  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+  Job Link:    https://jobs.apple.com/en-in/details/200698980-1052/java-full-stack-developer-aidp?team=SFTWR
+  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
 --------------------------------------------------------------------------------
 
-[26] CISCO
+[17] APPLE
 --------------------------------------------------------------------------------
-  Title:       Software Engineer - LLMs, MCPs, APIs, orchestration, telemetry and distributed systems
-  Location:    Bangalore, India
+  Title:       ML System Software Engineer
+  Location:    India
   Department:  N/A
-  Job Link:    https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---LLMs--MCPs--APIs--orchestration--telemetry-and-distributed-systems_2031494
-  Career Site: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+  Job Link:    https://jobs.apple.com/en-in/details/200699728-0321/ml-system-software-engineer?team=OPMFG
+  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
 --------------------------------------------------------------------------------
 
-[27] ERICSSON
+[18] ERICSSON
 --------------------------------------------------------------------------------
-  Title:       Automation Engineer
-  Location:    Noida,Uttar Pradesh,India
+  Title:       Security Engineer
+  Location:    Bangalore,Karnataka,India
   Department:  82 Service Delivery
-  Job Link:    https://jobs.ericsson.com/careers/job/563121777633708
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777377231
   Career Site: https://jobs.ericsson.com/careers
+--------------------------------------------------------------------------------
+
+[19] EY
+--------------------------------------------------------------------------------
+  Title:       Analyst - Tech Consulting - National - CNS - TC - Cyber Security - Noida
+  Location:    Noida, UP, IN, 201304
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Noida-Analyst-Tech-Consulting-National-CNS-TC-Cyber-Security-Noida-UP-201304/1466128733/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[20] EY
+--------------------------------------------------------------------------------
+  Title:       Analyst - Tech Consulting - National - CNS - TC - Microsoft - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Analyst-Tech-Consulting-National-CNS-TC-Microsoft-Bangalore-KA-560001/1466130333/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[21] EY
+--------------------------------------------------------------------------------
+  Title:       Analyst - Tech Consulting - TMT - CNS - TC - Cyber Security - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Analyst-Tech-Consulting-TMT-CNS-TC-Cyber-Security-Mumbai-MH-400028/1466129333/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[22] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Business Consulting Risk - TMT - CNS - RISK - DIGITAL RISK - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-RISK-DIGITAL-RISK-Bangalore-KA-560001/1457621433/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[23] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Business Consulting Risk - TMT - CNS - RISK - DIGITAL RISK - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-RISK-DIGITAL-RISK-Bangalore-KA-560001/1457507633/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[24] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Business Consulting Risk - TMT - CNS - RISK - DIGITAL RISK - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-RISK-DIGITAL-RISK-Bangalore-KA-560001/1457632333/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[25] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Business Consulting Risk - TMT - CNS - RISK - DIGITAL RISK - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-RISK-DIGITAL-RISK-Bangalore-KA-560001/1457635333/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[26] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - FS - CNS - TC - Cyber Security - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1466124333/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[27] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - FS - CNS - TC - Cyber Security - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1466123733/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
 [28] EY
 --------------------------------------------------------------------------------
-  Title:       Analyst - Tech Consulting - CHS - CNS - TC - Cyber Security - Mumbai
+  Title:       Consultant - Tech Consulting - FS - CNS - TC - Cyber Security - Mumbai
   Location:    Mumbai, MH, IN, 400028
   Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Analyst-Tech-Consulting-CHS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1465875833/
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1466124433/
   Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
@@ -290,7 +272,7 @@ In VS Code, Ctrl+Click a link below to open it.
   Title:       Consultant - Tech Consulting - FS - CNS - TC - Cyber Security - Mumbai
   Location:    Mumbai, MH, IN, 400028
   Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1465880433/
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1466123533/
   Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
@@ -299,7 +281,7 @@ In VS Code, Ctrl+Click a link below to open it.
   Title:       Consultant - Tech Consulting - FS - CNS - TC - Cyber Security - Mumbai
   Location:    Mumbai, MH, IN, 400028
   Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1465881433/
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1466123833/
   Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
@@ -308,7 +290,7 @@ In VS Code, Ctrl+Click a link below to open it.
   Title:       Consultant - Tech Consulting - FS - CNS - TC - Cyber Security - Mumbai
   Location:    Mumbai, MH, IN, 400028
   Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1465879533/
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1466123933/
   Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
@@ -317,7 +299,7 @@ In VS Code, Ctrl+Click a link below to open it.
   Title:       Consultant - Tech Consulting - FS - CNS - TC - Cyber Security - Mumbai
   Location:    Mumbai, MH, IN, 400028
   Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1465880333/
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1466123633/
   Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
@@ -326,7 +308,7 @@ In VS Code, Ctrl+Click a link below to open it.
   Title:       Consultant - Tech Consulting - FS - CNS - TC - Cyber Security - Mumbai
   Location:    Mumbai, MH, IN, 400028
   Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1465878633/
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1466126233/
   Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
@@ -335,7 +317,7 @@ In VS Code, Ctrl+Click a link below to open it.
   Title:       Consultant - Tech Consulting - FS - CNS - TC - Cyber Security - Mumbai
   Location:    Mumbai, MH, IN, 400028
   Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1465879033/
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1466126033/
   Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
@@ -344,117 +326,288 @@ In VS Code, Ctrl+Click a link below to open it.
   Title:       Consultant - Tech Consulting - FS - CNS - TC - Cyber Security - Mumbai
   Location:    Mumbai, MH, IN, 400028
   Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1465882533/
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1466126333/
   Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
-[36] HONEYWELL
+[36] EY
 --------------------------------------------------------------------------------
-  Title:       Software Engr II
-  Location:    Hyderabad, Telangana, India
+  Title:       Consultant - Tech Consulting - FS - CNS - TC - Cyber Security - Mumbai
+  Location:    Mumbai, MH, IN, 400028
   Department:  N/A
-  Experience:  3+ years (from description)
-  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/163202
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1466126433/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[37] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - FS - CNS - TC - Technology Strategy & Transformation - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466131733/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[38] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - FS - CNS - TC - Technology Strategy & Transformation - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466131933/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[39] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - FS - CNS - TC - Technology Strategy & Transformation - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466132333/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[40] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - FS - CNS - TC - Technology Strategy & Transformation - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466132133/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[41] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - FS - CNS - TC - Technology Strategy & Transformation - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466132433/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[42] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - FS - CNS - TC - Technology Strategy & Transformation - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466132033/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[43] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - FS - CNS - TC - Technology Strategy & Transformation - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466132633/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[44] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - FS - CNS - TC - Technology Strategy & Transformation - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466132833/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[45] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - FS - CNS - TC - Technology Strategy & Transformation - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466133233/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[46] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - FS - CNS - TC - Technology Strategy & Transformation - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466133333/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[47] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - FS - CNS - TC - Technology Strategy & Transformation - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466133533/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[48] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - FS - CNS - TC - Technology Strategy & Transformation - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466133933/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[49] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - GOV - CNS - TC - Technology Strategy & Transformation - New Delhi
+  Location:    New Delhi, National Capital Territory, IN, 110037
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/New-Delhi-Consultant-Tech-Consulting-GOV-CNS-TC-Technology-Strategy-&-Transformation-New-Delhi-Nati-110037/1466146633/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[50] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - National - CNS - TC - Cyber Security - New Delhi
+  Location:    New Delhi, National Capital Territory, IN, 110037
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/New-Delhi-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-New-Delhi-Nati-110037/1466128333/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[51] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - National - CNS - TC - Microsoft - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-Microsoft-Bangalore-KA-560001/1466129933/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[52] EY
+--------------------------------------------------------------------------------
+  Title:       DE-Cloud Data Platform Engineer-GDSN02
+  Location:    Chennai, TN, IN, 600032
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Chennai-DE-Cloud-Data-Platform-Engineer-GDSN02-TN-600032/1466127633/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[53] EY
+--------------------------------------------------------------------------------
+  Title:       Offensive Security Analyst
+  Location:    Bengaluru, KA, IN, 560048
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Offensive-Security-Analyst-KA-560048/1466149733/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[54] EY
+--------------------------------------------------------------------------------
+  Title:       Project Consultant - Tech Consulting - GOV - CNS - TC - Cyber Security - New Delhi
+  Location:    New Delhi, National Capital Territory, IN, 110037
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/New-Delhi-Project-Consultant-Tech-Consulting-GOV-CNS-TC-Cyber-Security-New-Delhi-Nati-110037/1466127833/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[55] EY
+--------------------------------------------------------------------------------
+  Title:       Project Consultant - Tech Consulting - GOV - CNS - TC - Cyber Security - New Delhi
+  Location:    New Delhi, National Capital Territory, IN, 110037
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/New-Delhi-Project-Consultant-Tech-Consulting-GOV-CNS-TC-Cyber-Security-New-Delhi-Nati-110037/1466127933/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[56] HONDA
+--------------------------------------------------------------------------------
+  Title:       HMSI (Honda 2-Wheelers India) careers page now lists openings - check it
+  Location:    Gurugram, India
+  Department:  N/A
+  Job Link:    https://hmsi.turbohire.co/careerpage/ac210007-77a2-4e11-91b9-79697a126680
+  Career Site: https://www.hondacarindia.com/careers
+--------------------------------------------------------------------------------
+
+[57] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Cyber Sec Archt/Engr II
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Experience:  2+ years (from description)
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/163524
   Career Site: https://careers.honeywell.com
 --------------------------------------------------------------------------------
 
-[37] MICROSOFT
+[58] HONEYWELL
 --------------------------------------------------------------------------------
-  Title:       Software Engineer II
-  Location:    India, Telangana, Hyderabad
+  Title:       Software Engr I
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Experience:  3+ years (from description)
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/163549
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[59] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Systems Engr II
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/163136
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+[60] MICROSOFT
+--------------------------------------------------------------------------------
+  Title:       Software Engineer
+  Location:    India, Karnataka, Bangalore
   Department:  Software Engineering
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557131439
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557138498
   Career Site: https://careers.microsoft.com
 --------------------------------------------------------------------------------
 
-[38] NVIDIA
+[61] MICROSOFT
 --------------------------------------------------------------------------------
-  Title:       Software Test Developer - Robotics
-  Location:    India, Pune
-  Department:  N/A
-  Job Link:    https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/Software-Test-Developer---Robotics_JR2030860
-  Career Site: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
+  Title:       Technical Support Advisory
+  Location:    India, Maharashtra, Pune
+  Department:  Technical Support Advisory
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557075039
+  Career Site: https://careers.microsoft.com
 --------------------------------------------------------------------------------
 
-[39] ORACLE
+[62] ORACLE
 --------------------------------------------------------------------------------
   Title:       Core Infrastructure Engineer 2
-  Location:    BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, India
-  Department:  N/A
-  Experience:  2+ years (from description)
-  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/348486
-  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
---------------------------------------------------------------------------------
-
-[40] ORACLE
---------------------------------------------------------------------------------
-  Title:       Platform Software Engineer 2
   Location:    BENGALURU, KARNATAKA, India
   Department:  N/A
-  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/353305
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/353255
   Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
 --------------------------------------------------------------------------------
 
-[41] QUALCOMM
+[63] ORACLE
 --------------------------------------------------------------------------------
-  Title:       CPU Engineer
+  Title:       Support Engineer 2
+  Location:    BENGALURU, KARNATAKA, India
+  Department:  N/A
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/353612
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+--------------------------------------------------------------------------------
+
+[64] QUALCOMM
+--------------------------------------------------------------------------------
+  Title:       Engineer
   Location:    Bangalore, India
   Department:  Software Engineering
-  Job Link:    https://careers.qualcomm.com/careers/job/446720181055
+  Job Link:    https://careers.qualcomm.com/careers/job/446722548488
   Career Site: https://careers.qualcomm.com
 --------------------------------------------------------------------------------
 
-[42] QUALCOMM
+[65] QUALCOMM
 --------------------------------------------------------------------------------
-  Title:       CPU Power Engineer
-  Location:    Bangalore, India
-  Department:  ASICS Engineering
-  Job Link:    https://careers.qualcomm.com/careers/job/446718852666
-  Career Site: https://careers.qualcomm.com
---------------------------------------------------------------------------------
-
-[43] QUALCOMM
---------------------------------------------------------------------------------
-  Title:       Engineer -  Audio DSP
+  Title:       Engineer- Modem Test
   Location:    Hyderabad, Telangāna, India
-  Department:  Software Engineering
-  Job Link:    https://careers.qualcomm.com/careers/job/446722629747
+  Department:  Cellular System Test Engineering
+  Job Link:    https://careers.qualcomm.com/careers/job/446722673429
   Career Site: https://careers.qualcomm.com
 --------------------------------------------------------------------------------
 
-[44] QUALCOMM
+[66] SAP
 --------------------------------------------------------------------------------
-  Title:       Engineer - Linux Audio Device Drivers
-  Location:    Hyderabad, Telangāna, India
-  Department:  Software Engineering
-  Job Link:    https://careers.qualcomm.com/careers/job/446722629740
-  Career Site: https://careers.qualcomm.com
---------------------------------------------------------------------------------
-
-[45] SAP
---------------------------------------------------------------------------------
-  Title:       Data and Applied Scientist
-  Location:    Bangalore, India
-  Department:  Engineering
-  Job Link:    https://jobs.sap.com/en/jobs/744000166961030/data-and-applied-scientist/
-  Career Site: https://jobs.sap.com/en/jobs/?country=India
---------------------------------------------------------------------------------
-
-[46] SAP
---------------------------------------------------------------------------------
-  Title:       Data and Applied Scientist
-  Location:    Bengaluru, India
-  Department:  Engineering
-  Job Link:    https://jobs.sap.com/en/jobs/744000166910769/data-and-applied-scientist/
-  Career Site: https://jobs.sap.com/en/jobs/?country=India
---------------------------------------------------------------------------------
-
-[47] SAP
---------------------------------------------------------------------------------
-  Title:       Java Platform Engineering Specialist (Integration Cell) - SAP Integration Suite
+  Title:       Java Backend Developer (AI)
   Location:    Bangalore, India
   Department:  Accounting/Auditing
-  Job Link:    https://jobs.sap.com/en/jobs/744000166948624/java-platform-engineering-specialist-integration-cell-sap-integration-suite/
+  Job Link:    https://jobs.sap.com/en/jobs/744000167090959/java-backend-developer-ai/
   Career Site: https://jobs.sap.com/en/jobs/?country=India
 --------------------------------------------------------------------------------
 
@@ -462,44 +615,44 @@ In VS Code, Ctrl+Click a link below to open it.
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              1967   1594    444    17    46   20.1
-  ANZ                  OK                20     18      2     0     0    1.1
-  Apple                OK               195    195     89     0     0   43.9
-  Ericsson             OK               102    102     40     1     0    9.9
-  EY                   OK               250    205     13    12     0    4.3
+  Amazon               OK              1976   1604    439     1    47   16.6
+  ANZ                  OK                18     15      1     0     0    1.1
+  Apple                OK               199    199     91     3     0   44.6
+  Ericsson             OK                92     92     34     1     0    8.6
+  EY                   OK               250    213     48    48     0    3.1
   FourKites            OK                11      3      0     0     0    0.2
-  Honda                OK                 1      1      1     0     0   16.7
-  Honeywell            OK               241    218     77     1    44    5.7
-  IBM                  OK                 1      1      0     0     0    1.2
-  LG                   OK                18     18      5     0     0    4.9
-  Microsoft            OK               194    194     41     1     0   55.2
-  NielsenIQ            OK                79      5      0     0     0    0.3
-  Oracle               OK               481    399     30     3     2   11.6
-  Pimic AI             OK                 4      3      1     0     0    3.3
-  Qualcomm             OK               548    546     50     4     0   48.0
-  SAP                  OK                98     97     17     4     0    7.5
-  Texas Instruments    OK               123    123     32     0     8    2.5
-  Western Digital      OK                 7      7      1     0     0    0.4
+  Honda                OK                 1      1      1     1     0   16.1
+  Honeywell            OK               244    220     81     3    44    6.7
+  IBM                  OK                 4      3      1     1     0    1.3
+  LG                   OK                18     18      5     0     0    9.2
+  Microsoft            OK               191    191     42     2     0   87.0
+  NielsenIQ            OK                76      3      0     0     0    0.2
+  Oracle               OK               461    383     30     2     1   11.4
+  Pimic AI             OK                 4      3      1     0     0    2.1
+  Qualcomm             OK               556    554     52     3     0   82.9
+  SAP                  OK                97     96     16     1     0    6.3
+  Texas Instruments    OK               123    123     32     0     8    2.0
+  Western Digital      OK                 7      7      1     0     0    0.3
   Carl Zeiss           ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Cisco                PARTIAL          100     83     30     3     1   76.5
-      -> stopped at 100/381 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  GlobalFoundries      ERROR              0      0      0     0     0   58.5
+  Cisco                PARTIAL           40     31     10     0     1   32.0
+      -> stopped at 40/375 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  GlobalFoundries      ERROR              0      0      0     0     0   24.6
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  LinkedIn             ERROR              0      0      0     0     0    2.3
-      -> FetchError: LinkedIn rate-limited the guest search (429) - retry later
-  Marvell              ERROR              0      0      0     0     0   48.0
+  LinkedIn             PARTIAL           10     10      0     0     0    3.8
+      -> LinkedIn rate-limited (429) after 10 results
+  Marvell              ERROR              0      0      0     0     0   18.3
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Mathworks            ERROR              0      0      0     0     0    2.2
-      -> FetchError: LinkedIn rate-limited the guest search (429) - retry later
-  Nvidia               PARTIAL           20     16      1     1     0   65.4
-      -> stopped at 20/227 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Samsung              ERROR              0      0      0     0     0   38.4
+  Mathworks            PARTIAL           25     25      8     0     0    6.5
+      -> LinkedIn rate-limited (429) after 30 results
+  Nvidia               ERROR              0      0      0     0     0   18.3
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Visa                 ERROR              0      0      0     0     0   18.5
+  Samsung              ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Walmart              PARTIAL           80     78      1     0     0   58.2
-      -> stopped at 80/196 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Visa                 ERROR              0      0      0     0     0    0.0
+      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Walmart              PARTIAL           40     39      1     0     0   31.4
+      -> stopped at 40/199 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
   Match = passed role filters, New = not seen before, >Exp = dropped because the
