@@ -1,6 +1,6 @@
-# Job monitor — 2026-12-16 06:09
+# Job monitor — 2026-12-16 13:45
 
-**767 open roles** match your filters · **20 new** since the last run (🆕). Tap a role to open it.
+**793 open roles** match your filters · **41 new** since the last run (🆕). Tap a role to open it.
 
 ## ⭐ Internships & apprenticeships (6)
 
@@ -13,11 +13,14 @@
 |  | [Software Engineer Apprenticeship](<https://apply.careers.microsoft.com/careers/job/1970393557022190>) | Microsoft | India, Multiple Locations, Multiple Locations |
 |  | [Interim Engineering Intern_2027_SW](<https://careers.qualcomm.com/careers/job/446719785836>) | Qualcomm | Hyderabad, Telangāna, India |
 
-## 🎓 Freshers / early talent (0-1 yrs) (86)
+## 🎓 Freshers / early talent (0-1 yrs) (87)
 
 | | Role | Company | Location |
 |---|---|---|---|
-| 🆕 | [Systems Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/161215>) | Honeywell | Pune, Maharashtra, India |
+| 🆕 | [Associate, Quality Services, Alexa Identity](<https://www.amazon.jobs/en/jobs/10630627/associate-quality-services-alexa-identity>) | Amazon | Chennai, Tamil Nadu, IND |
+| 🆕 | [Device Associate, Alexa AI, Alexa ADE DA team](<https://www.amazon.jobs/en/jobs/10630623/device-associate-alexa-ai-alexa-ade-da-team>) | Amazon | Chennai, Tamil Nadu, IND |
+| 🆕 | [Associate Consultant - Tech Consulting - TMT - CNS - TC - CYBER SECURITY - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Associate-Consultant-Tech-Consulting-TMT-CNS-TC-CYBER-SECURITY-Bangalore-KA-560001/1466605833/>) | EY | Bengaluru, KA, IN, 560001 |
+| 🆕 | [Associate Engineer – CAD AI/ML](<https://careers.qualcomm.com/careers/job/446721332822>) | Qualcomm | Bangalore, India |
 |  | [Applied Scientist I, International Seller Services](<https://www.amazon.jobs/en/jobs/10595857/applied-scientist-i-international-seller-services>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Applied Scientist I, Print On Demand Science](<https://www.amazon.jobs/en/jobs/10618216/applied-scientist-i-print-on-demand-science>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Applied Scientist I, Worldwide Returns & Recommerce - Science](<https://www.amazon.jobs/en/jobs/10606600/applied-scientist-i-worldwide-returns-recommerce-science>) | Amazon | Hyderabad, Telangana, IND |
@@ -54,16 +57,13 @@
 |  | [Quality Assurance Engineer I, Alexa Connectivity Devices](<https://www.amazon.jobs/en/jobs/10628059/quality-assurance-engineer-i-alexa-connectivity-devices>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Quality Assurance Engineer I, Alexa Connectivity Devices](<https://www.amazon.jobs/en/jobs/10628384/quality-assurance-engineer-i-alexa-connectivity-devices>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Quality Assurance Engineer I, Alexa Subscriptions and Monetization](<https://www.amazon.jobs/en/jobs/10624591/quality-assurance-engineer-i-alexa-subscriptions-and-monetization>) | Amazon | Hyderabad, Telangana, IND |
-|  | [Quality Assurance Engineer I, Key For Business](<https://www.amazon.jobs/en/jobs/10554386/quality-assurance-engineer-i-key-for-business>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Security Engineer, Stores Application Security](<https://www.amazon.jobs/en/jobs/3205651/security-engineer-stores-application-security>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Dev Engineer I FTC](<https://www.amazon.jobs/en/jobs/10551515/software-dev-engineer-i-ftc>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Dev Engineer I, Amazon University Talent Acquisition](<https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Dev Engineer I, Amazon University Talent Acquisition](<https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition>) | Amazon | Bengaluru, Karnataka, IND |
-|  | [Software Dev Engineer II](<https://www.amazon.jobs/en/jobs/10495277/software-dev-engineer-ii>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Dev Engineer II, Paragon](<https://www.amazon.jobs/en/jobs/10528516/software-dev-engineer-ii-paragon>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer - Test II, Alexa Endpoint Experiences](<https://www.amazon.jobs/en/jobs/3203393/software-development-engineer-test-ii-alexa-endpoint-experiences>) | Amazon | Pune, Maharashtra, IND |
 |  | [Software Development Engineer I](<https://www.amazon.jobs/en/jobs/10580008/software-development-engineer-i>) | Amazon | Hyderabad, Telangana, IND |
-|  | [Software Development Engineer I](<https://www.amazon.jobs/en/jobs/10580013/software-development-engineer-i>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer I FTC](<https://www.amazon.jobs/en/jobs/10580010/software-development-engineer-i-ftc>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Solutions Engineer, IN Solutions Engineering Team](<https://www.amazon.jobs/en/jobs/3178607/solutions-engineer-in-solutions-engineering-team>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](<https://www.amazon.jobs/en/jobs/10627648/support-engineer-intelligent-document-processing-cors-rapid-solutions>) | Amazon | Bengaluru, Karnataka, IND |
@@ -93,6 +93,7 @@
 |  | [Software Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/162850>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Software Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/161543>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Software Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/160453>) | Honeywell | Pune, Maharashtra, India |
+|  | [Systems Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/161215>) | Honeywell | Pune, Maharashtra, India |
 |  | [Systems Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/160103>) | Honeywell | Pune, Maharashtra, India |
 |  | [Associate Support Engineer](<https://careers.oracle.com/en/sites/jobsearch/job/343406>) | Oracle | BENGALURU, KARNATAKA, India |
 |  | [Associate Support Engineer](<https://careers.oracle.com/en/sites/jobsearch/job/343797>) | Oracle | BENGALURU, KARNATAKA, India |
@@ -104,29 +105,47 @@
 |  | [Data and Applied Science Associate](<https://jobs.sap.com/en/jobs/744000167226249/data-and-applied-science-associate/>) | SAP | Bangalore - Devanahalli, India |
 |  | [Engineering Lab Operations Engineer](<https://careers.ti.com/en/sites/CX/job/25018195>) | Texas Instruments | Bengaluru, Karnataka, India |
 
-## 💼 Full-time (1-3 yrs) (675)
+## 💼 Full-time (1-3 yrs) (700)
 
 | | Role | Company | Location |
 |---|---|---|---|
-| 🆕 | [Machine Learning Engineer II, Enki](<https://www.amazon.jobs/en/jobs/10630587/machine-learning-engineer-ii-enki>) | Amazon | Bengaluru, Karnataka, IND |
-| 🆕 | [Field Dispatch Engineer](<https://jobs.ericsson.com/careers/job/563121777799674>) | Ericsson | Bangalore,Karnataka,India |
-| 🆕 | [Analyst - Tech Consulting - National - CNS - TC - Cyber Security - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Analyst-Tech-Consulting-National-CNS-TC-Cyber-Security-Bangalore-KA-560001/1466569433/>) | EY | Bengaluru, KA, IN, 560001 |
-| 🆕 | [Analyst - Tech Consulting - National - CNS - TC - Service Now - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Analyst-Tech-Consulting-National-CNS-TC-Service-Now-Bangalore-KA-560001/1466574033/>) | EY | Bengaluru, KA, IN, 560001 |
-| 🆕 | [Analyst - Tech Consulting - TMT - CNS - TC - CYBER SECURITY - New Delhi](<https://careers.ey.com/ey/job/New-Delhi-Analyst-Tech-Consulting-TMT-CNS-TC-CYBER-SECURITY-New-Delhi-Nati-110037/1466575933/>) | EY | New Delhi, National Capital Territory, IN, 110037 |
-| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - New Delhi](<https://careers.ey.com/ey/job/New-Delhi-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-New-Delhi-Nati-110037/1466584433/>) | EY | New Delhi, National Capital Territory, IN, 110037 |
-| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - New Delhi](<https://careers.ey.com/ey/job/New-Delhi-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-New-Delhi-Nati-110037/1466584533/>) | EY | New Delhi, National Capital Territory, IN, 110037 |
-| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - New Delhi](<https://careers.ey.com/ey/job/New-Delhi-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-New-Delhi-Nati-110037/1466584633/>) | EY | New Delhi, National Capital Territory, IN, 110037 |
-| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Bangalore-KA-560001/1466571333/>) | EY | Bengaluru, KA, IN, 560001 |
-| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Bangalore-KA-560001/1466571433/>) | EY | Bengaluru, KA, IN, 560001 |
-| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Bangalore-KA-560001/1466569633/>) | EY | Bengaluru, KA, IN, 560001 |
-| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Chennai](<https://careers.ey.com/ey/job/Chennai-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Chennai-TN-600113/1466568733/>) | EY | Chennai, TN, IN, 600113 |
-| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - Enterprise Data - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-Enterprise-Data-Bangalore-KA-560001/1466573933/>) | EY | Bengaluru, KA, IN, 560001 |
-| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - Enterprise Data - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-Enterprise-Data-Bangalore-KA-560001/1466573733/>) | EY | Bengaluru, KA, IN, 560001 |
-| 🆕 | [Consultant - Tech Consulting - TMT - CNS - TC - CYBER SECURITY - New Delhi](<https://careers.ey.com/ey/job/New-Delhi-Consultant-Tech-Consulting-TMT-CNS-TC-CYBER-SECURITY-New-Delhi-Nati-110037/1466576033/>) | EY | New Delhi, National Capital Territory, IN, 110037 |
-| 🆕 | [Systems Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/164197>) | Honeywell | Chennai, Tamil Nadu, India |
-| 🆕 | [Application Solution Developer 2](<https://careers.oracle.com/en/sites/jobsearch/job/353801>) | Oracle | BENGALURU, KARNATAKA, India |
-| 🆕 | [Systems Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/354044>) | Oracle | BENGALURU, KARNATAKA, India |
-| 🆕 | [Engineering Operations Analyst, Intermediate, Data & Systems](<https://careers.qualcomm.com/careers/job/446722692679>) | Qualcomm | Hyderabad, Telangāna, India |
+| 🆕 | [Application Engineer II](<https://www.amazon.jobs/en/jobs/10630681/application-engineer-ii>) | Amazon | Chennai, Tamil Nadu, IND |
+| 🆕 | [Applied Scientist II, International Seller Services](<https://www.amazon.jobs/en/jobs/10630642/applied-scientist-ii-international-seller-services>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Software Dev Engg 2, DynamoDB](<https://www.amazon.jobs/en/jobs/10628486/software-dev-engg-2-dynamodb>) | Amazon | Bengaluru, Karnataka, IND |
+| 🆕 | [Software Dev Engineer II, UTR Tech](<https://www.amazon.jobs/en/jobs/10630743/software-dev-engineer-ii-utr-tech>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Software Development Engineer, Amazon Fulfilment Tech](<https://www.amazon.jobs/en/jobs/10499857/software-development-engineer-amazon-fulfilment-tech>) | Amazon | Bengaluru, Karnataka, IND |
+| 🆕 | [Technical Care Associate, AMZ Leo Global Business OPs](<https://www.amazon.jobs/en/jobs/10623120/technical-care-associate-amz-leo-global-business-ops>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Technical Care Associate, AMZ Leo Global Business OPs](<https://www.amazon.jobs/en/jobs/10623123/technical-care-associate-amz-leo-global-business-ops>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Technical Care Associate, AMZ Leo Global Business OPs](<https://www.amazon.jobs/en/jobs/10629498/technical-care-associate-amz-leo-global-business-ops>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Technical Care Associate, AMZ Leo Global Business OPs](<https://www.amazon.jobs/en/jobs/10622078/technical-care-associate-amz-leo-global-business-ops>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Technical Care Associate, AMZ Leo Global Business OPs](<https://www.amazon.jobs/en/jobs/10628188/technical-care-associate-amz-leo-global-business-ops>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Technical Care Associate, AMZ Leo Global Business OPs](<https://www.amazon.jobs/en/jobs/10623125/technical-care-associate-amz-leo-global-business-ops>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Technical Care Associate, AMZ Leo Global Business OPs](<https://www.amazon.jobs/en/jobs/10623122/technical-care-associate-amz-leo-global-business-ops>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Technical Care Associate, AMZ Leo Global Business OPs](<https://www.amazon.jobs/en/jobs/10623121/technical-care-associate-amz-leo-global-business-ops>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Technical Care Associate, AMZ Leo Global Business OPs](<https://www.amazon.jobs/en/jobs/10623124/technical-care-associate-amz-leo-global-business-ops>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Technical Care Associate, AMZ Leo Global Business OPs](<https://www.amazon.jobs/en/jobs/10617805/technical-care-associate-amz-leo-global-business-ops>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Technical Care Associate, AMZ Leo Global Business OPs](<https://www.amazon.jobs/en/jobs/10617804/technical-care-associate-amz-leo-global-business-ops>) | Amazon | Hyderabad, Telangana, IND |
+| 🆕 | [Analyst - Tech Consulting - National - CNS - TC - AI AND DATA - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Analyst-Tech-Consulting-National-CNS-TC-AI-AND-DATA-Bangalore-KA-560001/1466617533/>) | EY | Bengaluru, KA, IN, 560001 |
+| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - PLATFORMS - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-PLATFORMS-Bangalore-KA-560001/1466606033/>) | EY | Bengaluru, KA, IN, 560001 |
+| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - PLATFORMS - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-PLATFORMS-Bangalore-KA-560001/1466606533/>) | EY | Bengaluru, KA, IN, 560001 |
+| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - PLATFORMS - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-PLATFORMS-Bangalore-KA-560001/1466606433/>) | EY | Bengaluru, KA, IN, 560001 |
+| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - PLATFORMS - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-PLATFORMS-Bangalore-KA-560001/1466613333/>) | EY | Bengaluru, KA, IN, 560001 |
+| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - PLATFORMS - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-PLATFORMS-Bangalore-KA-560001/1466613733/>) | EY | Bengaluru, KA, IN, 560001 |
+| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - PLATFORMS - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-PLATFORMS-Bangalore-KA-560001/1466610733/>) | EY | Bengaluru, KA, IN, 560001 |
+| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - PLATFORMS - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-PLATFORMS-Bangalore-KA-560001/1466611233/>) | EY | Bengaluru, KA, IN, 560001 |
+| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - PLATFORMS - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-PLATFORMS-Bangalore-KA-560001/1466614433/>) | EY | Bengaluru, KA, IN, 560001 |
+| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - PLATFORMS - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-PLATFORMS-Bangalore-KA-560001/1466615133/>) | EY | Bengaluru, KA, IN, 560001 |
+| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - PLATFORMS - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-PLATFORMS-Bangalore-KA-560001/1466610933/>) | EY | Bengaluru, KA, IN, 560001 |
+| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - PLATFORMS - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-PLATFORMS-Bangalore-KA-560001/1466614633/>) | EY | Bengaluru, KA, IN, 560001 |
+| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - PLATFORMS - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-PLATFORMS-Bangalore-KA-560001/1466610233/>) | EY | Bengaluru, KA, IN, 560001 |
+| 🆕 | [Consultant - Tech Consulting - National - CNS - TC - PLATFORMS - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-PLATFORMS-Bangalore-KA-560001/1466610133/>) | EY | Bengaluru, KA, IN, 560001 |
+| 🆕 | [Integration Engineer- MuleSoft](<https://careers.ey.com/ey/job/Bengaluru-Integration-Engineer-MuleSoft-KA-560016/1466607133/>) | EY | Bengaluru, KA, IN, 560016 +10 more… |
+| 🆕 | [Cyber Sec Archt/Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/163375>) | Honeywell | Bengaluru, Karnataka, India |
+| 🆕 | [Software Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/163776>) | Honeywell | Bengaluru, Karnataka, India |
+| 🆕 | [Software Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/163778>) | Honeywell | Bengaluru, Karnataka, India |
+| 🆕 | [Azure AI Platform- Embedded Product Engineer](<https://apply.careers.microsoft.com/careers/job/1970393557138952>) | Microsoft | India, Telangana, Hyderabad |
+| 🆕 | [Solution Engineering - Security](<https://apply.careers.microsoft.com/careers/job/1970393557130782>) | Microsoft | India, Karnataka, Bangalore |
+| 🆕 | [System Integration Test Engineer (5G-Advanced & Next-Gen 6G)](<https://careers.qualcomm.com/careers/job/446721586787>) | Qualcomm | Bangalore, India |
 |  | [Applied Scientist II (AiRES)](<https://www.amazon.jobs/en/jobs/10579253/applied-scientist-ii-aires>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Applied Scientist II, Advertising Trust](<https://www.amazon.jobs/en/jobs/10611891/applied-scientist-ii-advertising-trust>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Applied Scientist II, Advertising Trust](<https://www.amazon.jobs/en/jobs/10588477/applied-scientist-ii-advertising-trust>) | Amazon | Bengaluru, Karnataka, IND |
@@ -168,11 +187,9 @@
 |  | [Business Analyst II, SPTO Tools, Systems and Automation](<https://www.amazon.jobs/en/jobs/10616235/business-analyst-ii-spto-tools-systems-and-automation>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Business Analyst II, SPTO Tools, Systems and Automation](<https://www.amazon.jobs/en/jobs/10604238/business-analyst-ii-spto-tools-systems-and-automation>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Business Analyst II, WW FBA, FBA Analytics](<https://www.amazon.jobs/en/jobs/10496631/business-analyst-ii-ww-fba-fba-analytics>) | Amazon | Bengaluru, Karnataka, IND |
-|  | [Business Analyst-Data Insights, Translation Services Operations](<https://www.amazon.jobs/en/jobs/10460778/business-analyst-data-insights-translation-services-operations>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Business Intel Engineer II, IES CFX & Prime](<https://www.amazon.jobs/en/jobs/10438456/business-intel-engineer-ii-ies-cfx-prime>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Intel Engineer, Center of Excellence, MEATR 3P](<https://www.amazon.jobs/en/jobs/10624234/business-intel-engineer-center-of-excellence-meatr-3p>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Intelligence Engineer](<https://www.amazon.jobs/en/jobs/10621548/business-intelligence-engineer>) | Amazon | Hyderabad, Telangana, IND |
-|  | [Business Intelligence Engineer II](<https://www.amazon.jobs/en/jobs/10594152/business-intelligence-engineer-ii>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Intelligence Engineer II, Compliance Shared Services (CoSS)](<https://www.amazon.jobs/en/jobs/10602691/business-intelligence-engineer-ii-compliance-shared-services-coss>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Intelligence Engineer II, MENA Product](<https://www.amazon.jobs/en/jobs/10493904/business-intelligence-engineer-ii-mena-product>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Intelligence Engineer, AOP - ROW APEX](<https://www.amazon.jobs/en/jobs/10464524/business-intelligence-engineer-aop-row-apex>) | Amazon | Hyderabad, Telangana, IND |
@@ -186,7 +203,6 @@
 |  | [Business Intelligence Engineer, WHS Data](<https://www.amazon.jobs/en/jobs/10605445/business-intelligence-engineer-whs-data>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Intelligence Engineer, eCS Data Engineering and Analytics](<https://www.amazon.jobs/en/jobs/10620789/business-intelligence-engineer-ecs-data-engineering-and-analytics>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Intelligence Engineer, eCS Data Engineering and Analytics](<https://www.amazon.jobs/en/jobs/10569363/business-intelligence-engineer-ecs-data-engineering-and-analytics>) | Amazon | Bengaluru, Karnataka, IND |
-|  | [Business Intelligence Engineer, eCS Data Engineering and Analytics](<https://www.amazon.jobs/en/jobs/10551574/business-intelligence-engineer-ecs-data-engineering-and-analytics>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Business Intelligent Engineer II, Amazon Shipping](<https://www.amazon.jobs/en/jobs/10583224/business-intelligent-engineer-ii-amazon-shipping>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Business Research Analyst - I, RBS Tech](<https://www.amazon.jobs/en/jobs/10500643/business-research-analyst-i-rbs-tech>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Capacity Intelligence Analyst, Network Strategy & Performance](<https://www.amazon.jobs/en/jobs/10594193/capacity-intelligence-analyst-network-strategy-performance>) | Amazon | Hyderabad, Telangana, IND |
@@ -224,7 +240,6 @@
 |  | [Delivery Consultant - Databases, Professional Services](<https://www.amazon.jobs/en/jobs/10459524/delivery-consultant-databases-professional-services>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [EU PPT BI Engineer, EU Production Planning Central Team](<https://www.amazon.jobs/en/jobs/10577126/eu-ppt-bi-engineer-eu-production-planning-central-team>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [FTVx Voice Experience - SDE II, FTVX Team (Voice Experience)](<https://www.amazon.jobs/en/jobs/10466660/ftvx-voice-experience-sde-ii-ftvx-team-voice-experience>) | Amazon | Chennai, Tamil Nadu, IND |
-|  | [German AI Benchmarking Specialist, SP Support , International Seller Growth](<https://www.amazon.jobs/en/jobs/10620601/german-ai-benchmarking-specialist-sp-support-international-seller-growth>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [ICQA Research Analyst, ICQA](<https://www.amazon.jobs/en/jobs/10627519/icqa-research-analyst-icqa>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [IT Support Associate](<https://www.amazon.jobs/en/jobs/10516562/it-support-associate>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [IT Support Engineer I](<https://www.amazon.jobs/en/jobs/10454930/it-support-engineer-i>) | Amazon | Bengaluru, Karnataka, IND |
@@ -235,6 +250,7 @@
 |  | [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](<https://www.amazon.jobs/en/jobs/10620865/investigation-specialist-it-psme-abbo-verification-operations-variable>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](<https://www.amazon.jobs/en/jobs/10620864/investigation-specialist-it-psme-abbo-verification-operations-variable>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](<https://www.amazon.jobs/en/jobs/10620863/investigation-specialist-it-psme-abbo-verification-operations-variable>) | Amazon | Hyderabad, Telangana, IND |
+|  | [Machine Learning Engineer II, Enki](<https://www.amazon.jobs/en/jobs/10630587/machine-learning-engineer-ii-enki>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Maintenance Engineering Planner, RME India, INRME](<https://www.amazon.jobs/en/jobs/10572146/maintenance-engineering-planner-rme-india-inrme>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Playback Ops Sys Dev Engineer, Playback Operations Systems Group](<https://www.amazon.jobs/en/jobs/10537392/playback-ops-sys-dev-engineer-playback-operations-systems-group>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Programmer Analyst II, Relay Product Excellence Agentic Solutions](<https://www.amazon.jobs/en/jobs/10579584/programmer-analyst-ii-relay-product-excellence-agentic-solutions>) | Amazon | Bengaluru, Karnataka, IND |
@@ -324,7 +340,6 @@
 |  | [Software Development Engineer II](<https://www.amazon.jobs/en/jobs/10555786/software-development-engineer-ii>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II , Amazon Pay](<https://www.amazon.jobs/en/jobs/10594189/software-development-engineer-ii-amazon-pay>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II , Amazon Pay](<https://www.amazon.jobs/en/jobs/3202055/software-development-engineer-ii-amazon-pay>) | Amazon | Bengaluru, Karnataka, IND |
-|  | [Software Development Engineer II , DA FRK](<https://www.amazon.jobs/en/jobs/10582086/software-development-engineer-ii-da-frk>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, AB ESI](<https://www.amazon.jobs/en/jobs/10617521/software-development-engineer-ii-ab-esi>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer II, AFT Flow, AFT OB&Flow](<https://www.amazon.jobs/en/jobs/10620123/software-development-engineer-ii-aft-flow-aft-ob-flow>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, AFT Flow, AFT OB&Flow](<https://www.amazon.jobs/en/jobs/10620122/software-development-engineer-ii-aft-flow-aft-ob-flow>) | Amazon | Bengaluru, Karnataka, IND |
@@ -350,13 +365,11 @@
 |  | [Software Development Engineer II, Books Purchase & Payments Experience](<https://www.amazon.jobs/en/jobs/10565065/software-development-engineer-ii-books-purchase-payments-experience>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [Software Development Engineer II, Direct Fulfilment](<https://www.amazon.jobs/en/jobs/3156875/software-development-engineer-ii-direct-fulfilment>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, EU INTech - Prime and Marketing Tech](<https://www.amazon.jobs/en/jobs/10473120/software-development-engineer-ii-eu-intech-prime-and-marketing-tech>) | Amazon | Bengaluru, Karnataka, IND |
-|  | [Software Development Engineer II, EU INTech - Prime and Marketing Tech](<https://www.amazon.jobs/en/jobs/10473118/software-development-engineer-ii-eu-intech-prime-and-marketing-tech>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, EU INTech PGX](<https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, EU INTech PGX](<https://www.amazon.jobs/en/jobs/10626653/software-development-engineer-ii-eu-intech-pgx>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, EU Off-Amazon Selection, EU International Technologies (EU INTech)](<https://www.amazon.jobs/en/jobs/10605152/software-development-engineer-ii-eu-off-amazon-selection-eu-international-technologies-eu-intech>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer II, Edge Intelli](<https://www.amazon.jobs/en/jobs/10607819/software-development-engineer-ii-edge-intelli>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, FAI Asset Creation Technology (FACT)](<https://www.amazon.jobs/en/jobs/10630097/software-development-engineer-ii-fai-asset-creation-technology-fact>) | Amazon | Hyderabad, Telangana, IND |
-|  | [Software Development Engineer II, FGBS](<https://www.amazon.jobs/en/jobs/10411242/software-development-engineer-ii-fgbs>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer II, Featured Merchant Algorithm](<https://www.amazon.jobs/en/jobs/10617926/software-development-engineer-ii-featured-merchant-algorithm>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer II, FinTech](<https://www.amazon.jobs/en/jobs/10617178/software-development-engineer-ii-fintech>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer II, IN Pharmacy](<https://www.amazon.jobs/en/jobs/10517918/software-development-engineer-ii-in-pharmacy>) | Amazon | Bengaluru, Karnataka, IND |
@@ -375,7 +388,6 @@
 |  | [Software Development Engineer II, Tax Services](<https://www.amazon.jobs/en/jobs/10629933/software-development-engineer-ii-tax-services>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer II, Tax Services](<https://www.amazon.jobs/en/jobs/10541335/software-development-engineer-ii-tax-services>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer II, Timehub Experience](<https://www.amazon.jobs/en/jobs/10627464/software-development-engineer-ii-timehub-experience>) | Amazon | Hyderabad, Telangana, IND |
-|  | [Software Development Engineer II, Workplace Productivity](<https://www.amazon.jobs/en/jobs/10564385/software-development-engineer-ii-workplace-productivity>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Development Engineer in Test II, Amazon Prime Core Services](<https://www.amazon.jobs/en/jobs/10626644/software-development-engineer-in-test-ii-amazon-prime-core-services>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer, AFT External Fulfillment](<https://www.amazon.jobs/en/jobs/10589217/software-development-engineer-aft-external-fulfillment>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Development Engineer, AFT External Fulfillment](<https://www.amazon.jobs/en/jobs/10589205/software-development-engineer-aft-external-fulfillment>) | Amazon | Bengaluru, Karnataka, IND |
@@ -547,12 +559,12 @@
 |  | [Agentic Backend Eng - Closed-Loop Auto](<https://jobs.ericsson.com/careers/job/563121777731518>) | Ericsson | Chennai,Tamil Nadu,India; Noida,Uttar Pradesh,India; Kolkat… |
 |  | [Agentic Backend Eng -Tooling and MCP](<https://jobs.ericsson.com/careers/job/563121777731521>) | Ericsson | Chennai,Tamil Nadu,India; Noida,Uttar Pradesh,India; Kolkat… |
 |  | [Agentic Backend Engineer - Orchestration](<https://jobs.ericsson.com/careers/job/563121777731523>) | Ericsson | Chennai,Tamil Nadu,India; Noida,Uttar Pradesh,India; Kolkat… |
+|  | [Assistant Engineer](<https://jobs.ericsson.com/careers/job/563121777587353>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [Automated Operations Engineer](<https://jobs.ericsson.com/careers/job/563121777401029>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [Automated Operations Engineer-NOC](<https://jobs.ericsson.com/careers/job/563121777644501>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [Automation Engineer](<https://jobs.ericsson.com/careers/job/563121777633708>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [BMC Remedy Developer](<https://jobs.ericsson.com/careers/job/563121777173828>) | Ericsson | Pune,Maharashtra,India |
 |  | [BSCS Provisioning Engineer](<https://jobs.ericsson.com/careers/job/563121777429134>) | Ericsson | Noida,Uttar Pradesh,India |
-|  | [CORE ENGINEER](<https://jobs.ericsson.com/careers/job/563121777089199>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [Data Scientist](<https://jobs.ericsson.com/careers/job/563121777080585>) | Ericsson | Bangalore,Karnataka,India |
 |  | [Data Scientist](<https://jobs.ericsson.com/careers/job/563121777565837>) | Ericsson | Kolkata,West Bengal,India |
 |  | [Data and Integration Engineer](<https://jobs.ericsson.com/careers/job/563121777731514>) | Ericsson | Chennai,Tamil Nadu,India; Noida,Uttar Pradesh,India; Kolkat… |
@@ -562,8 +574,10 @@
 |  | [Engineer- IP](<https://jobs.ericsson.com/careers/job/563121777633710>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [Experienced 5G Baseband Developer - Layer 2](<https://jobs.ericsson.com/careers/job/563121775783811>) | Ericsson | Bangalore,Karnataka,India |
 |  | [Experienced 5G System Developer](<https://jobs.ericsson.com/careers/job/563121777769152>) | Ericsson | Bangalore,Karnataka,India |
+|  | [Field Dispatch Engineer](<https://jobs.ericsson.com/careers/job/563121777799674>) | Ericsson | Bangalore,Karnataka,India |
 |  | [Grafana Developer](<https://jobs.ericsson.com/careers/job/563121777078974>) | Ericsson | Bangalore,Karnataka,India |
 |  | [IAM Engineer- Entra ID](<https://jobs.ericsson.com/careers/job/563121776995022>) | Ericsson | Noida,Uttar Pradesh,India |
+|  | [IT Infra Platform Engineering & Ops(7)](<https://jobs.ericsson.com/careers/job/563121777104683>) | Ericsson | Bangalore,Karnataka,India |
 |  | [Identity & Access Management Specialist](<https://jobs.ericsson.com/careers/job/563121777637389>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [L1FM Engineer- RAN](<https://jobs.ericsson.com/careers/job/563121777764720>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [L2 Operation Engineer-NC BSS Suite](<https://jobs.ericsson.com/careers/job/563121777289364>) | Ericsson | Noida,Uttar Pradesh,India |
@@ -571,7 +585,6 @@
 |  | [L2 operations Engineer-NRM](<https://jobs.ericsson.com/careers/job/563121777157524>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [LLM Dataset and Post-Training Engr](<https://jobs.ericsson.com/careers/job/563121777731522>) | Ericsson | Chennai,Tamil Nadu,India; Noida,Uttar Pradesh,India; Kolkat… |
 |  | [Linux Administrator](<https://jobs.ericsson.com/careers/job/563121777208562>) | Ericsson | Noida,Uttar Pradesh,India; Bangalore,Karnataka,India |
-|  | [Network Engineer-Data Center & WAN](<https://jobs.ericsson.com/careers/job/563121777104683>) | Ericsson | Bangalore,Karnataka,India |
 |  | [Packet Core Engineer](<https://jobs.ericsson.com/careers/job/563121777082903>) | Ericsson | Chennai,Tamil Nadu,India; Noida,Uttar Pradesh,India; Kolkat… |
 |  | [Packet core Engineer](<https://jobs.ericsson.com/careers/job/563121774933254>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [Plateforme de développement AI-Native](<https://jobs.ericsson.com/careers/job/563121777782796>) | Ericsson | Kolkata,West Bengal,India; Karlskrona,Blekinge,Sweden; Québ… |
@@ -586,10 +599,19 @@
 |  | [Telecom Solution Tool Developer](<https://jobs.ericsson.com/careers/job/563121777776014>) | Ericsson | Bangalore,Karnataka,India |
 |  | [UDM LCM Engineer](<https://jobs.ericsson.com/careers/job/563121777564876>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [uCMDB Engineer](<https://jobs.ericsson.com/careers/job/563121777778666>) | Ericsson | Bangalore,Karnataka,India |
-|  | [Consultant - Business Consulting Risk - TMT - CNS - RISK - DIGITAL RISK - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-RISK-DIGITAL-RISK-Bangalore-KA-560001/1457507633/>) | EY | Bengaluru, KA, IN, 560001 |
-|  | [Consultant - Business Consulting Risk - TMT - CNS - RISK - DIGITAL RISK - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-RISK-DIGITAL-RISK-Bangalore-KA-560001/1457621433/>) | EY | Bengaluru, KA, IN, 560001 |
-|  | [Consultant - Business Consulting Risk - TMT - CNS - RISK - DIGITAL RISK - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-RISK-DIGITAL-RISK-Bangalore-KA-560001/1457635333/>) | EY | Bengaluru, KA, IN, 560001 |
-|  | [Consultant - Business Consulting Risk - TMT - CNS - RISK - DIGITAL RISK - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-RISK-DIGITAL-RISK-Bangalore-KA-560001/1457632333/>) | EY | Bengaluru, KA, IN, 560001 |
+|  | [Analyst - Tech Consulting - National - CNS - TC - Cyber Security - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Analyst-Tech-Consulting-National-CNS-TC-Cyber-Security-Bangalore-KA-560001/1466569433/>) | EY | Bengaluru, KA, IN, 560001 |
+|  | [Analyst - Tech Consulting - National - CNS - TC - Service Now - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Analyst-Tech-Consulting-National-CNS-TC-Service-Now-Bangalore-KA-560001/1466574033/>) | EY | Bengaluru, KA, IN, 560001 |
+|  | [Analyst - Tech Consulting - TMT - CNS - TC - CYBER SECURITY - New Delhi](<https://careers.ey.com/ey/job/New-Delhi-Analyst-Tech-Consulting-TMT-CNS-TC-CYBER-SECURITY-New-Delhi-Nati-110037/1466575933/>) | EY | New Delhi, National Capital Territory, IN, 110037 |
+|  | [Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - New Delhi](<https://careers.ey.com/ey/job/New-Delhi-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-New-Delhi-Nati-110037/1466584433/>) | EY | New Delhi, National Capital Territory, IN, 110037 |
+|  | [Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - New Delhi](<https://careers.ey.com/ey/job/New-Delhi-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-New-Delhi-Nati-110037/1466584533/>) | EY | New Delhi, National Capital Territory, IN, 110037 |
+|  | [Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - New Delhi](<https://careers.ey.com/ey/job/New-Delhi-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-New-Delhi-Nati-110037/1466584633/>) | EY | New Delhi, National Capital Territory, IN, 110037 |
+|  | [Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Bangalore-KA-560001/1466571333/>) | EY | Bengaluru, KA, IN, 560001 |
+|  | [Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Bangalore-KA-560001/1466571433/>) | EY | Bengaluru, KA, IN, 560001 |
+|  | [Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Bangalore-KA-560001/1466569633/>) | EY | Bengaluru, KA, IN, 560001 |
+|  | [Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Chennai](<https://careers.ey.com/ey/job/Chennai-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Chennai-TN-600113/1466568733/>) | EY | Chennai, TN, IN, 600113 |
+|  | [Consultant - Tech Consulting - National - CNS - TC - Enterprise Data - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-Enterprise-Data-Bangalore-KA-560001/1466573933/>) | EY | Bengaluru, KA, IN, 560001 |
+|  | [Consultant - Tech Consulting - National - CNS - TC - Enterprise Data - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-Enterprise-Data-Bangalore-KA-560001/1466573733/>) | EY | Bengaluru, KA, IN, 560001 |
+|  | [Consultant - Tech Consulting - TMT - CNS - TC - CYBER SECURITY - New Delhi](<https://careers.ey.com/ey/job/New-Delhi-Consultant-Tech-Consulting-TMT-CNS-TC-CYBER-SECURITY-New-Delhi-Nati-110037/1466576033/>) | EY | New Delhi, National Capital Territory, IN, 110037 |
 |  | [HMSI (Honda 2-Wheelers India) careers page now lists openings - check it](<https://hmsi.turbohire.co/careerpage/ac210007-77a2-4e11-91b9-79697a126680>) | Honda | Gurugram, India |
 |  | [Advanced Software Engr](<https://careers.honeywell.com/en/sites/Honeywell/job/162670>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Advanced Software Engr](<https://careers.honeywell.com/en/sites/Honeywell/job/161357>) | Honeywell | Bengaluru, Karnataka, India |
@@ -614,6 +636,7 @@
 |  | [Software Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/161707>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Systems Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/161701>) | Honeywell | Pune, Maharashtra, India |
 |  | [Systems Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/160911>) | Honeywell | Chennai, Tamil Nadu, India |
+|  | [Systems Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/164197>) | Honeywell | Chennai, Tamil Nadu, India |
 |  | [Systems Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/163136>) | Honeywell | Pune, Maharashtra, India |
 |  | [Systems Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/162448>) | Honeywell | Pune, Maharashtra, India |
 |  | [Systems Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/162711>) | Honeywell | Pune, Maharashtra, India |
@@ -621,7 +644,6 @@
 |  | [Systems Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/162575>) | Honeywell | Pune, Maharashtra, India |
 |  | [Systems Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/158872>) | Honeywell | Pune, Maharashtra, India |
 |  | [Systems Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/161414>) | Honeywell | Pune, Maharashtra, India |
-|  | [Systems Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/159664>) | Honeywell | Chennai, Tamil Nadu, India |
 |  | [Tech Supp Professional](<https://careers.honeywell.com/en/sites/Honeywell/job/163667>) | Honeywell | Pune, Maharashtra, India |
 |  | [Technical Solution Consultant for Storage and Power Systems ECM](<https://careers.honeywell.com/en/sites/Honeywell/job/160297>) | Honeywell | Pune, Maharashtra, India; Bengaluru, Karnataka, India |
 |  | [AI Engineer (HS_Kitchen)](<https://globalcareers.lge.com/jobs/a6ac3648482f72>) | LG | Bengaluru, India |
@@ -629,6 +651,10 @@
 |  | [Embedded C++ Engineer](<https://globalcareers.lge.com/jobs/a69b3b39944206>) | LG | Bengaluru, India |
 |  | [React JS_MS](<https://globalcareers.lge.com/jobs/a6a72d1608aeed>) | LG | Bengaluru, India |
 |  | [Research Engineer](<https://globalcareers.lge.com/jobs/a69e9d8c75b99e>) | LG | Bengaluru, India |
+|  | [Application Engineer - Signal Processing & HDL](<https://in.linkedin.com/jobs/view/application-engineer-signal-processing-hdl-at-mathworks-4485091383>) | Mathworks | Bengaluru, Karnataka, India |
+|  | [Application Engineer: AI - Industrial Automation](<https://in.linkedin.com/jobs/view/application-engineer-ai-industrial-automation-at-mathworks-4478612360>) | Mathworks | Bengaluru, Karnataka, India |
+|  | [Software Engineer - Simulation Deployment Agentic Workflows](<https://in.linkedin.com/jobs/view/software-engineer-simulation-deployment-agentic-workflows-at-mathworks-4420122950>) | Mathworks | Bengaluru, Karnataka, India |
+|  | [Software Engineer Complier Technologies](<https://in.linkedin.com/jobs/view/software-engineer-complier-technologies-at-mathworks-4405126842>) | Mathworks | Bengaluru, Karnataka, India |
 |  | [Account Technology Strategist - BFSI](<https://apply.careers.microsoft.com/careers/job/1970393557023892>) | Microsoft | India, Maharashtra, Mumbai |
 |  | [Applied Sciences](<https://apply.careers.microsoft.com/careers/job/1970393557074078>) | Microsoft | India, Multiple Locations, Multiple Locations |
 |  | [CE Field Service Engineer](<https://apply.careers.microsoft.com/careers/job/1970393557113305>) | Microsoft | India, Maharashtra, Mumbai |
@@ -637,7 +663,6 @@
 |  | [Data Analyst II](<https://apply.careers.microsoft.com/careers/job/1970393557106741>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Data and AI Security Consultant](<https://apply.careers.microsoft.com/careers/job/1970393556942258>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Digital Solution Specialists](<https://apply.careers.microsoft.com/careers/job/1970393557051042>) | Microsoft | India, Karnataka, Bangalore |
-|  | [Digital Solution Engineering](<https://apply.careers.microsoft.com/careers/job/1970393557078263>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Security Researcher](<https://apply.careers.microsoft.com/careers/job/1970393557041198>) | Microsoft | India, Telangana, Hyderabad; India, Karnataka, Bangalore |
 |  | [Security Researcher II](<https://apply.careers.microsoft.com/careers/job/1970393557132303>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Security Researcher II](<https://apply.careers.microsoft.com/careers/job/1970393557074545>) | Microsoft | India, Karnataka, Bangalore |
@@ -645,23 +670,22 @@
 |  | [Site Reliability Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393556955821>) | Microsoft | India, Telangana, Hyderabad; India, Karnataka, Bangalore; I… |
 |  | [Software Engineer](<https://apply.careers.microsoft.com/careers/job/1970393557044890>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Software Engineer](<https://apply.careers.microsoft.com/careers/job/1970393556978214>) | Microsoft | India, Telangana, Hyderabad |
-|  | [Software Engineer](<https://apply.careers.microsoft.com/careers/job/1970393557138498>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Software Engineer](<https://apply.careers.microsoft.com/careers/job/1970393556913319>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Software Engineer 2](<https://apply.careers.microsoft.com/careers/job/1970393557130950>) | Microsoft | India, Telangana, Hyderabad |
-|  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557109482>) | Microsoft | India, Telangana, Hyderabad |
-|  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557041948>) | Microsoft | India, Telangana, Hyderabad; India, Uttar Pradesh, Noida; I… |
 |  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557114317>) | Microsoft | India, Telangana, Hyderabad |
-|  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557044879>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557131439>) | Microsoft | India, Telangana, Hyderabad |
+|  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557044879>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557007064>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557078593>) | Microsoft | India, Telangana, Hyderabad |
+|  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557109482>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557078654>) | Microsoft | India, Karnataka, Bangalore |
-|  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557114739>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557084048>) | Microsoft | India, Karnataka, Bangalore |
+|  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557114739>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Software Engineer II - AI/ML Infrastructure CoreAI](<https://apply.careers.microsoft.com/careers/job/1970393557114738>) | Microsoft | India, Karnataka, Bangalore |
+|  | [Software Engineer II - CoreAI](<https://apply.careers.microsoft.com/careers/job/1970393557041948>) | Microsoft | India, Telangana, Hyderabad; India, Uttar Pradesh, Noida; I… |
 |  | [Software Engineer- II](<https://apply.careers.microsoft.com/careers/job/1970393557131342>) | Microsoft | India, Telangana, Hyderabad |
-|  | [Software Engineering](<https://apply.careers.microsoft.com/careers/job/1970393557113347>) | Microsoft | India, Multiple Locations, Multiple Locations; India, Karna… |
 |  | [Software Engineering](<https://apply.careers.microsoft.com/careers/job/1970393557050388>) | Microsoft | India, Multiple Locations, Multiple Locations |
+|  | [Software Engineering](<https://apply.careers.microsoft.com/careers/job/1970393557113347>) | Microsoft | India, Multiple Locations, Multiple Locations; India, Karna… |
 |  | [Technical Support Advisory](<https://apply.careers.microsoft.com/careers/job/1970393557075039>) | Microsoft | India, Maharashtra, Pune |
 |  | [Technical Support Engineering](<https://apply.careers.microsoft.com/careers/job/1970393557113247>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Technical Support Engineering - Directory Services](<https://apply.careers.microsoft.com/careers/job/1970393557041447>) | Microsoft | India, Karnataka, Bangalore |
@@ -675,6 +699,7 @@
 |  | [Advanced Services Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/324431>) | Oracle | BENGALURU, KARNATAKA, India |
 |  | [Advanced Services Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/338136>) | Oracle | BENGALURU, KARNATAKA, India |
 |  | [Advanced Services Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/350329>) | Oracle | BENGALURU, KARNATAKA, India |
+|  | [Application Solution Developer 2](<https://careers.oracle.com/en/sites/jobsearch/job/353801>) | Oracle | BENGALURU, KARNATAKA, India |
 |  | [Core Infrastructure Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/348486>) | Oracle | BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, India |
 |  | [Core Infrastructure Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/353255>) | Oracle | BENGALURU, KARNATAKA, India |
 |  | [Core Infrastructure Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/352967>) | Oracle | BENGALURU, KARNATAKA, India; India |
@@ -693,6 +718,7 @@
 |  | [Software Developer Engineer](<https://careers.oracle.com/en/sites/jobsearch/job/352946>) | Oracle | BENGALURU, KARNATAKA, India |
 |  | [Support Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/353612>) | Oracle | BENGALURU, KARNATAKA, India |
 |  | [Support Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/348471>) | Oracle | BENGALURU, KARNATAKA, India |
+|  | [Systems Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/354044>) | Oracle | BENGALURU, KARNATAKA, India |
 |  | [IT Support Engineer](<https://www.pimic.ai/careers/it-support-engineer>) | Pimic AI | India |
 |  | [AI Software Engineer – NPU/Hexagon DSP Kernel Optimization](<https://careers.qualcomm.com/careers/job/446719193740>) | Qualcomm | Bangalore, India |
 |  | [AI and DSP Applications Software Engineer](<https://careers.qualcomm.com/careers/job/446716241943>) | Qualcomm | Hyderabad, Telangāna, India |
@@ -704,16 +730,16 @@
 |  | [CPU Software Test Engineer (Server)](<https://careers.qualcomm.com/careers/job/446705160332>) | Qualcomm | Bangalore, India |
 |  | [CPU Engineer](<https://careers.qualcomm.com/careers/job/446720181055>) | Qualcomm | Bangalore, India |
 |  | [CPU Power Engineer](<https://careers.qualcomm.com/careers/job/446718852666>) | Qualcomm | Bangalore, India |
-|  | [CPU Software Engineer](<https://careers.qualcomm.com/careers/job/446721742536>) | Qualcomm | Bangalore, India |
 |  | [CPU Software Engineer](<https://careers.qualcomm.com/careers/job/446722234783>) | Qualcomm | Bangalore, India |
+|  | [CPU Software Engineer](<https://careers.qualcomm.com/careers/job/446721742536>) | Qualcomm | Bangalore, India |
 |  | [Compute Optimization Engineer (DSP/Kernels)](<https://careers.qualcomm.com/careers/job/446717268002>) | Qualcomm | Bangalore, India |
 |  | [DSP Systems Engineer](<https://careers.qualcomm.com/careers/job/446722206529>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Data Management Analyst (EMEA Time Zone)](<https://careers.qualcomm.com/careers/job/446721594560>) | Qualcomm | Bangalore, India |
 |  | [Data Scientist](<https://careers.qualcomm.com/careers/job/446718405394>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Databricks Full Stack AI Developer](<https://careers.qualcomm.com/careers/job/446720751091>) | Qualcomm | Hyderabad, Telangāna, India; Bangalore, India |
 |  | [Engineer](<https://careers.qualcomm.com/careers/job/446722076274>) | Qualcomm | Hyderabad, Telangāna, India |
-|  | [Engineer](<https://careers.qualcomm.com/careers/job/446720256997>) | Qualcomm | Bangalore, India |
 |  | [Engineer](<https://careers.qualcomm.com/careers/job/446721997186>) | Qualcomm | Bangalore, India |
+|  | [Engineer](<https://careers.qualcomm.com/careers/job/446720256997>) | Qualcomm | Bangalore, India |
 |  | [Engineer](<https://careers.qualcomm.com/careers/job/446722548488>) | Qualcomm | Bangalore, India |
 |  | [Engineer - Audio DSP](<https://careers.qualcomm.com/careers/job/446722629747>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Engineer - AI Orchestration (Windows)](<https://careers.qualcomm.com/careers/job/446717035100>) | Qualcomm | Bangalore, India |
@@ -722,6 +748,7 @@
 |  | [Engineer - SSG TME developer](<https://careers.qualcomm.com/careers/job/446722086417>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Engineer- Modem Test](<https://careers.qualcomm.com/careers/job/446722673429>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Engineer- Wireless Embedded Development](<https://careers.qualcomm.com/careers/job/446722477536>) | Qualcomm | Hyderabad, Telangāna, India |
+|  | [Engineering Operations Analyst, Intermediate, Data & Systems](<https://careers.qualcomm.com/careers/job/446722692679>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [FOSS Engineer (Open Source Engineering)](<https://careers.qualcomm.com/careers/job/446722518954>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [GPU AI Performance Engineer](<https://careers.qualcomm.com/careers/job/446716047533>) | Qualcomm | Bangalore, India |
 |  | [GPU Compute & MLIR Compiler Engineer — AI Workloads](<https://careers.qualcomm.com/careers/job/446715259078>) | Qualcomm | Bangalore, India |
@@ -750,7 +777,6 @@
 |  | [Application Engineering Specialist](<https://jobs.sap.com/en/jobs/744000166588877/application-engineering-specialist/>) | SAP | Bengaluru, India |
 |  | [Application Engineering Specialist](<https://jobs.sap.com/en/jobs/744000163653490/application-engineering-specialist/>) | SAP | Bangalore, India |
 |  | [Application Engineering Specialist](<https://jobs.sap.com/en/jobs/744000163272234/application-engineering-specialist/>) | SAP | Bangalore, India |
-|  | [Application Engineering Specialist - Java, Node.js & REST or GraphQL](<https://jobs.sap.com/en/jobs/744000164726868/application-engineering-specialist-java-nodejs-rest-or-graphql/>) | SAP | Bengaluru, India |
 |  | [Consultant in Data Analytics, Datasphere & AI Domain - Bangalore/Gurgaon](<https://careers.sap.com/job/Gurgaon-Consultant-in-Data-Analytics%2C-Datasphere-&-AI-Domain-BangaloreGurgaon-122002/1403950833/>) | SAP | Gurgaon, IN, 122002 |
 |  | [Data Engineering Specialist - Python dev - Bangalore/Gurgaon](<https://careers.sap.com/job/Gurgaon-Data-Engineering-Specialist-Python-dev-BangaloreGurgaon-122002/1406435933/>) | SAP | Gurgaon, IN, 122002 |
 |  | [Data and Applied Scientist](<https://jobs.sap.com/en/jobs/744000166961030/data-and-applied-scientist/>) | SAP | Bangalore, India |
@@ -788,33 +814,33 @@
 
 | Company | Status | Fetched | In cities | Matched | New |
 |---|---|---:|---:|---:|---:|
-| Amazon | OK | 1982 | 1615 | 443 | 1 |
-| ANZ | OK | 21 | 18 | 1 | 0 |
-| Apple | OK | 200 | 200 | 92 | 0 |
-| Ericsson | OK | 108 | 108 | 45 | 1 |
-| EY | OK | 250 | 166 | 17 | 13 |
+| Amazon | OK | 1984 | 1628 | 450 | 18 |
+| ANZ | OK | 22 | 19 | 1 | 0 |
+| Apple | OK | 201 | 201 | 92 | 0 |
+| Ericsson | OK | 114 | 114 | 45 | 0 |
+| EY | OK | 250 | 166 | 29 | 16 |
 | FourKites | OK | 11 | 3 | 0 | 0 |
 | Honda | OK | 1 | 1 | 1 | 0 |
-| Honeywell | OK | 249 | 224 | 84 | 2 |
+| Honeywell | OK | 246 | 224 | 84 | 3 |
 | IBM | OK | 1 | 1 | 0 | 0 |
 | LG | OK | 18 | 18 | 5 | 0 |
-| Microsoft | OK | 193 | 193 | 42 | 0 |
-| NielsenIQ | OK | 80 | 6 | 0 | 0 |
-| Oracle | OK | 469 | 387 | 32 | 2 |
+| Microsoft | OK | 194 | 194 | 42 | 2 |
+| NielsenIQ | OK | 78 | 5 | 0 | 0 |
+| Oracle | OK | 465 | 383 | 32 | 0 |
 | Pimic AI | OK | 4 | 3 | 1 | 0 |
-| Qualcomm | OK | 566 | 564 | 57 | 1 |
-| SAP | OK | 99 | 98 | 17 | 0 |
-| Texas Instruments | OK | 123 | 123 | 31 | 0 |
+| Qualcomm | OK | 575 | 573 | 59 | 2 |
+| SAP | OK | 99 | 98 | 16 | 0 |
+| Texas Instruments | OK | 124 | 124 | 31 | 0 |
 | Western Digital | OK | 7 | 7 | 1 | 0 |
 | Carl Zeiss | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | Cisco | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | GlobalFoundries | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
-| LinkedIn | ERROR — FetchError: LinkedIn rate-limited the guest search (429) - retry later | 0 | 0 | 0 | 0 |
+| LinkedIn | PARTIAL — LinkedIn rate-limited (429) after 10 results | 10 | 10 | 0 | 0 |
 | Marvell | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
-| Mathworks | ERROR — FetchError: LinkedIn rate-limited the guest search (429) - retry later | 0 | 0 | 0 | 0 |
+| Mathworks | PARTIAL — LinkedIn rate-limited (429) after 10 results | 10 | 10 | 4 | 0 |
 | Nvidia | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | Samsung | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | Visa | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
-| Walmart | PARTIAL — stopped at 20/199 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 20 | 20 | 0 | 0 |
+| Walmart | PARTIAL — stopped at 40/199 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 40 | 37 | 0 | 0 |
 
 </details>
