@@ -1,6 +1,6 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-12-15 22:08:30
-Total Postings Found: 23 | Internships: 0 | Freshers (0-1y): 1 | Full-Time (1-3y): 22
+JOB MONITOR RESULTS — 2026-12-16 06:09:43
+Total Postings Found: 20 | Internships: 0 | Freshers (0-1y): 1 | Full-Time (1-3y): 19
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
 In VS Code, Ctrl+Click a link below to open it.
@@ -10,13 +10,13 @@ In VS Code, Ctrl+Click a link below to open it.
 🎓 SECTION 2: FRESHERS & EARLY TALENT (0-1 YRS) (Priority 2)
 ================================================================================
 
-[1] SAP
+[1] HONEYWELL
 --------------------------------------------------------------------------------
-  Title:       Data and Applied Science Associate
-  Location:    Bangalore - Devanahalli, India
-  Department:  Engineering
-  Job Link:    https://jobs.sap.com/en/jobs/744000167226249/data-and-applied-science-associate/
-  Career Site: https://jobs.sap.com/en/jobs/?country=India
+  Title:       Systems Engr I
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/161215
+  Career Site: https://careers.honeywell.com
 --------------------------------------------------------------------------------
 
 ================================================================================
@@ -25,206 +25,175 @@ In VS Code, Ctrl+Click a link below to open it.
 
 [2] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Data Scientist II, eCommerce Services Data engineering and Analytics
+  Title:       Machine Learning Engineer II, Enki
   Location:    Bengaluru, Karnataka, IND
-  Department:  no-business-category
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10630090/data-scientist-ii-ecommerce-services-data-engineering-and-analytics
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[3] AMAZON
---------------------------------------------------------------------------------
-  Title:       Software Development Engineer II, Amazon Business
-  Location:    Hyderabad, Telangana, IND
   Department:  amazon-business
   Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10624848/software-development-engineer-ii-amazon-business
+  Job Link:    https://www.amazon.jobs/en/jobs/10630587/machine-learning-engineer-ii-enki
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[4] AMAZON
+[3] ERICSSON
 --------------------------------------------------------------------------------
-  Title:       Software Development Engineer II, FAI Asset Creation Technology (FACT)
-  Location:    Hyderabad, Telangana, IND
-  Department:  amazon-artificial-general-intelligence
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10630097/software-development-engineer-ii-fai-asset-creation-technology-fact
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[5] AMAZON
---------------------------------------------------------------------------------
-  Title:       Software Development Engineer II, Tax Services
-  Location:    Hyderabad, Telangana, IND
-  Department:  ecp
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10629931/software-development-engineer-ii-tax-services
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[6] AMAZON
---------------------------------------------------------------------------------
-  Title:       Software Development Engineer II, Tax Services
-  Location:    Hyderabad, Telangana, IND
-  Department:  ecp
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10629933/software-development-engineer-ii-tax-services
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[7] APPLE
---------------------------------------------------------------------------------
-  Title:       AI/ML Engineer
-  Location:    India
-  Department:  N/A
-  Job Link:    https://jobs.apple.com/en-in/details/200699236-1052/ai-ml-engineer?team=SFTWR
-  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
---------------------------------------------------------------------------------
-
-[8] APPLE
---------------------------------------------------------------------------------
-  Title:       Manufacturing Quality Engineer - Battery
-  Location:    India
-  Department:  N/A
-  Job Link:    https://jobs.apple.com/en-in/details/200698993-0321/manufacturing-quality-engineer-battery?team=OPMFG
-  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
---------------------------------------------------------------------------------
-
-[9] APPLE
---------------------------------------------------------------------------------
-  Title:       Security Engineer, G&A Solutions Engineering
-  Location:    India
-  Department:  N/A
-  Job Link:    https://jobs.apple.com/en-in/details/200699494-1052/security-engineer-g-a-solutions-engineering?team=SFTWR
-  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
---------------------------------------------------------------------------------
-
-[10] ERICSSON
---------------------------------------------------------------------------------
-  Title:       Plateforme de développement AI-Native
-  Location:    Kolkata,West Bengal,India; Karlskrona,Blekinge,Sweden; Québec,Quebec,Canada; Saint-Laurent,Quebec,Canada; Montreal,Quebec,Canada
-  Department:  76 Product Development
-  Job Link:    https://jobs.ericsson.com/careers/job/563121777782796
-  Career Site: https://jobs.ericsson.com/careers
---------------------------------------------------------------------------------
-
-[11] ERICSSON
---------------------------------------------------------------------------------
-  Title:       Specialist - Packet Core
-  Location:    Noida,Uttar Pradesh,India
+  Title:       Field Dispatch Engineer
+  Location:    Bangalore,Karnataka,India
   Department:  82 Service Delivery
-  Job Link:    https://jobs.ericsson.com/careers/job/563121777559082
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777799674
   Career Site: https://jobs.ericsson.com/careers
+--------------------------------------------------------------------------------
+
+[4] EY
+--------------------------------------------------------------------------------
+  Title:       Analyst - Tech Consulting - National - CNS - TC - Cyber Security - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Analyst-Tech-Consulting-National-CNS-TC-Cyber-Security-Bangalore-KA-560001/1466569433/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[5] EY
+--------------------------------------------------------------------------------
+  Title:       Analyst - Tech Consulting - National - CNS - TC - Service Now - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Analyst-Tech-Consulting-National-CNS-TC-Service-Now-Bangalore-KA-560001/1466574033/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[6] EY
+--------------------------------------------------------------------------------
+  Title:       Analyst - Tech Consulting - TMT - CNS - TC - CYBER SECURITY - New Delhi
+  Location:    New Delhi, National Capital Territory, IN, 110037
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/New-Delhi-Analyst-Tech-Consulting-TMT-CNS-TC-CYBER-SECURITY-New-Delhi-Nati-110037/1466575933/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[7] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - New Delhi
+  Location:    New Delhi, National Capital Territory, IN, 110037
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/New-Delhi-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-New-Delhi-Nati-110037/1466584433/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[8] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - New Delhi
+  Location:    New Delhi, National Capital Territory, IN, 110037
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/New-Delhi-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-New-Delhi-Nati-110037/1466584533/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[9] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - New Delhi
+  Location:    New Delhi, National Capital Territory, IN, 110037
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/New-Delhi-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-New-Delhi-Nati-110037/1466584633/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[10] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Bangalore-KA-560001/1466571333/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[11] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Bangalore-KA-560001/1466571433/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
 [12] EY
 --------------------------------------------------------------------------------
-  Title:       Consultant - Tech Consulting - GOV - CNS - TC - Technology Strategy & Transformation - New Delhi
-  Location:    New Delhi, National Capital Territory, IN, 110037
+  Title:       Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
   Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/New-Delhi-Consultant-Tech-Consulting-GOV-CNS-TC-Technology-Strategy-&-Transformation-New-Delhi-Nati-110037/1466165533/
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Bangalore-KA-560001/1466569633/
   Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
-[13] HONDA
+[13] EY
 --------------------------------------------------------------------------------
-  Title:       HMSI (Honda 2-Wheelers India) careers page now lists openings - check it
-  Location:    Gurugram, India
+  Title:       Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Chennai
+  Location:    Chennai, TN, IN, 600113
   Department:  N/A
-  Job Link:    https://hmsi.turbohire.co/careerpage/ac210007-77a2-4e11-91b9-79697a126680
-  Career Site: https://www.hondacarindia.com/careers
+  Job Link:    https://careers.ey.com/ey/job/Chennai-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Chennai-TN-600113/1466568733/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
-[14] HONEYWELL
+[14] EY
 --------------------------------------------------------------------------------
-  Title:       Advanced Systems Engr
-  Location:    Pune, Maharashtra, India
+  Title:       Consultant - Tech Consulting - National - CNS - TC - Enterprise Data - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
   Department:  N/A
-  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/164088
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-Enterprise-Data-Bangalore-KA-560001/1466573933/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[15] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - National - CNS - TC - Enterprise Data - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-Enterprise-Data-Bangalore-KA-560001/1466573733/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[16] EY
+--------------------------------------------------------------------------------
+  Title:       Consultant - Tech Consulting - TMT - CNS - TC - CYBER SECURITY - New Delhi
+  Location:    New Delhi, National Capital Territory, IN, 110037
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/New-Delhi-Consultant-Tech-Consulting-TMT-CNS-TC-CYBER-SECURITY-New-Delhi-Nati-110037/1466576033/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[17] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Systems Engr II
+  Location:    Chennai, Tamil Nadu, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/164197
   Career Site: https://careers.honeywell.com
 --------------------------------------------------------------------------------
 
-[15] HONEYWELL
+[18] ORACLE
 --------------------------------------------------------------------------------
-  Title:       Cyber Sec Archt/Engr II
-  Location:    Pune, Maharashtra, India
+  Title:       Application Solution Developer 2
+  Location:    BENGALURU, KARNATAKA, India
   Department:  N/A
   Experience:  3+ years (from description)
-  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/163304
-  Career Site: https://careers.honeywell.com
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/353801
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
 --------------------------------------------------------------------------------
 
-[16] HONEYWELL
+[19] ORACLE
 --------------------------------------------------------------------------------
-  Title:       Cyber Sec Archt/Engr II
-  Location:    Pune, Maharashtra, India
+  Title:       Systems Engineer 2
+  Location:    BENGALURU, KARNATAKA, India
   Department:  N/A
   Experience:  3+ years (from description)
-  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/163305
-  Career Site: https://careers.honeywell.com
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/354044
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
 --------------------------------------------------------------------------------
 
-[17] LINKEDIN
+[20] QUALCOMM
 --------------------------------------------------------------------------------
-  Title:       Enterprise Engineer (Workday Functional Benefits and HCM)
-  Location:    Bengaluru, Karnataka, India
-  Department:  N/A
-  Job Link:    https://in.linkedin.com/jobs/view/enterprise-engineer-workday-functional-benefits-and-hcm-at-linkedin-4500821927
-  Career Site: https://careers.linkedin.com
---------------------------------------------------------------------------------
-
-[18] LINKEDIN
---------------------------------------------------------------------------------
-  Title:       Enterprise Engineer (Workday Functional HCM & Learning)
-  Location:    Bengaluru, Karnataka, India
-  Department:  N/A
-  Job Link:    https://in.linkedin.com/jobs/view/enterprise-engineer-workday-functional-hcm-learning-at-linkedin-4498375128
-  Career Site: https://careers.linkedin.com
---------------------------------------------------------------------------------
-
-[19] LINKEDIN
---------------------------------------------------------------------------------
-  Title:       Software Engineer (Data)
-  Location:    Bengaluru, Karnataka, India
-  Department:  N/A
-  Job Link:    https://in.linkedin.com/jobs/view/software-engineer-data-at-linkedin-4501920978
-  Career Site: https://careers.linkedin.com
---------------------------------------------------------------------------------
-
-[20] MICROSOFT
---------------------------------------------------------------------------------
-  Title:       Software Engineer 2
-  Location:    India, Telangana, Hyderabad
-  Department:  Software Engineering
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557130950
-  Career Site: https://careers.microsoft.com
---------------------------------------------------------------------------------
-
-[21] QUALCOMM
---------------------------------------------------------------------------------
-  Title:       Automation Developer
+  Title:       Engineering Operations Analyst, Intermediate, Data & Systems
   Location:    Hyderabad, Telangāna, India
-  Department:  Software Engineering
-  Job Link:    https://careers.qualcomm.com/careers/job/446722665078
-  Career Site: https://careers.qualcomm.com
---------------------------------------------------------------------------------
-
-[22] QUALCOMM
---------------------------------------------------------------------------------
-  Title:       Engineer - SSG TME developer
-  Location:    Hyderabad, Telangāna, India
-  Department:  Software Engineering
-  Job Link:    https://careers.qualcomm.com/careers/job/446722086417
-  Career Site: https://careers.qualcomm.com
---------------------------------------------------------------------------------
-
-[23] QUALCOMM
---------------------------------------------------------------------------------
-  Title:       Engineer- Wireless Embedded Development
-  Location:    Hyderabad, Telangāna, India
-  Department:  Software Engineering
-  Job Link:    https://careers.qualcomm.com/careers/job/446722477536
+  Department:  Engineering Operations
+  Job Link:    https://careers.qualcomm.com/careers/job/446722692679
   Career Site: https://careers.qualcomm.com
 --------------------------------------------------------------------------------
 
@@ -232,43 +201,44 @@ In VS Code, Ctrl+Click a link below to open it.
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              1977   1611    445     5    48   16.9
-  ANZ                  OK                20     17      1     0     0    1.4
-  Apple                OK               200    200     92     3     0   45.5
-  Ericsson             OK                89     89     34     2     0    7.8
-  EY                   OK               250    215     47     1     0    3.0
+  Amazon               OK              1982   1615    443     1    48   16.0
+  ANZ                  OK                21     18      1     0     0    1.3
+  Apple                OK               200    200     92     0     0   45.5
+  Ericsson             OK               108    108     45     1     0    9.0
+  EY                   OK               250    166     17    13     0    3.3
   FourKites            OK                11      3      0     0     0    0.2
-  Honda                OK                 1      1      1     1     0   16.5
-  Honeywell            OK               247    222     82     3    44    6.6
-  IBM                  OK                 1      1      0     0     0    7.0
-  LG                   OK                18     18      5     0     0   11.5
-  LinkedIn             OK                46     46      4     3     0    6.7
-  Microsoft            OK               189    189     43     1     0   98.9
-  NielsenIQ            OK                80      6      0     0     0    0.4
-  Oracle               OK               463    383     30     0     1   10.6
-  Pimic AI             OK                 4      3      1     0     0    2.1
-  Qualcomm             OK               563    561     56     3     0  175.8
-  SAP                  OK                99     98     17     1     0    7.4
-  Texas Instruments    OK               124    124     32     0     9    2.5
+  Honda                OK                 1      1      1     0     0   17.3
+  Honeywell            OK               249    224     84     2    44    5.9
+  IBM                  OK                 1      1      0     0     0    1.0
+  LG                   OK                18     18      5     0     0   20.8
+  Microsoft            OK               193    193     42     0     0   81.5
+  NielsenIQ            OK                80      6      0     0     0    0.2
+  Oracle               OK               469    387     32     2     1   10.7
+  Pimic AI             OK                 4      3      1     0     0    1.1
+  Qualcomm             OK               566    564     57     1     0   94.2
+  SAP                  OK                99     98     17     0     0    6.4
+  Texas Instruments    OK               123    123     31     0     9    2.0
   Western Digital      OK                 7      7      1     0     0    0.3
   Carl Zeiss           ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Cisco                ERROR              0      0      0     0     0   31.6
+  Cisco                ERROR              0      0      0     0     0   28.1
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  GlobalFoundries      ERROR              0      0      0     0     0   32.3
+  GlobalFoundries      ERROR              0      0      0     0     0   43.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Marvell              ERROR              0      0      0     0     0   32.8
+  LinkedIn             ERROR              0      0      0     0     0    2.2
+      -> FetchError: LinkedIn rate-limited the guest search (429) - retry later
+  Marvell              ERROR              0      0      0     0     0   38.1
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Mathworks            PARTIAL           25     25      8     0     0   19.5
-      -> LinkedIn rate-limited (429) after 120 results
-  Nvidia               ERROR              0      0      0     0     0   31.5
+  Mathworks            ERROR              0      0      0     0     0    2.1
+      -> FetchError: LinkedIn rate-limited the guest search (429) - retry later
+  Nvidia               ERROR              0      0      0     0     0   37.2
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Samsung              ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Visa                 ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Walmart              ERROR              0      0      0     0     0   32.3
-      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Walmart              PARTIAL           20     20      0     0     0   44.5
+      -> stopped at 20/199 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
   Match = passed role filters, New = not seen before, >Exp = dropped because the
