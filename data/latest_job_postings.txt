@@ -1,5 +1,5 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-12-21 15:29:31
+JOB MONITOR RESULTS — 2026-12-21 21:20:14
 Total Postings Found: 5 | Internships: 0 | Freshers (0-1y): 0 | Full-Time (1-3y): 5
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
@@ -12,92 +12,94 @@ In VS Code, Ctrl+Click a link below to open it.
 
 [1] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Software Dev Engineer II, Amazon Freight
+  Title:       Business Intel Engineer II, GTS Field
   Location:    Hyderabad, Telangana, IND
-  Department:  ats
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10634232/software-dev-engineer-ii-amazon-freight
+  Department:  fulfillment-and-operations
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10634728/business-intel-engineer-ii-gts-field
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
 [2] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Software Development Engineer II, GroceryX
+  Title:       Business Intelligence Engineer, Compliance Shared Services (CoSS)
   Location:    Bengaluru, Karnataka, IND
-  Department:  no-business-category
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10630987/software-development-engineer-ii-groceryx
+  Department:  selling-partner-services
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10627606/business-intelligence-engineer-compliance-shared-services-coss
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
 [3] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Software Development Engineer, Seller and AM GenAI Tools
-  Location:    Hyderabad, Telangana, IND
+  Title:       SDE II, EE Experiences, Progressive Discovery and Monetization
+  Location:    Bengaluru, Karnataka, IND
   Department:  no-business-category
   Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10617654/software-development-engineer-seller-and-am-genai-tools
+  Job Link:    https://www.amazon.jobs/en/jobs/10634067/sde-ii-ee-experiences-progressive-discovery-and-monetization
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[4] APPLE
+[4] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Software Development Engineer - Test
-  Location:    India
-  Department:  N/A
-  Job Link:    https://jobs.apple.com/en-in/details/200690088-1052/software-development-engineer-test?team=SFTWR
-  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
+  Title:       Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS
+  Location:    Hyderabad, Telangana, IND
+  Department:  no-business-category
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10615122/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss
+  Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[5] MICROSOFT
+[5] HONEYWELL
 --------------------------------------------------------------------------------
-  Title:       Assoc. Technology Consultant
-  Location:    India, Multiple Locations, Multiple Locations
-  Department:  Technology Consulting
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557141502
-  Career Site: https://careers.microsoft.com
+  Title:       Advanced Data Analyst
+  Location:    Bengaluru, Karnataka, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/163449
+  Career Site: https://careers.honeywell.com
 --------------------------------------------------------------------------------
 
 ================================================================================
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              1988   1618    441     3    46   19.4
-  ANZ                  OK                19     17      1     0     0    1.1
-  Apple                OK               205    205     92     1     0   49.1
-  Ericsson             OK                97     97     33     0     0    8.8
-  EY                   OK               250    215      1     0     0    3.7
-  FourKites            OK                13      4      0     0     0    0.2
+  Amazon               OK              1995   1623    446     4    46   16.0
+  ANZ                  OK                19     17      1     0     0    1.5
+  Apple                OK               206    206     92     0     0   49.1
+  Ericsson             OK                86     86     30     0     0    7.7
+  EY                   OK               250    215      1     0     0    3.0
+  FourKites            OK                13      4      0     0     0    0.3
   Honda                OK                 1      1      1     0     0   17.0
-  Honeywell            OK               242    222     80     0    40    5.4
-  IBM                  OK                 1      1      0     0     0    0.6
-  LG                   OK                18     18      5     0     0    5.5
-  LinkedIn             OK                25     25      3     0     0    4.0
-  Mathworks            OK                24     24      8     0     0   25.6
-  Microsoft            OK               187    187     34     1     0   57.2
-  NielsenIQ            OK                75      4      0     0     0    0.3
-  Oracle               OK               463    389     33     0     2   12.2
-  Pimic AI             OK                 4      3      1     0     0    1.1
-  Qualcomm             OK               605    603     59     0     0   75.1
-  SAP                  OK               106    105     17     0     0    7.8
-  Texas Instruments    OK               121    121     31     0     9    2.1
-  Western Digital      OK                 7      7      1     0     0    0.2
+  Honeywell            OK               240    219     80     1    39    4.9
+  IBM                  OK                 1      1      0     0     0    0.4
+  LG                   OK                18     18      5     0     0    8.9
+  LinkedIn             OK                24     24      3     0     0    3.8
+  Microsoft            OK               184    184     33     0     0   41.8
+  NielsenIQ            OK                76      4      0     0     0    0.3
+  Oracle               OK               460    387     33     0     2   13.1
+  Pimic AI             OK                 4      3      1     0     0    0.7
+  Qualcomm             OK               604    602     59     0     0   77.3
+  SAP                  OK               105    104     17     0     0    6.5
+  Texas Instruments    OK               121    121     31     0     9    2.0
+  Western Digital      OK                 7      7      1     0     0    0.3
   Carl Zeiss           ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Cisco                PARTIAL           60     39     20     0     1   27.5
-      -> stopped at 60/348 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  GlobalFoundries      ERROR              0      0      0     0     0   23.8
+  Cisco                ERROR              0      0      0     0     0   32.5
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Marvell              ERROR              0      0      0     0     0   19.0
+  GlobalFoundries      ERROR              0      0      0     0     0   38.9
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Nvidia               ERROR              0      0      0     0     0    8.4
+  Marvell              ERROR              0      0      0     0     0   27.3
+      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Mathworks            PARTIAL           24     24      8     0     0    8.6
+      -> LinkedIn rate-limited (429) after 50 results
+  Nvidia               ERROR              0      0      0     0     0   24.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Samsung              ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Visa                 ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Walmart              PARTIAL           40     40      0     0     0   27.0
-      -> stopped at 40/197 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Walmart              ERROR              0      0      0     0     0   33.8
+      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
   Match = passed role filters, New = not seen before, >Exp = dropped because the
