@@ -1,6 +1,6 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-12-22 09:32:39
-Total Postings Found: 33 | Internships: 0 | Freshers (0-1y): 12 | Full-Time (1-3y): 21
+JOB MONITOR RESULTS — 2026-12-22 19:41:28
+Total Postings Found: 10 | Internships: 0 | Freshers (0-1y): 3 | Full-Time (1-3y): 7
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
 In VS Code, Ctrl+Click a link below to open it.
@@ -10,311 +10,101 @@ In VS Code, Ctrl+Click a link below to open it.
 🎓 SECTION 2: FRESHERS & EARLY TALENT (0-1 YRS) (Priority 2)
 ================================================================================
 
-[1] EY
+[1] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Associate Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Mumbai
-  Location:    Mumbai, MH, IN, 400028
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Mumbai-MH-400028/1468471233/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
---------------------------------------------------------------------------------
-
-[2] EY
---------------------------------------------------------------------------------
-  Title:       Associate Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Mumbai
-  Location:    Mumbai, MH, IN, 400028
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Mumbai-MH-400028/1468465533/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+  Title:       Applied Scientist I, Prime Video Experiences Technology
+  Location:    Bengaluru, Karnataka, IND
+  Department:  entertainment
+  Job Link:    https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology
+  Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[3] EY
+[2] ERICSSON
 --------------------------------------------------------------------------------
-  Title:       Associate Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Mumbai
-  Location:    Mumbai, MH, IN, 400028
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Mumbai-MH-400028/1468469333/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
---------------------------------------------------------------------------------
-
-[4] EY
---------------------------------------------------------------------------------
-  Title:       Associate Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Mumbai
-  Location:    Mumbai, MH, IN, 400028
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Mumbai-MH-400028/1468472433/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+  Title:       Associate Engineer-Fixedline VIDEO
+  Location:    Noida,Uttar Pradesh,India
+  Department:  82 Service Delivery
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777709352
+  Career Site: https://jobs.ericsson.com/careers
 --------------------------------------------------------------------------------
 
-[5] EY
+[3] SAP
 --------------------------------------------------------------------------------
-  Title:       Associate Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Mumbai
-  Location:    Mumbai, MH, IN, 400028
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Mumbai-MH-400028/1468474733/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
---------------------------------------------------------------------------------
-
-[6] EY
---------------------------------------------------------------------------------
-  Title:       Associate Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Mumbai
-  Location:    Mumbai, MH, IN, 400028
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Mumbai-MH-400028/1468473833/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
---------------------------------------------------------------------------------
-
-[7] EY
---------------------------------------------------------------------------------
-  Title:       Associate Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Mumbai
-  Location:    Mumbai, MH, IN, 400028
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Mumbai-MH-400028/1468475933/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
---------------------------------------------------------------------------------
-
-[8] EY
---------------------------------------------------------------------------------
-  Title:       Associate Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Mumbai
-  Location:    Mumbai, MH, IN, 400028
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Mumbai-MH-400028/1468483733/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
---------------------------------------------------------------------------------
-
-[9] EY
---------------------------------------------------------------------------------
-  Title:       Associate Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Mumbai
-  Location:    Mumbai, MH, IN, 400028
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Mumbai-MH-400028/1468481933/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
---------------------------------------------------------------------------------
-
-[10] EY
---------------------------------------------------------------------------------
-  Title:       Associate Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Mumbai
-  Location:    Mumbai, MH, IN, 400028
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Mumbai-MH-400028/1468485433/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
---------------------------------------------------------------------------------
-
-[11] EY
---------------------------------------------------------------------------------
-  Title:       Associate Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Mumbai
-  Location:    Mumbai, MH, IN, 400028
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Mumbai-MH-400028/1468477033/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
---------------------------------------------------------------------------------
-
-[12] EY
---------------------------------------------------------------------------------
-  Title:       Associate Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Mumbai
-  Location:    Mumbai, MH, IN, 400028
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Mumbai-MH-400028/1468480033/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+  Title:       Data and Applied Science Associate
+  Location:    Bengaluru, India
+  Department:  Engineering
+  Job Link:    https://jobs.sap.com/en/jobs/744000168482790/data-and-applied-science-associate/
+  Career Site: https://jobs.sap.com/en/jobs/?country=India
 --------------------------------------------------------------------------------
 
 ================================================================================
 💼 SECTION 3: FULL-TIME TECH ROLES (1-3 YRS) (Priority 3)
 ================================================================================
 
-[13] AMAZON
+[4] AMAZON
 --------------------------------------------------------------------------------
-  Title:       AI Benchmarking Spec. -Spanish
+  Title:       Applied Scientist II, Prime Video X-Ray
   Location:    Bengaluru, Karnataka, IND
-  Department:  customer-trust-and-partner-support
-  Job Link:    https://www.amazon.jobs/en/jobs/10634992/ai-benchmarking-spec-spanish
+  Department:  entertainment
+  Job Link:    https://www.amazon.jobs/en/jobs/10635076/applied-scientist-ii-prime-video-x-ray
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[14] AMAZON
+[5] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Business Intelligence Engineer II, Compliance Shared Services, RISC
+  Title:       Software Development Engineer II, Prime Video Resilience, Prime Video App Experience
   Location:    Bengaluru, Karnataka, IND
-  Department:  selling-partner-services
+  Department:  entertainment
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10635269/software-development-engineer-ii-prime-video-resilience-prime-video-app-experience
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[6] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer, Alexa Kids Experience
+  Location:    Hyderabad, Telangana, IND
+  Department:  alexa-and-amazon-devices
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10635427/software-development-engineer-alexa-kids-experience
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[7] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer, Alexa Kids Experience
+  Location:    Hyderabad, Telangana, IND
+  Department:  alexa-and-amazon-devices
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10635429/software-development-engineer-alexa-kids-experience
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[8] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Support Engineer, Amazon Pharmacy Operations
+  Location:    Bengaluru, Karnataka, IND
+  Department:  healthcare
   Experience:  2+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10634972/business-intelligence-engineer-ii-compliance-shared-services-risc
+  Job Link:    https://www.amazon.jobs/en/jobs/10635347/support-engineer-amazon-pharmacy-operations
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[15] AMAZON
+[9] APPLE
 --------------------------------------------------------------------------------
-  Title:       SDE II, UnifiedAuth
-  Location:    Hyderabad, Telangana, IND
-  Department:  ecp
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10634469/sde-ii-unifiedauth
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[16] AMAZON
---------------------------------------------------------------------------------
-  Title:       SDE II, UnifiedAuth
-  Location:    Hyderabad, Telangana, IND
-  Department:  ecp
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10634471/sde-ii-unifiedauth
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[17] AMAZON
---------------------------------------------------------------------------------
-  Title:       Software Development Engineer, ESI
-  Location:    Hyderabad, Telangana, IND
-  Department:  amazon-business
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10632080/software-development-engineer-esi
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[18] AMAZON
---------------------------------------------------------------------------------
-  Title:       System Development Engineer, XB Selection Tech and Services
-  Location:    Bengaluru, Karnataka, IND
-  Department:  no-business-category
-  Job Link:    https://www.amazon.jobs/en/jobs/10634989/system-development-engineer-xb-selection-tech-and-services
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[19] APPLE
---------------------------------------------------------------------------------
-  Title:       ML System Software Engineer
+  Title:       Database Engineer (Search SRE)
   Location:    India
   Department:  N/A
-  Job Link:    https://jobs.apple.com/en-in/details/200702422-0321/ml-system-software-engineer?team=OPMFG
+  Job Link:    https://jobs.apple.com/en-in/details/200701643-1052/database-engineer-search-sre?team=SFTWR
   Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
 --------------------------------------------------------------------------------
 
-[20] APPLE
+[10] SAP
 --------------------------------------------------------------------------------
-  Title:       Voice Platform Engineer
-  Location:    India
+  Title:       Java Full Stack Developer
+  Location:    Bangalore, IN, 560066
   Department:  N/A
-  Job Link:    https://jobs.apple.com/en-in/details/200680900-0321/voice-platform-engineer?team=SFTWR
-  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
---------------------------------------------------------------------------------
-
-[21] EY
---------------------------------------------------------------------------------
-  Title:       Client Technology-Engineering-Software Engineering
-  Location:    Hyderabad, TG, IN, 500081
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Hyderabad-Client-Technology-Engineering-Software-Engineering-TG-500081/1411568833/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
---------------------------------------------------------------------------------
-
-[22] EY
---------------------------------------------------------------------------------
-  Title:       Mobile Testing Automation - R
-  Location:    Bengaluru, KA, IN, 560016
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Mobile-Testing-Automation-R-KA-560016/1459598433/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
---------------------------------------------------------------------------------
-
-[23] EY
---------------------------------------------------------------------------------
-  Title:       SAP IS-U Meter-to-Cash / BPEM Consultant
-  Location:    Bengaluru, KA, IN, 560016
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Bengaluru-SAP-IS-U-Meter-to-Cash-BPEM-Consultant-KA-560016/1458010833/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
---------------------------------------------------------------------------------
-
-[24] EY
---------------------------------------------------------------------------------
-  Title:       Security Engineer
-  Location:    Bengaluru, KA, IN, 560048
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Security-Engineer-KA-560048/1459553533/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
---------------------------------------------------------------------------------
-
-[25] HONEYWELL
---------------------------------------------------------------------------------
-  Title:       Software Engr II
-  Location:    Bengaluru, Karnataka, India
-  Department:  N/A
-  Experience:  3+ years (from description)
-  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/163913
-  Career Site: https://careers.honeywell.com
---------------------------------------------------------------------------------
-
-[26] HONEYWELL
---------------------------------------------------------------------------------
-  Title:       Software Engr II
-  Location:    Bengaluru, Karnataka, India
-  Department:  N/A
-  Experience:  3+ years (from description)
-  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/163914
-  Career Site: https://careers.honeywell.com
---------------------------------------------------------------------------------
-
-[27] HONEYWELL
---------------------------------------------------------------------------------
-  Title:       Software Engr II
-  Location:    Bengaluru, Karnataka, India
-  Department:  N/A
-  Experience:  3+ years (from description)
-  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/163915
-  Career Site: https://careers.honeywell.com
---------------------------------------------------------------------------------
-
-[28] MICROSOFT
---------------------------------------------------------------------------------
-  Title:       Consultant - Azure Infra & AI
-  Location:    India, Telangana, Hyderabad
-  Department:  Technology Consulting
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557131686
-  Career Site: https://careers.microsoft.com
---------------------------------------------------------------------------------
-
-[29] MICROSOFT
---------------------------------------------------------------------------------
-  Title:       Consultant - Dotnet Fullstack & AI
-  Location:    India, Telangana, Hyderabad
-  Department:  Technology Consulting
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557131679
-  Career Site: https://careers.microsoft.com
---------------------------------------------------------------------------------
-
-[30] MICROSOFT
---------------------------------------------------------------------------------
-  Title:       Software Engineer II - Front End
-  Location:    India, Telangana, Hyderabad
-  Department:  Software Engineering
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557047625
-  Career Site: https://careers.microsoft.com
---------------------------------------------------------------------------------
-
-[31] ORACLE
---------------------------------------------------------------------------------
-  Title:       Core Infrastructure Engineer 2
-  Location:    HYDERABAD, TELANGANA, India; BENGALURU, KARNATAKA, India
-  Department:  N/A
-  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/354214
-  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
---------------------------------------------------------------------------------
-
-[32] SAP
---------------------------------------------------------------------------------
-  Title:       Data and Applied Scientist
-  Location:    Bangalore, India
-  Department:  Engineering
-  Job Link:    https://jobs.sap.com/en/jobs/744000168456279/data-and-applied-scientist/
-  Career Site: https://jobs.sap.com/en/jobs/?country=India
---------------------------------------------------------------------------------
-
-[33] SAP
---------------------------------------------------------------------------------
-  Title:       Product Managment for SAP ABAP with AI
-  Location:    Bangalore, India
-  Department:  Engineering
-  Job Link:    https://jobs.sap.com/en/jobs/744000168454349/product-managment-for-sap-abap-with-ai/
+  Job Link:    https://careers.sap.com/job/Bangalore-Java-Full-Stack-Developer-560066/1468802633/
   Career Site: https://jobs.sap.com/en/jobs/?country=India
 --------------------------------------------------------------------------------
 
@@ -322,43 +112,44 @@ In VS Code, Ctrl+Click a link below to open it.
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              2008   1626    446     6    47   15.6
-  ANZ                  OK                19     17      1     0     0    1.2
-  Apple                OK               208    208     94     2     0   48.3
-  Ericsson             OK                90     90     32     0     0    8.2
-  EY                   OK               250    212     17    16     0    2.8
+  Amazon               OK              2006   1633    447     6    46   15.7
+  ANZ                  OK                17     15      1     0     0    1.1
+  Apple                OK               208    208     94     1     0   53.2
+  Ericsson             OK                87     87     28     1     0    7.6
+  EY                   OK               250    208     16     0     0    4.0
   FourKites            OK                13      4      0     0     0    0.1
-  Honda                OK                 1      1      1     0     0   17.8
-  Honeywell            OK               245    223     84     3    41    6.7
-  IBM                  OK                 1      1      0     0     0    0.4
-  LG                   OK                18     18      5     0     0    7.4
-  LinkedIn             OK                23     23      3     0     0    6.3
-  Microsoft            OK               190    190     36     3     0   90.3
-  NielsenIQ            OK                73      4      0     0     0    0.3
-  Oracle               OK               452    379     33     1     2   11.2
-  Pimic AI             OK                 4      3      1     0     0    1.2
-  Qualcomm             OK               605    603     59     0     0  138.0
-  SAP                  OK               107    106     18     2     0    6.8
-  Texas Instruments    OK               121    121     31     0     9    2.2
+  Honda                OK                 1      1      1     0     0   17.5
+  Honeywell            OK               243    221     84     0    42    5.0
+  IBM                  OK                 1      1      0     0     0    0.8
+  LG                   OK                18     18      5     0     0    8.2
+  Microsoft            OK               191    191     37     0     0   48.7
+  NielsenIQ            OK                72      4      0     0     0    0.3
+  Oracle               OK               452    379     34     0     2   12.6
+  Pimic AI             OK                 4      3      1     0     0    2.4
+  Qualcomm             OK               523    521     50     0     0   72.7
+  SAP                  OK               106    105     20     2     0    7.1
+  Texas Instruments    OK               122    122     31     0     9    2.0
   Western Digital      OK                 7      7      1     0     0    0.3
   Carl Zeiss           ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Cisco                ERROR              0      0      0     0     0   27.3
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  GlobalFoundries      ERROR              0      0      0     0     0   42.3
+  GlobalFoundries      ERROR              0      0      0     0     0   28.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Marvell              ERROR              0      0      0     0     0   36.0
+  LinkedIn             PARTIAL           10     10      1     0     0    3.4
+      -> LinkedIn rate-limited (429) after 10 results
+  Marvell              ERROR              0      0      0     0     0   36.6
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Mathworks            PARTIAL           20     20      8     0     0    5.5
-      -> LinkedIn rate-limited (429) after 20 results
-  Nvidia               ERROR              0      0      0     0     0   31.8
+  Mathworks            ERROR              0      0      0     0     0    2.2
+      -> FetchError: LinkedIn rate-limited the guest search (429) - retry later
+  Nvidia               ERROR              0      0      0     0     0   35.2
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Samsung              ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Visa                 ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Walmart              PARTIAL           40     40      0     0     0   44.8
-      -> stopped at 40/197 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+      -> stopped at 40/196 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
   Match = passed role filters, New = not seen before, >Exp = dropped because the
