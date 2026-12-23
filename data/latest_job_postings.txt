@@ -1,154 +1,159 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-12-22 19:41:28
-Total Postings Found: 10 | Internships: 0 | Freshers (0-1y): 3 | Full-Time (1-3y): 7
+JOB MONITOR RESULTS — 2026-12-23 09:09:36
+Total Postings Found: 11 | Internships: 0 | Freshers (0-1y): 0 | Full-Time (1-3y): 11
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
 In VS Code, Ctrl+Click a link below to open it.
 ================================================================================
 
 ================================================================================
-🎓 SECTION 2: FRESHERS & EARLY TALENT (0-1 YRS) (Priority 2)
+💼 SECTION 3: FULL-TIME TECH ROLES (1-3 YRS) (Priority 3)
 ================================================================================
 
 [1] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Applied Scientist I, Prime Video Experiences Technology
+  Title:       Business Intelligence Engineer II, Minerva
   Location:    Bengaluru, Karnataka, IND
-  Department:  entertainment
-  Job Link:    https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology
+  Department:  amazon-business
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10635003/business-intelligence-engineer-ii-minerva
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[2] ERICSSON
+[2] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Associate Engineer-Fixedline VIDEO
-  Location:    Noida,Uttar Pradesh,India
-  Department:  82 Service Delivery
-  Job Link:    https://jobs.ericsson.com/careers/job/563121777709352
-  Career Site: https://jobs.ericsson.com/careers
---------------------------------------------------------------------------------
-
-[3] SAP
---------------------------------------------------------------------------------
-  Title:       Data and Applied Science Associate
-  Location:    Bengaluru, India
-  Department:  Engineering
-  Job Link:    https://jobs.sap.com/en/jobs/744000168482790/data-and-applied-science-associate/
-  Career Site: https://jobs.sap.com/en/jobs/?country=India
+  Title:       Business Intelligence Engineer, Risk and Compliance Solutions (RCS)
+  Location:    Bengaluru, Karnataka, IND
+  Department:  selling-partner-services
+  Job Link:    https://www.amazon.jobs/en/jobs/10636034/business-intelligence-engineer-risk-and-compliance-solutions-rcs
+  Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-================================================================================
-💼 SECTION 3: FULL-TIME TECH ROLES (1-3 YRS) (Priority 3)
-================================================================================
+[3] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Data Engineer, Amazon Business Flywheel Inputs
+  Location:    Hyderabad, Telangana, IND
+  Department:  amazon-business
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10636334/data-engineer-amazon-business-flywheel-inputs
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
 
 [4] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Applied Scientist II, Prime Video X-Ray
-  Location:    Bengaluru, Karnataka, IND
-  Department:  entertainment
-  Job Link:    https://www.amazon.jobs/en/jobs/10635076/applied-scientist-ii-prime-video-x-ray
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[5] AMAZON
---------------------------------------------------------------------------------
-  Title:       Software Development Engineer II, Prime Video Resilience, Prime Video App Experience
-  Location:    Bengaluru, Karnataka, IND
-  Department:  entertainment
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10635269/software-development-engineer-ii-prime-video-resilience-prime-video-app-experience
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[6] AMAZON
---------------------------------------------------------------------------------
-  Title:       Software Development Engineer, Alexa Kids Experience
+  Title:       Data Engineer, Amazon Business Flywheel Inputs
   Location:    Hyderabad, Telangana, IND
-  Department:  alexa-and-amazon-devices
+  Department:  amazon-business
   Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10635427/software-development-engineer-alexa-kids-experience
+  Job Link:    https://www.amazon.jobs/en/jobs/10636314/data-engineer-amazon-business-flywheel-inputs
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[7] AMAZON
+[5] ANZ
 --------------------------------------------------------------------------------
-  Title:       Software Development Engineer, Alexa Kids Experience
-  Location:    Hyderabad, Telangana, IND
-  Department:  alexa-and-amazon-devices
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10635429/software-development-engineer-alexa-kids-experience
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[8] AMAZON
---------------------------------------------------------------------------------
-  Title:       Support Engineer, Amazon Pharmacy Operations
-  Location:    Bengaluru, Karnataka, IND
-  Department:  healthcare
-  Experience:  2+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10635347/support-engineer-amazon-pharmacy-operations
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[9] APPLE
---------------------------------------------------------------------------------
-  Title:       Database Engineer (Search SRE)
-  Location:    India
+  Title:       Technical Analyst (SmartCOMM / Exstream / Quadient)
+  Location:    Bengaluru, IN
   Department:  N/A
-  Job Link:    https://jobs.apple.com/en-in/details/200701643-1052/database-engineer-search-sre?team=SFTWR
-  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
+  Job Link:    https://careers.anz.com/job/Bengaluru-Technical-Analyst-%28SmartCOMM-Exstream-Quadient%29/1366916966/
+  Career Site: https://careers.anz.com
 --------------------------------------------------------------------------------
 
-[10] SAP
+[6] ERICSSON
 --------------------------------------------------------------------------------
-  Title:       Java Full Stack Developer
-  Location:    Bangalore, IN, 560066
+  Title:       Data Analyst
+  Location:    Noida,Uttar Pradesh,India
+  Department:  82 Service Delivery
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777795416
+  Career Site: https://jobs.ericsson.com/careers
+--------------------------------------------------------------------------------
+
+[7] ERICSSON
+--------------------------------------------------------------------------------
+  Title:       E5GC Support and Operations Engineer
+  Location:    Kolkata,West Bengal,India
+  Department:  76 Product Development
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777771568
+  Career Site: https://jobs.ericsson.com/careers
+--------------------------------------------------------------------------------
+
+[8] ERICSSON
+--------------------------------------------------------------------------------
+  Title:       Engineer - Customer Order Delivery
+  Location:    Bangalore,Karnataka,India
+  Department:  82 Service Delivery
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777827688
+  Career Site: https://jobs.ericsson.com/careers
+--------------------------------------------------------------------------------
+
+[9] MICROSOFT
+--------------------------------------------------------------------------------
+  Title:       Security Researcher II
+  Location:    India, Karnataka, Bangalore
+  Department:  Security Research
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557146556
+  Career Site: https://careers.microsoft.com
+--------------------------------------------------------------------------------
+
+[10] MICROSOFT
+--------------------------------------------------------------------------------
+  Title:       Software Engineer 2
+  Location:    India, Telangana, Hyderabad
+  Department:  Software Engineering
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393556919643
+  Career Site: https://careers.microsoft.com
+--------------------------------------------------------------------------------
+
+[11] TEXAS INSTRUMENTS
+--------------------------------------------------------------------------------
+  Title:       Test Engineer
+  Location:    Bengaluru, Karnataka, India
   Department:  N/A
-  Job Link:    https://careers.sap.com/job/Bangalore-Java-Full-Stack-Developer-560066/1468802633/
-  Career Site: https://jobs.sap.com/en/jobs/?country=India
+  Job Link:    https://careers.ti.com/en/sites/CX/job/25021052
+  Career Site: https://careers.ti.com/en/sites/CX/requisitions
 --------------------------------------------------------------------------------
 
 ================================================================================
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              2006   1633    447     6    46   15.7
-  ANZ                  OK                17     15      1     0     0    1.1
-  Apple                OK               208    208     94     1     0   53.2
-  Ericsson             OK                87     87     28     1     0    7.6
-  EY                   OK               250    208     16     0     0    4.0
+  Amazon               OK              1992   1621    449     4    47   14.5
+  ANZ                  OK                18     16      2     1     0    1.3
+  Apple                OK               205    205     94     0     0   48.8
+  Ericsson             OK                98     98     33     3     0    8.8
   FourKites            OK                13      4      0     0     0    0.1
-  Honda                OK                 1      1      1     0     0   17.5
-  Honeywell            OK               243    221     84     0    42    5.0
-  IBM                  OK                 1      1      0     0     0    0.8
-  LG                   OK                18     18      5     0     0    8.2
-  Microsoft            OK               191    191     37     0     0   48.7
-  NielsenIQ            OK                72      4      0     0     0    0.3
-  Oracle               OK               452    379     34     0     2   12.6
-  Pimic AI             OK                 4      3      1     0     0    2.4
-  Qualcomm             OK               523    521     50     0     0   72.7
-  SAP                  OK               106    105     20     2     0    7.1
-  Texas Instruments    OK               122    122     31     0     9    2.0
+  Honda                OK                 1      1      1     0     0   16.9
+  Honeywell            OK               241    217     81     0    39    5.0
+  IBM                  OK                 3      3      1     0     0    0.9
+  LG                   OK                18     18      5     0     0    8.1
+  Microsoft            OK               190    190     39     2     0   57.9
+  NielsenIQ            OK                73      3      0     0     0    0.5
+  Oracle               OK               450    375     31     0     2   12.7
+  Pimic AI             OK                 4      3      1     0     0    1.7
+  Qualcomm             OK               612    609     58     0     0   68.4
+  SAP                  OK                82     82     16     0     0  371.6
+  Texas Instruments    OK               122    122     32     1     9    2.4
   Western Digital      OK                 7      7      1     0     0    0.3
   Carl Zeiss           ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Cisco                ERROR              0      0      0     0     0   27.3
+  Cisco                ERROR              0      0      0     0     0   23.1
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  GlobalFoundries      ERROR              0      0      0     0     0   28.0
+  EY                   ERROR              0      0      0     0     0  366.3
+      -> ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?createNewAlert=false&q=&locationsearch=India&startrow=0&sortColumn=referencedate&sortDirection=desc (Ca
+  GlobalFoundries      ERROR              0      0      0     0     0   30.3
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  LinkedIn             PARTIAL           10     10      1     0     0    3.4
-      -> LinkedIn rate-limited (429) after 10 results
-  Marvell              ERROR              0      0      0     0     0   36.6
-      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Mathworks            ERROR              0      0      0     0     0    2.2
+  LinkedIn             ERROR              0      0      0     0     0    2.2
       -> FetchError: LinkedIn rate-limited the guest search (429) - retry later
-  Nvidia               ERROR              0      0      0     0     0   35.2
+  Marvell              ERROR              0      0      0     0     0   21.0
+      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Mathworks            PARTIAL           10     10      4     0     0    3.8
+      -> LinkedIn rate-limited (429) after 10 results
+  Nvidia               ERROR              0      0      0     0     0   15.7
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Samsung              ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Visa                 ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Walmart              PARTIAL           40     40      0     0     0   44.8
+  Walmart              PARTIAL           40     37      0     0     0   31.3
       -> stopped at 40/196 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
