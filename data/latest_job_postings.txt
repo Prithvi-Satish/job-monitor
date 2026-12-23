@@ -1,114 +1,130 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-12-23 09:09:36
-Total Postings Found: 11 | Internships: 0 | Freshers (0-1y): 0 | Full-Time (1-3y): 11
+JOB MONITOR RESULTS — 2026-12-23 19:26:28
+Total Postings Found: 12 | Internships: 1 | Freshers (0-1y): 1 | Full-Time (1-3y): 10
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
 In VS Code, Ctrl+Click a link below to open it.
 ================================================================================
 
 ================================================================================
+⭐ SECTION 1: INTERNSHIPS & APPRENTICESHIPS (Priority 1)
+================================================================================
+
+[1] HONEYWELL
+--------------------------------------------------------------------------------
+  Title:       Intern Bachelors AI
+  Location:    Pune, Maharashtra, India
+  Department:  N/A
+  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/164588
+  Career Site: https://careers.honeywell.com
+--------------------------------------------------------------------------------
+
+================================================================================
+🎓 SECTION 2: FRESHERS & EARLY TALENT (0-1 YRS) (Priority 2)
+================================================================================
+
+[2] EY
+--------------------------------------------------------------------------------
+  Title:       Associate Consultant - Business Consulting Risk - National - CNS - Risk - Digital Risk - Pune
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-National-CNS-Risk-Digital-Risk-Pune-MH-400028/1421475733/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+================================================================================
 💼 SECTION 3: FULL-TIME TECH ROLES (1-3 YRS) (Priority 3)
 ================================================================================
 
-[1] AMAZON
---------------------------------------------------------------------------------
-  Title:       Business Intelligence Engineer II, Minerva
-  Location:    Bengaluru, Karnataka, IND
-  Department:  amazon-business
-  Experience:  2+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10635003/business-intelligence-engineer-ii-minerva
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[2] AMAZON
---------------------------------------------------------------------------------
-  Title:       Business Intelligence Engineer, Risk and Compliance Solutions (RCS)
-  Location:    Bengaluru, Karnataka, IND
-  Department:  selling-partner-services
-  Job Link:    https://www.amazon.jobs/en/jobs/10636034/business-intelligence-engineer-risk-and-compliance-solutions-rcs
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
 [3] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Data Engineer, Amazon Business Flywheel Inputs
-  Location:    Hyderabad, Telangana, IND
-  Department:  amazon-business
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10636334/data-engineer-amazon-business-flywheel-inputs
+  Title:       Business Intelligence Engineer II, Worldwide Operations Security (WWOS), APAC S&LP
+  Location:    Bengaluru, Karnataka, IND
+  Department:  fulfillment-and-operations
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10629376/business-intelligence-engineer-ii-worldwide-operations-security-wwos-apac-s-lp
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
 [4] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Data Engineer, Amazon Business Flywheel Inputs
-  Location:    Hyderabad, Telangana, IND
+  Title:       Data Engineer -I
+  Location:    Chennai, Tamil Nadu, IND
   Department:  amazon-business
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10636314/data-engineer-amazon-business-flywheel-inputs
+  Experience:  2+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10636304/data-engineer-i
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[5] ANZ
+[5] ERICSSON
 --------------------------------------------------------------------------------
-  Title:       Technical Analyst (SmartCOMM / Exstream / Quadient)
-  Location:    Bengaluru, IN
-  Department:  N/A
-  Job Link:    https://careers.anz.com/job/Bengaluru-Technical-Analyst-%28SmartCOMM-Exstream-Quadient%29/1366916966/
-  Career Site: https://careers.anz.com
---------------------------------------------------------------------------------
-
-[6] ERICSSON
---------------------------------------------------------------------------------
-  Title:       Data Analyst
-  Location:    Noida,Uttar Pradesh,India
-  Department:  82 Service Delivery
-  Job Link:    https://jobs.ericsson.com/careers/job/563121777795416
-  Career Site: https://jobs.ericsson.com/careers
---------------------------------------------------------------------------------
-
-[7] ERICSSON
---------------------------------------------------------------------------------
-  Title:       E5GC Support and Operations Engineer
-  Location:    Kolkata,West Bengal,India
-  Department:  76 Product Development
-  Job Link:    https://jobs.ericsson.com/careers/job/563121777771568
-  Career Site: https://jobs.ericsson.com/careers
---------------------------------------------------------------------------------
-
-[8] ERICSSON
---------------------------------------------------------------------------------
-  Title:       Engineer - Customer Order Delivery
+  Title:       Prometheus Operations Engineer
   Location:    Bangalore,Karnataka,India
   Department:  82 Service Delivery
-  Job Link:    https://jobs.ericsson.com/careers/job/563121777827688
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777905725
   Career Site: https://jobs.ericsson.com/careers
 --------------------------------------------------------------------------------
 
-[9] MICROSOFT
+[6] EY
 --------------------------------------------------------------------------------
-  Title:       Security Researcher II
-  Location:    India, Karnataka, Bangalore
-  Department:  Security Research
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557146556
-  Career Site: https://careers.microsoft.com
---------------------------------------------------------------------------------
-
-[10] MICROSOFT
---------------------------------------------------------------------------------
-  Title:       Software Engineer 2
-  Location:    India, Telangana, Hyderabad
-  Department:  Software Engineering
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393556919643
-  Career Site: https://careers.microsoft.com
+  Title:       Consultant - Assurance - AMI - ASU - TR - Technology Risk - Mumbai
+  Location:    Mumbai, MH, IN, 400028
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Mumbai-Consultant-Assurance-AMI-ASU-TR-Technology-Risk-Mumbai-MH-400028/1469019333/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
-[11] TEXAS INSTRUMENTS
+[7] EY
 --------------------------------------------------------------------------------
-  Title:       Test Engineer
+  Title:       Project Consultant - Business Consulting Risk - TMT - CNS - RISK - DIGITAL RISK - Bangalore
+  Location:    Bengaluru, KA, IN, 560001
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Project-Consultant-Business-Consulting-Risk-TMT-CNS-RISK-DIGITAL-RISK-Bangalore-KA-560001/1460246733/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[8] EY
+--------------------------------------------------------------------------------
+  Title:       SAP DRC & SAP MM Consultant
+  Location:    Bengaluru, KA, IN, 560016
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-SAP-DRC-&-SAP-MM-Consultant-KA-560016/1460221133/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[9] EY
+--------------------------------------------------------------------------------
+  Title:       Security Engineer
+  Location:    Bengaluru, KA, IN, 560048
+  Department:  N/A
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-Security-Engineer-KA-560048/1460068133/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+--------------------------------------------------------------------------------
+
+[10] QUALCOMM
+--------------------------------------------------------------------------------
+  Title:       Layout Engineer
+  Location:    Bangalore, India
+  Department:  Layout Engineer
+  Job Link:    https://careers.qualcomm.com/careers/job/446722438998
+  Career Site: https://careers.qualcomm.com
+--------------------------------------------------------------------------------
+
+[11] SAP
+--------------------------------------------------------------------------------
+  Title:       AI Engineer – Infrastructure & DevOps
+  Location:    Bangalore, India
+  Department:  Accounting/Auditing
+  Job Link:    https://jobs.sap.com/en/jobs/744000168774259/ai-engineer-infrastructure-devops/
+  Career Site: https://jobs.sap.com/en/jobs/?country=India
+--------------------------------------------------------------------------------
+
+[12] TEXAS INSTRUMENTS
+--------------------------------------------------------------------------------
+  Title:       Digital IC Design Engineer
   Location:    Bengaluru, Karnataka, India
   Department:  N/A
-  Job Link:    https://careers.ti.com/en/sites/CX/job/25021052
+  Job Link:    https://careers.ti.com/en/sites/CX/job/25021057
   Career Site: https://careers.ti.com/en/sites/CX/requisitions
 --------------------------------------------------------------------------------
 
@@ -116,45 +132,42 @@ In VS Code, Ctrl+Click a link below to open it.
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              1992   1621    449     4    47   14.5
-  ANZ                  OK                18     16      2     1     0    1.3
-  Apple                OK               205    205     94     0     0   48.8
-  Ericsson             OK                98     98     33     3     0    8.8
-  FourKites            OK                13      4      0     0     0    0.1
-  Honda                OK                 1      1      1     0     0   16.9
-  Honeywell            OK               241    217     81     0    39    5.0
-  IBM                  OK                 3      3      1     0     0    0.9
-  LG                   OK                18     18      5     0     0    8.1
-  Microsoft            OK               190    190     39     2     0   57.9
-  NielsenIQ            OK                73      3      0     0     0    0.5
-  Oracle               OK               450    375     31     0     2   12.7
-  Pimic AI             OK                 4      3      1     0     0    1.7
-  Qualcomm             OK               612    609     58     0     0   68.4
-  SAP                  OK                82     82     16     0     0  371.6
-  Texas Instruments    OK               122    122     32     1     9    2.4
+  Amazon               OK              2003   1622    446     2    47   16.2
+  ANZ                  OK                15     13      2     0     0    1.1
+  Apple                OK               205    205     94     0     0   50.1
+  Ericsson             OK                94     94     31     1     0    8.8
+  EY                   OK               250    200     19     5     0    3.8
+  FourKites            OK                13      4      0     0     0    0.2
+  Honda                OK                 1      1      1     0     0   17.5
+  Honeywell            OK               238    215     81     1    39    5.0
+  IBM                  OK                 2      2      1     0     0    1.0
+  LG                   OK                18     18      5     0     0    5.8
+  LinkedIn             OK                16     16      1     0     0    2.9
+  Mathworks            OK                25     25      8     0     0   20.1
+  Microsoft            OK               192    192     39     0     0   49.1
+  NielsenIQ            OK                73      3      0     0     0    0.2
+  Oracle               OK               449    376     31     0     2   11.3
+  Pimic AI             OK                 2      2      1     0     0    0.8
+  Qualcomm             OK               612    610     59     1     0   71.8
+  SAP                  OK               111    110     20     1     0    6.6
+  Texas Instruments    OK               123    123     33     1     9    3.0
   Western Digital      OK                 7      7      1     0     0    0.3
   Carl Zeiss           ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Cisco                ERROR              0      0      0     0     0   23.1
+  Cisco                PARTIAL           80     54     20     0     1   50.5
+      -> stopped at 80/310 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  GlobalFoundries      ERROR              0      0      0     0     0   43.6
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  EY                   ERROR              0      0      0     0     0  366.3
-      -> ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?createNewAlert=false&q=&locationsearch=India&startrow=0&sortColumn=referencedate&sortDirection=desc (Ca
-  GlobalFoundries      ERROR              0      0      0     0     0   30.3
+  Marvell              PARTIAL           40     37      0     0     0   47.4
+      -> stopped at 40/59 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Nvidia               ERROR              0      0      0     0     0   38.1
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  LinkedIn             ERROR              0      0      0     0     0    2.2
-      -> FetchError: LinkedIn rate-limited the guest search (429) - retry later
-  Marvell              ERROR              0      0      0     0     0   21.0
-      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Mathworks            PARTIAL           10     10      4     0     0    3.8
-      -> LinkedIn rate-limited (429) after 10 results
-  Nvidia               ERROR              0      0      0     0     0   15.7
-      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Samsung              ERROR              0      0      0     0     0    0.0
+  Samsung              ERROR              0      0      0     0     0   14.4
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Visa                 ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Walmart              PARTIAL           40     37      0     0     0   31.3
-      -> stopped at 40/196 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Walmart              PARTIAL          100     98      1     0     0   54.5
+      -> stopped at 100/195 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
   Match = passed role filters, New = not seen before, >Exp = dropped because the
