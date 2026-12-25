@@ -1,6 +1,6 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-12-24 19:17:51
-Total Postings Found: 6 | Internships: 0 | Freshers (0-1y): 1 | Full-Time (1-3y): 5
+JOB MONITOR RESULTS — 2026-12-25 09:29:43
+Total Postings Found: 2 | Internships: 0 | Freshers (0-1y): 1 | Full-Time (1-3y): 1
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
 In VS Code, Ctrl+Click a link below to open it.
@@ -10,105 +10,68 @@ In VS Code, Ctrl+Click a link below to open it.
 🎓 SECTION 2: FRESHERS & EARLY TALENT (0-1 YRS) (Priority 2)
 ================================================================================
 
-[1] HONEYWELL
+[1] ORACLE
 --------------------------------------------------------------------------------
-  Title:       Software Engr I
-  Location:    Pune, Maharashtra, India
+  Title:       Support Engineer 1
+  Location:    BENGALURU, KARNATAKA, India
   Department:  N/A
-  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/164541
-  Career Site: https://careers.honeywell.com
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/354751
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
 --------------------------------------------------------------------------------
 
 ================================================================================
 💼 SECTION 3: FULL-TIME TECH ROLES (1-3 YRS) (Priority 3)
 ================================================================================
 
-[2] AMAZON
+[2] EY
 --------------------------------------------------------------------------------
-  Title:       Software Dev Engineer II, Ads AI Core Infra
-  Location:    Bengaluru, Karnataka, IND
-  Department:  advertising
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10628285/software-dev-engineer-ii-ads-ai-core-infra
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[3] AMAZON
---------------------------------------------------------------------------------
-  Title:       Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS
-  Location:    Hyderabad, Telangana, IND
-  Department:  no-business-category
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10615120/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss
-  Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[4] APPLE
---------------------------------------------------------------------------------
-  Title:       Site Reliability Engineer
-  Location:    India
+  Title:       TC-CS-AD-Cyber LDE
+  Location:    Bengaluru, KA, IN, 560048 +1 more…
   Department:  N/A
-  Job Link:    https://jobs.apple.com/en-in/details/200701540-0321/site-reliability-engineer?team=SFTWR
-  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
---------------------------------------------------------------------------------
-
-[5] APPLE
---------------------------------------------------------------------------------
-  Title:       Site Reliability Engineer
-  Location:    India
-  Department:  N/A
-  Job Link:    https://jobs.apple.com/en-in/details/200701539-0321/site-reliability-engineer?team=SFTWR
-  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
---------------------------------------------------------------------------------
-
-[6] APPLE
---------------------------------------------------------------------------------
-  Title:       Technical Analyst - ETS
-  Location:    India
-  Department:  N/A
-  Job Link:    https://jobs.apple.com/en-in/details/200702178-0321/technical-analyst-ets?team=SFTWR
-  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
+  Job Link:    https://careers.ey.com/ey/job/Bengaluru-TC-CS-AD-Cyber-LDE-KA-560048/1452053833/
+  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
 --------------------------------------------------------------------------------
 
 ================================================================================
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              1987   1609    439     2    47   16.5
-  ANZ                  OK                12     11      2     0     0    1.3
-  Apple                OK               209    209     97     3     0   48.4
-  Ericsson             OK                89     89     29     0     0    7.3
-  EY                   OK               250    180      7     0     0    2.9
+  Amazon               OK              1980   1602    436     0    47   16.6
+  ANZ                  OK                12     11      2     0     0    1.4
+  Apple                OK               209    209     97     0     0   49.4
+  Ericsson             OK                89     89     29     0     0    7.6
+  EY                   OK               250    201      5     1     0    3.3
   FourKites            OK                13      4      0     0     0    0.2
   Honda                OK                 1      1      1     0     0   17.0
-  Honeywell            OK               236    214     83     1    41    5.2
-  IBM                  OK                 2      2      1     0     0    1.0
-  LG                   OK                18     18      5     0     0    8.7
-  LinkedIn             OK                14     14      1     0     0    2.7
-  Mathworks            OK                25     25      8     0     0   19.7
-  Microsoft            OK               191    191     42     0     0   86.9
-  NielsenIQ            OK                70      4      1     0     0    0.3
-  Oracle               OK               442    370     30     0     2   10.7
-  Pimic AI             OK                 2      2      1     0     0    0.8
-  Qualcomm             OK               613    611     61     0     0  135.6
-  SAP                  OK               105    104     18     0     0    5.1
-  Texas Instruments    OK               121    121     33     0     9    2.1
-  Western Digital      OK                 7      7      1     0     0    0.4
+  Honeywell            OK               233    211     82     0    41    4.4
+  IBM                  OK                 2      2      1     0     0    0.6
+  LG                   OK                18     18      5     0     0   12.0
+  LinkedIn             OK                14     14      1     0     0    3.0
+  Microsoft            OK               192    192     42     0     0   54.9
+  NielsenIQ            OK                70      4      1     0     0    0.2
+  Oracle               OK               447    375     31     1     2   11.8
+  Pimic AI             OK                 2      2      1     0     0    0.4
+  Qualcomm             OK               613    611     61     0     0   93.3
+  SAP                  OK               105    104     18     0     0    6.6
+  Texas Instruments    OK               119    119     31     0     9    2.0
+  Western Digital      OK                 7      7      1     0     0    0.3
   Carl Zeiss           ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Cisco                ERROR              0      0      0     0     0   32.3
+  Cisco                ERROR              0      0      0     0     0   28.1
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  GlobalFoundries      ERROR              0      0      0     0     0   33.7
+  GlobalFoundries      ERROR              0      0      0     0     0   38.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Marvell              ERROR              0      0      0     0     0   28.0
+  Marvell              ERROR              0      0      0     0     0   26.4
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Nvidia               ERROR              0      0      0     0     0   17.3
+  Mathworks            PARTIAL           25     25      8     0     0   13.0
+      -> LinkedIn rate-limited (429) after 80 results
+  Nvidia               ERROR              0      0      0     0     0   21.6
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Samsung              ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Visa                 ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Walmart              ERROR              0      0      0     0     0   33.8
+  Walmart              ERROR              0      0      0     0     0   38.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
