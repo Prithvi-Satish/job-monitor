@@ -1,6 +1,6 @@
-# Job monitor — 2026-12-27 09:25
+# Job monitor — 2026-12-27 18:16
 
-**743 open roles** match your filters · **0 new** since the last run (🆕). Tap a role to open it.
+**740 open roles** match your filters · **0 new** since the last run (🆕). Tap a role to open it.
 
 ## ⭐ Internships & apprenticeships (6)
 
@@ -88,11 +88,10 @@
 |  | [Data and Applied Science Associate](<https://jobs.sap.com/en/jobs/744000168482790/data-and-applied-science-associate/>) | SAP | Bengaluru, India |
 |  | [Engineering Lab Operations Engineer](<https://careers.ti.com/en/sites/CX/job/25018195>) | Texas Instruments | Bengaluru, Karnataka, India |
 
-## 💼 Full-time (1-3 yrs) (667)
+## 💼 Full-time (1-3 yrs) (664)
 
 | | Role | Company | Location |
 |---|---|---|---|
-|  | [AI Benchmarking Spec. -Spanish](<https://www.amazon.jobs/en/jobs/10637634/ai-benchmarking-spec-spanish>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Application Engineer II](<https://www.amazon.jobs/en/jobs/10630681/application-engineer-ii>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [Applied Scientist II (AiRES)](<https://www.amazon.jobs/en/jobs/10579253/applied-scientist-ii-aires>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Applied Scientist II, Alexa Ads](<https://www.amazon.jobs/en/jobs/10565259/applied-scientist-ii-alexa-ads>) | Amazon | Bengaluru, Karnataka, IND |
@@ -259,7 +258,6 @@
 |  | [Software Dev Engineer II, Amazon Freight](<https://www.amazon.jobs/en/jobs/10634232/software-dev-engineer-ii-amazon-freight>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Dev Engineer II, Amazon Freight](<https://www.amazon.jobs/en/jobs/10633311/software-dev-engineer-ii-amazon-freight>) | Amazon | Hyderabad, Telangana, IND |
 |  | [Software Dev Engineer II, Amazon International Seller Services](<https://www.amazon.jobs/en/jobs/10616301/software-dev-engineer-ii-amazon-international-seller-services>) | Amazon | Hyderabad, Telangana, IND |
-|  | [Software Dev Engineer II, Amazon Now (Tez)](<https://www.amazon.jobs/en/jobs/10590988/software-dev-engineer-ii-amazon-now-tez>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Dev Engineer II, Amazon Payment Services](<https://www.amazon.jobs/en/jobs/10558766/software-dev-engineer-ii-amazon-payment-services>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [Software Dev Engineer II, Amazon, Selection Monitoring](<https://www.amazon.jobs/en/jobs/10611406/software-dev-engineer-ii-amazon-selection-monitoring>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Software Dev Engineer II, DSP Tech, Last Mile Prod DSP, Last Mile Prod DSP](<https://www.amazon.jobs/en/jobs/10596579/software-dev-engineer-ii-dsp-tech-last-mile-prod-dsp-last-mile-prod-dsp>) | Amazon | Hyderabad, Telangana, IND |
@@ -616,20 +614,20 @@
 |  | [Security Researcher II](<https://apply.careers.microsoft.com/careers/job/1970393557146556>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Site Reliability Engineer 2](<https://apply.careers.microsoft.com/careers/job/1970393556926840>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Site Reliability Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393556955821>) | Microsoft | India, Telangana, Hyderabad; India, Karnataka, Bangalore; I… |
-|  | [Software Engineer](<https://apply.careers.microsoft.com/careers/job/1970393557050960>) | Microsoft | India, Telangana, Hyderabad |
-|  | [Software Engineer](<https://apply.careers.microsoft.com/careers/job/1970393556978214>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Software Engineer](<https://apply.careers.microsoft.com/careers/job/1970393557043583>) | Microsoft | India, Telangana, Hyderabad |
+|  | [Software Engineer](<https://apply.careers.microsoft.com/careers/job/1970393556978214>) | Microsoft | India, Telangana, Hyderabad |
+|  | [Software Engineer](<https://apply.careers.microsoft.com/careers/job/1970393557050960>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Software Engineer 2](<https://apply.careers.microsoft.com/careers/job/1970393557130950>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Software Engineer 2](<https://apply.careers.microsoft.com/careers/job/1970393556919643>) | Microsoft | India, Telangana, Hyderabad |
-|  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557109482>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557044879>) | Microsoft | India, Telangana, Hyderabad |
+|  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557109482>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557078654>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557084048>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Software Engineer II - AI/ML Infrastructure CoreAI](<https://apply.careers.microsoft.com/careers/job/1970393557114738>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Software Engineer II - CoreAI](<https://apply.careers.microsoft.com/careers/job/1970393557041948>) | Microsoft | India, Telangana, Hyderabad; India, Uttar Pradesh, Noida; I… |
 |  | [Software Engineer- II](<https://apply.careers.microsoft.com/careers/job/1970393557131342>) | Microsoft | India, Telangana, Hyderabad |
-|  | [Software Engineering](<https://apply.careers.microsoft.com/careers/job/1970393557050388>) | Microsoft | India, Multiple Locations, Multiple Locations |
 |  | [Software Engineering](<https://apply.careers.microsoft.com/careers/job/1970393557113347>) | Microsoft | India, Multiple Locations, Multiple Locations; India, Karna… |
+|  | [Software Engineering](<https://apply.careers.microsoft.com/careers/job/1970393557050388>) | Microsoft | India, Multiple Locations, Multiple Locations |
 |  | [Solution Engineering - Security](<https://apply.careers.microsoft.com/careers/job/1970393557130782>) | Microsoft | India, Maharashtra, Mumbai |
 |  | [Technical Support Engineer - UEX](<https://apply.careers.microsoft.com/careers/job/1970393557027218>) | Microsoft | India, Multiple Locations, Multiple Locations |
 |  | [Technical Support Engineering - Directory Services](<https://apply.careers.microsoft.com/careers/job/1970393557041447>) | Microsoft | India, Karnataka, Bangalore |
@@ -672,8 +670,8 @@
 |  | [Automotive Multimedia Audio & DSP Engineer](<https://careers.qualcomm.com/careers/job/446722209976>) | Qualcomm | Bangalore, India |
 |  | [CPU Engineer](<https://careers.qualcomm.com/careers/job/446720181055>) | Qualcomm | Bangalore, India |
 |  | [CPU Power Engineer](<https://careers.qualcomm.com/careers/job/446718852666>) | Qualcomm | Bangalore, India |
-|  | [CPU Software Engineer](<https://careers.qualcomm.com/careers/job/446721742536>) | Qualcomm | Bangalore, India |
 |  | [CPU Software Engineer](<https://careers.qualcomm.com/careers/job/446722234783>) | Qualcomm | Bangalore, India |
+|  | [CPU Software Engineer](<https://careers.qualcomm.com/careers/job/446721742536>) | Qualcomm | Bangalore, India |
 |  | [Compute Optimization Engineer (DSP/Kernels)](<https://careers.qualcomm.com/careers/job/446717268002>) | Qualcomm | Bangalore, India |
 |  | [DSP Systems Engineer](<https://careers.qualcomm.com/careers/job/446722206529>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Data Management Analyst (EMEA Time Zone)](<https://careers.qualcomm.com/careers/job/446721594560>) | Qualcomm | Bangalore, India |
@@ -684,8 +682,8 @@
 |  | [Engineer](<https://careers.qualcomm.com/careers/job/446722408763>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Engineer](<https://careers.qualcomm.com/careers/job/446722548488>) | Qualcomm | Bangalore, India |
 |  | [Engineer](<https://careers.qualcomm.com/careers/job/446721997186>) | Qualcomm | Bangalore, India |
-|  | [Engineer](<https://careers.qualcomm.com/careers/job/446720256997>) | Qualcomm | Bangalore, India |
 |  | [Engineer](<https://careers.qualcomm.com/careers/job/446722651717>) | Qualcomm | Bangalore, India |
+|  | [Engineer](<https://careers.qualcomm.com/careers/job/446720256997>) | Qualcomm | Bangalore, India |
 |  | [Engineer - Audio DSP](<https://careers.qualcomm.com/careers/job/446722629747>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Engineer - AI Orchestration (Windows)](<https://careers.qualcomm.com/careers/job/446717035100>) | Qualcomm | Bangalore, India |
 |  | [Engineer - Linker Developer](<https://careers.qualcomm.com/careers/job/446717801058>) | Qualcomm | Hyderabad, Telangāna, India |
@@ -701,7 +699,6 @@
 |  | [Graphics Compiler Test Engineer](<https://careers.qualcomm.com/careers/job/446721834810>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Graphics Compiler – Python Tool Development](<https://careers.qualcomm.com/careers/job/446718146936>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Graphics Modelling Engineer](<https://careers.qualcomm.com/careers/job/446717818596>) | Qualcomm | Bangalore, India |
-|  | [IP Physicial Design Engineer](<https://careers.qualcomm.com/careers/job/446722778841>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [ISP Algorithm Development Engineer](<https://careers.qualcomm.com/careers/job/446722633775>) | Qualcomm | Bangalore, India |
 |  | [Layout Engineer](<https://careers.qualcomm.com/careers/job/446722438998>) | Qualcomm | Bangalore, India |
 |  | [Linux Software Engineer](<https://careers.qualcomm.com/careers/job/446719814299>) | Qualcomm | Bangalore, India |
@@ -764,8 +761,8 @@
 
 | Company | Status | Fetched | In cities | Matched | New |
 |---|---|---:|---:|---:|---:|
-| Amazon | OK | 1963 | 1591 | 434 | 0 |
-| ANZ | OK | 10 | 9 | 2 | 0 |
+| Amazon | OK | 1962 | 1589 | 432 | 0 |
+| ANZ | OK | 11 | 10 | 2 | 0 |
 | Apple | OK | 209 | 209 | 97 | 0 |
 | Ericsson | OK | 76 | 76 | 25 | 0 |
 | EY | OK | 250 | 209 | 5 | 0 |
@@ -775,12 +772,11 @@
 | IBM | OK | 2 | 2 | 1 | 0 |
 | LG | OK | 18 | 18 | 5 | 0 |
 | LinkedIn | OK | 14 | 14 | 1 | 0 |
-| Mathworks | OK | 25 | 25 | 8 | 0 |
-| Microsoft | OK | 179 | 179 | 39 | 0 |
-| NielsenIQ | OK | 69 | 4 | 1 | 0 |
-| Oracle | OK | 434 | 365 | 29 | 0 |
+| Microsoft | OK | 180 | 180 | 39 | 0 |
+| NielsenIQ | OK | 71 | 6 | 1 | 0 |
+| Oracle | OK | 429 | 360 | 29 | 0 |
 | Pimic AI | OK | 2 | 2 | 1 | 0 |
-| Qualcomm | OK | 613 | 611 | 61 | 0 |
+| Qualcomm | OK | 611 | 609 | 60 | 0 |
 | SAP | OK | 104 | 103 | 18 | 0 |
 | Texas Instruments | OK | 119 | 119 | 31 | 0 |
 | Western Digital | OK | 7 | 7 | 1 | 0 |
@@ -788,6 +784,7 @@
 | Cisco | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | GlobalFoundries | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | Marvell | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
+| Mathworks | PARTIAL — LinkedIn rate-limited (429) after 40 results | 25 | 25 | 8 | 0 |
 | Nvidia | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | Samsung | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | Visa | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
