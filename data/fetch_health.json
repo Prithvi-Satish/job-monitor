@@ -1,207 +1,207 @@
 {
   "ANZ": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
-    "last_raw": 11,
-    "last_run": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
+    "last_raw": 13,
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "Amazon": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
-    "last_raw": 1962,
-    "last_run": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
+    "last_raw": 1977,
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "Apple": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
-    "last_raw": 209,
-    "last_run": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
+    "last_raw": 207,
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "Carl Zeiss": {
-    "consecutive_failures": 51,
+    "consecutive_failures": 52,
     "last_error": "RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run",
     "last_ok": "2026-11-30T20:01:56",
     "last_raw": 129,
-    "last_run": "2026-12-27T18:16:26",
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "error"
   },
   "Cisco": {
-    "consecutive_failures": 50,
+    "consecutive_failures": 51,
     "last_error": "RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run",
     "last_ok": "2026-11-30T14:39:31",
     "last_raw": 20,
-    "last_run": "2026-12-27T18:16:26",
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "error"
   },
   "EY": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
     "last_raw": 250,
-    "last_run": "2026-12-27T18:16:26",
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "Ericsson": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
-    "last_raw": 76,
-    "last_run": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
+    "last_raw": 82,
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "FourKites": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
     "last_raw": 13,
-    "last_run": "2026-12-27T18:16:26",
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "GlobalFoundries": {
-    "consecutive_failures": 13,
+    "consecutive_failures": 14,
     "last_error": "RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run",
     "last_ok": "2026-12-21T09:37:53",
     "last_raw": 77,
-    "last_run": "2026-12-27T18:16:26",
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "error"
   },
   "Honda": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
     "last_raw": 1,
-    "last_run": "2026-12-27T18:16:26",
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "Honeywell": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
-    "last_raw": 235,
-    "last_run": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
+    "last_raw": 160,
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "IBM": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
     "last_raw": 2,
-    "last_run": "2026-12-27T18:16:26",
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "LG": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
     "last_raw": 18,
-    "last_run": "2026-12-27T18:16:26",
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "LinkedIn": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
     "last_raw": 14,
-    "last_run": "2026-12-27T18:16:26",
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "Marvell": {
-    "consecutive_failures": 20,
+    "consecutive_failures": 21,
     "last_error": "RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run",
     "last_ok": "2026-12-18T08:45:30",
     "last_raw": 40,
-    "last_run": "2026-12-27T18:16:26",
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "error"
   },
   "Mathworks": {
-    "consecutive_failures": 1,
-    "last_error": "LinkedIn rate-limited (429) after 40 results",
+    "consecutive_failures": 2,
+    "last_error": "FetchError: LinkedIn rate-limited the guest search (429) - retry later",
     "last_ok": "2026-12-27T09:25:08",
     "last_raw": 25,
-    "last_run": "2026-12-27T18:16:26",
-    "last_status": "partial"
+    "last_run": "2026-12-28T10:20:38",
+    "last_status": "error"
   },
   "Microsoft": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
-    "last_raw": 180,
-    "last_run": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
+    "last_raw": 174,
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "NielsenIQ": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
-    "last_raw": 71,
-    "last_run": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
+    "last_raw": 70,
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "Nvidia": {
-    "consecutive_failures": 51,
+    "consecutive_failures": 52,
     "last_error": "RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run",
     "last_ok": "2026-11-30T20:01:56",
     "last_raw": 20,
-    "last_run": "2026-12-27T18:16:26",
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "error"
   },
   "Oracle": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
-    "last_raw": 429,
-    "last_run": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
+    "last_raw": 428,
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "Pimic AI": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
     "last_raw": 2,
-    "last_run": "2026-12-27T18:16:26",
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "Qualcomm": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
-    "last_raw": 611,
-    "last_run": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
+    "last_raw": 623,
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "SAP": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
-    "last_raw": 104,
-    "last_run": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
+    "last_raw": 103,
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "Samsung": {
-    "consecutive_failures": 51,
+    "consecutive_failures": 52,
     "last_error": "RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run",
     "last_ok": "2026-11-30T20:01:56",
     "last_raw": 29,
-    "last_run": "2026-12-27T18:16:26",
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "error"
   },
   "Texas Instruments": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
     "last_raw": 119,
-    "last_run": "2026-12-27T18:16:26",
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   },
   "Visa": {
-    "consecutive_failures": 51,
+    "consecutive_failures": 52,
     "last_error": "RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run",
     "last_ok": "2026-11-30T20:01:56",
     "last_raw": 93,
-    "last_run": "2026-12-27T18:16:26",
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "error"
   },
   "Walmart": {
-    "consecutive_failures": 20,
-    "last_error": "stopped at 40/197 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run",
+    "consecutive_failures": 21,
+    "last_error": "stopped at 40/185 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run",
     "last_ok": "2026-12-18T08:45:30",
     "last_raw": 40,
-    "last_run": "2026-12-27T18:16:26",
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "partial"
   },
   "Western Digital": {
     "consecutive_failures": 0,
-    "last_ok": "2026-12-27T18:16:26",
+    "last_ok": "2026-12-28T10:20:38",
     "last_raw": 7,
-    "last_run": "2026-12-27T18:16:26",
+    "last_run": "2026-12-28T10:20:38",
     "last_status": "ok"
   }
 }
