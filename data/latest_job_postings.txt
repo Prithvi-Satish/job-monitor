@@ -1,6 +1,6 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-12-28 10:20:38
-Total Postings Found: 6 | Internships: 0 | Freshers (0-1y): 2 | Full-Time (1-3y): 4
+JOB MONITOR RESULTS — 2026-12-28 23:02:26
+Total Postings Found: 11 | Internships: 0 | Freshers (0-1y): 4 | Full-Time (1-3y): 7
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
 In VS Code, Ctrl+Click a link below to open it.
@@ -10,21 +10,42 @@ In VS Code, Ctrl+Click a link below to open it.
 🎓 SECTION 2: FRESHERS & EARLY TALENT (0-1 YRS) (Priority 2)
 ================================================================================
 
-[1] IBM
+[1] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Associate System Engineer
-  Location:    Bangalore, IN
-  Department:  Software Engineering
-  Job Link:    https://careers.ibm.com/careers/JobDetail?jobId=151132
-  Career Site: https://www.ibm.com/careers/search?field_keyword_05[0]=India
+  Title:       Business Intel Engineer I, FinOps
+  Location:    Bengaluru, Karnataka, IND
+  Department:  finance
+  Job Link:    https://www.amazon.jobs/en/jobs/10635021/business-intel-engineer-i-finops
+  Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
 [2] ORACLE
 --------------------------------------------------------------------------------
-  Title:       Application Software Engineer 1
-  Location:    India; BENGALURU, KARNATAKA, India
+  Title:       Forward Deployed Engineer 2
+  Location:    HYDERABAD, TELANGANA, India
   Department:  N/A
-  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/354416
+  Experience:  1+ years (from description)
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/355423
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+--------------------------------------------------------------------------------
+
+[3] ORACLE
+--------------------------------------------------------------------------------
+  Title:       Forward Deployed Engineer 2
+  Location:    HYDERABAD, TELANGANA, India
+  Department:  N/A
+  Experience:  1+ years (from description)
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/355421
+  Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
+--------------------------------------------------------------------------------
+
+[4] ORACLE
+--------------------------------------------------------------------------------
+  Title:       Forward Deployed Engineer 2
+  Location:    HYDERABAD, TELANGANA, India
+  Department:  N/A
+  Experience:  1+ years (from description)
+  Job Link:    https://careers.oracle.com/en/sites/jobsearch/job/355422
   Career Site: https://careers.oracle.com/en/sites/jobsearch/jobs?location=India
 --------------------------------------------------------------------------------
 
@@ -32,84 +53,113 @@ In VS Code, Ctrl+Click a link below to open it.
 💼 SECTION 3: FULL-TIME TECH ROLES (1-3 YRS) (Priority 3)
 ================================================================================
 
-[3] AMAZON
+[5] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Applied Scientist, Amazon Core Search
+  Title:       BIE, Speed Benchmarking, CXBT Capability Team
   Location:    Bengaluru, Karnataka, IND
-  Department:  no-business-category
-  Job Link:    https://www.amazon.jobs/en/jobs/10632506/applied-scientist-amazon-core-search
+  Department:  cx-and-business-trends
+  Job Link:    https://www.amazon.jobs/en/jobs/10637852/bie-speed-benchmarking-cxbt-capability-team
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[4] AMAZON
+[6] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS
+  Title:       BIE, Speed Benchmarking, CXBT Capability Team
+  Location:    Bengaluru, Karnataka, IND
+  Department:  cx-and-business-trends
+  Job Link:    https://www.amazon.jobs/en/jobs/10637851/bie-speed-benchmarking-cxbt-capability-team
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[7] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Business Intelligence Engineer, WWGS GRIT
+  Location:    Bengaluru, Karnataka, IND
+  Department:  worldwide-grocery-stores
+  Job Link:    https://www.amazon.jobs/en/jobs/10634461/business-intelligence-engineer-wwgs-grit
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[8] AMAZON
+--------------------------------------------------------------------------------
+  Title:       Software Development Engineer - II
   Location:    Hyderabad, Telangana, IND
-  Department:  no-business-category
+  Department:  selling-partner-services
   Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10615119/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss
+  Job Link:    https://www.amazon.jobs/en/jobs/10637688/software-development-engineer-ii
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[5] ERICSSON
+[9] AMAZON
 --------------------------------------------------------------------------------
-  Title:       BSCS Provisioning Engineer
-  Location:    Noida,Uttar Pradesh,India
-  Department:  82 Service Delivery
-  Job Link:    https://jobs.ericsson.com/careers/job/563121777771543
-  Career Site: https://jobs.ericsson.com/careers
+  Title:       Software Development Engineer - II
+  Location:    Hyderabad, Telangana, IND
+  Department:  selling-partner-services
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10635017/software-development-engineer-ii
+  Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[6] QUALCOMM
+[10] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Software Development Engineer - Full Stack and AI Applications
-  Location:    Bangalore, India
-  Department:  Software Engineering
-  Job Link:    https://careers.qualcomm.com/careers/job/446722986773
-  Career Site: https://careers.qualcomm.com
+  Title:       Software Development Engineer - II
+  Location:    Hyderabad, Telangana, IND
+  Department:  selling-partner-services
+  Experience:  3+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10635016/software-development-engineer-ii
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[11] WALMART
+--------------------------------------------------------------------------------
+  Title:       (IND) Software Engineer II
+  Location:    IN KA BANGALORE Home Office Building 11
+  Department:  N/A
+  Job Link:    https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--Software-Engineer-II_R-2740575-1
+  Career Site: https://careers.walmart.com
 --------------------------------------------------------------------------------
 
 ================================================================================
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              1977   1602    431     2    47   15.8
-  ANZ                  OK                13     12      3     0     0    1.1
-  Apple                OK               207    207     96     0     0   49.8
-  Ericsson             OK                82     82     28     1     0    7.3
-  EY                   OK               250    206      5     0     0    3.4
-  FourKites            OK                13      4      0     0     0    0.4
-  Honda                OK                 1      1      1     0     0   17.1
-  Honeywell            OK               160    146     58     0    25    3.0
-  IBM                  OK                 2      2      1     1     0    0.8
-  LG                   OK                18     18      5     0     0    6.9
+  Amazon               OK              1984   1610    438     7    47   18.7
+  ANZ                  OK                13     12      3     0     0    0.9
+  Apple                OK               207    207     96     0     0   49.7
+  Ericsson             OK                84     84     28     0     0    8.0
+  EY                   OK               250    205      5     0     0    3.7
+  FourKites            OK                14      4      0     0     0    0.2
+  Honda                OK                 1      1      1     0     0   17.0
+  Honeywell            OK               150    137     52     0    24    3.1
+  IBM                  OK                 1      1      0     0     0    0.7
+  LG                   OK                18     18      5     0     0   11.5
   LinkedIn             OK                14     14      1     0     0    2.8
-  Microsoft            OK               174    174     37     0     0   44.1
-  NielsenIQ            OK                70      6      1     0     0    0.3
-  Oracle               OK               428    359     30     1     2   10.2
-  Pimic AI             OK                 2      2      1     0     0    0.4
-  Qualcomm             OK               623    621     62     1     0  100.9
-  SAP                  OK               103    102     18     0     0    5.4
-  Texas Instruments    OK               119    119     31     0     9    2.3
-  Western Digital      OK                 7      7      1     0     0    0.4
+  Microsoft            OK               159    159     34     0     0   70.2
+  NielsenIQ            OK                67      4      1     0     0    0.3
+  Oracle               OK               432    365     33     3     2   10.8
+  Pimic AI             OK                 2      2      1     0     0    1.3
+  Qualcomm             OK               584    582     59     0     0  118.9
+  SAP                  OK               105    104     18     0     0    5.9
+  Texas Instruments    OK               121    121     32     0    10    2.6
+  Western Digital      OK                 7      7      1     0     0    0.3
   Carl Zeiss           ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Cisco                ERROR              0      0      0     0     0   28.1
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  GlobalFoundries      ERROR              0      0      0     0     0   43.0
+  GlobalFoundries      ERROR              0      0      0     0     0   34.5
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Marvell              ERROR              0      0      0     0     0   38.6
+  Marvell              ERROR              0      0      0     0     0   28.4
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Mathworks            ERROR              0      0      0     0     0    2.2
-      -> FetchError: LinkedIn rate-limited the guest search (429) - retry later
-  Nvidia               ERROR              0      0      0     0     0   36.9
+  Mathworks            PARTIAL           25     25      8     0     0   19.0
+      -> LinkedIn rate-limited (429) after 110 results
+  Nvidia               ERROR              0      0      0     0     0   15.9
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Samsung              ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Visa                 ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Walmart              PARTIAL           40     40      0     0     0   45.4
-      -> stopped at 40/185 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Walmart              PARTIAL           40     40      1     1     0   34.8
+      -> stopped at 40/192 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
   Match = passed role filters, New = not seen before, >Exp = dropped because the
