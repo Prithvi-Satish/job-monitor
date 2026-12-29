@@ -1,6 +1,6 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-12-29 10:00:30
-Total Postings Found: 7 | Internships: 0 | Freshers (0-1y): 1 | Full-Time (1-3y): 6
+JOB MONITOR RESULTS — 2026-12-29 20:30:50
+Total Postings Found: 3 | Internships: 0 | Freshers (0-1y): 2 | Full-Time (1-3y): 1
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
 In VS Code, Ctrl+Click a link below to open it.
@@ -10,114 +10,81 @@ In VS Code, Ctrl+Click a link below to open it.
 🎓 SECTION 2: FRESHERS & EARLY TALENT (0-1 YRS) (Priority 2)
 ================================================================================
 
-[1] QUALCOMM
+[1] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Associate Engineer
-  Location:    Hyderabad, Telangāna, India
-  Department:  Software Engineering
-  Job Link:    https://careers.qualcomm.com/careers/job/446722447362
-  Career Site: https://careers.qualcomm.com
+  Title:       Network Development Engineer, Corporate Network Engineering - Core
+  Location:    Bengaluru, Karnataka, IND
+  Department:  ecp
+  Experience:  1+ years (from description)
+  Job Link:    https://www.amazon.jobs/en/jobs/10535923/network-development-engineer-corporate-network-engineering-core
+  Career Site: https://www.amazon.jobs/en/search?country=IND
+--------------------------------------------------------------------------------
+
+[2] ERICSSON
+--------------------------------------------------------------------------------
+  Title:       Associate Engineer-Fixedline VIDEO
+  Location:    Noida,Uttar Pradesh,India
+  Department:  82 Service Delivery
+  Job Link:    https://jobs.ericsson.com/careers/job/563121777916533
+  Career Site: https://jobs.ericsson.com/careers
 --------------------------------------------------------------------------------
 
 ================================================================================
 💼 SECTION 3: FULL-TIME TECH ROLES (1-3 YRS) (Priority 3)
 ================================================================================
 
-[2] AMAZON
+[3] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Data Scientist, International Seller Services
+  Title:       Data Engineer I, Data Engineer RBS
   Location:    Bengaluru, Karnataka, IND
-  Department:  no-business-category
+  Department:  ecp
   Experience:  2+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10637635/data-scientist-international-seller-services
+  Job Link:    https://www.amazon.jobs/en/jobs/10638403/data-engineer-i-data-engineer-rbs
   Career Site: https://www.amazon.jobs/en/search?country=IND
---------------------------------------------------------------------------------
-
-[3] APPLE
---------------------------------------------------------------------------------
-  Title:       Business system Analyst - SAP HCM Payroll Processing
-  Location:    India
-  Department:  N/A
-  Job Link:    https://jobs.apple.com/en-in/details/200702181-0321/business-system-analyst-sap-hcm-payroll-processing?team=CORSV
-  Career Site: https://jobs.apple.com/en-in/search?location=india-INDC
---------------------------------------------------------------------------------
-
-[4] ERICSSON
---------------------------------------------------------------------------------
-  Title:       Engineer - RAN
-  Location:    Noida,Uttar Pradesh,India
-  Department:  82 Service Delivery
-  Job Link:    https://jobs.ericsson.com/careers/job/563121777905643
-  Career Site: https://jobs.ericsson.com/careers
---------------------------------------------------------------------------------
-
-[5] ERICSSON
---------------------------------------------------------------------------------
-  Title:       IT Security TPSRM
-  Location:    Bangalore,Karnataka,India; Gurgaon,Haryana,India
-  Department:  89 IT
-  Job Link:    https://jobs.ericsson.com/careers/job/563121777827726
-  Career Site: https://jobs.ericsson.com/careers
---------------------------------------------------------------------------------
-
-[6] ERICSSON
---------------------------------------------------------------------------------
-  Title:       IT Security TPSRM
-  Location:    Bangalore,Karnataka,India; Gurgaon,Haryana,India
-  Department:  89 IT
-  Job Link:    https://jobs.ericsson.com/careers/job/563121777827727
-  Career Site: https://jobs.ericsson.com/careers
---------------------------------------------------------------------------------
-
-[7] HONEYWELL
---------------------------------------------------------------------------------
-  Title:       Systems Engr II
-  Location:    Pune, Maharashtra, India
-  Department:  N/A
-  Job Link:    https://careers.honeywell.com/en/sites/Honeywell/job/164700
-  Career Site: https://careers.honeywell.com
 --------------------------------------------------------------------------------
 
 ================================================================================
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              1982   1613    438     1    47   18.9
-  ANZ                  OK                13     12      3     0     0    1.4
-  Apple                OK               209    209     97     1     0   50.6
-  Ericsson             OK                93     93     31     3     0    8.6
-  EY                   OK               250    200      4     0     0    3.8
-  FourKites            OK                14      4      0     0     0    0.2
-  Honda                OK                 1      1      1     0     0   17.3
-  Honeywell            OK               157    144     55     1    26    4.3
-  IBM                  OK                 3      3      1     0     0    1.1
-  LG                   OK                18     18      5     0     0   11.0
-  LinkedIn             OK                14     14      1     0     0    2.9
-  Mathworks            OK                24     24      7     0     0   19.4
-  Microsoft            OK               160    160     33     0     0   48.6
-  NielsenIQ            OK                69      4      1     0     0    0.3
-  Oracle               OK               427    360     33     0     2   10.0
-  Pimic AI             OK                 2      2      1     0     0    0.3
-  Qualcomm             OK               625    623     62     1     0  111.2
-  SAP                  OK               103    102     17     0     0    5.5
-  Texas Instruments    OK               121    121     32     0    10    2.0
-  Western Digital      OK                 7      7      1     0     0    0.4
+  Amazon               OK              1981   1615    438     2    46   19.1
+  ANZ                  OK                11     11      3     0     0    1.0
+  Apple                OK               209    209     97     0     0   48.7
+  Ericsson             OK                92     92     31     1     0    8.6
+  EY                   OK               250    200      4     0     0    3.4
+  FourKites            OK                13      3      0     0     0    0.2
+  Honda                OK                 1      1      1     0     0   16.8
+  Honeywell            OK               157    144     55     0    26    3.5
+  IBM                  OK                 1      1      0     0     0    1.7
+  LG                   OK                18     18      5     0     0   11.9
+  Microsoft            OK               161    161     34     0     0   53.2
+  NielsenIQ            OK                67      5      1     0     0    0.3
+  Oracle               OK               424    358     33     0     2    9.1
+  Pimic AI             OK                 2      2      1     0     0    0.8
+  Qualcomm             OK               620    618     62     0     0   99.6
+  SAP                  OK               101    100     17     0     0    5.8
+  Texas Instruments    OK               120    120     31     0     9    2.1
+  Western Digital      OK                 7      7      1     0     0    0.3
   Carl Zeiss           ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Cisco                ERROR              0      0      0     0     0   28.1
+  Cisco                ERROR              0      0      0     0     0   27.3
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  GlobalFoundries      ERROR              0      0      0     0     0   34.5
+  GlobalFoundries      ERROR              0      0      0     0     0   28.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Marvell              ERROR              0      0      0     0     0   28.5
+  LinkedIn             PARTIAL           14     14      1     0     0    4.7
+      -> LinkedIn rate-limited (429) after 14 results
+  Marvell              ERROR              0      0      0     0     0   36.3
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Nvidia               ERROR              0      0      0     0     0   15.6
+  Mathworks            PARTIAL           10     10      3     0     0    3.7
+      -> LinkedIn rate-limited (429) after 10 results
+  Nvidia               ERROR              0      0      0     0     0   33.2
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Samsung              ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Visa                 ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Walmart              PARTIAL           20     20      1     0     0   35.0
-      -> stopped at 20/187 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Walmart              PARTIAL           40     40      1     0     0   44.9
+      -> stopped at 40/185 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
   Match = passed role filters, New = not seen before, >Exp = dropped because the
