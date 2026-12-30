@@ -1,5 +1,5 @@
 ================================================================================
-JOB MONITOR RESULTS — 2026-12-30 09:52:03
+JOB MONITOR RESULTS — 2026-12-30 19:57:56
 Total Postings Found: 4 | Internships: 0 | Freshers (0-1y): 1 | Full-Time (1-3y): 3
 This file lists only postings NEW since the last run. All open matching roles, with clickable links:
   latest_job_postings.html (open in a browser)  |  latest_job_postings.md (on GitHub / phone)
@@ -10,13 +10,13 @@ In VS Code, Ctrl+Click a link below to open it.
 🎓 SECTION 2: FRESHERS & EARLY TALENT (0-1 YRS) (Priority 2)
 ================================================================================
 
-[1] SAP
+[1] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Associate Platform Engineering
-  Location:    Bangalore, India
-  Department:  Engineering
-  Job Link:    https://jobs.sap.com/en/jobs/744000169358379/associate-platform-engineering/
-  Career Site: https://jobs.sap.com/en/jobs/?country=India
+  Title:       Associate, ML Data Operations, GO-AI Operations
+  Location:    Hyderabad, Telangana, IND
+  Department:  business-and-corporate-development
+  Job Link:    https://www.amazon.jobs/en/jobs/10639106/associate-ml-data-operations-go-ai-operations
+  Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
 ================================================================================
@@ -25,29 +25,28 @@ In VS Code, Ctrl+Click a link below to open it.
 
 [2] AMAZON
 --------------------------------------------------------------------------------
-  Title:       Software Development Engineer, Ship With Amazon
+  Title:       BIE II, GCOI
   Location:    Hyderabad, Telangana, IND
-  Department:  transportation-and-logistics
-  Experience:  3+ years (from description)
-  Job Link:    https://www.amazon.jobs/en/jobs/10639065/software-development-engineer-ship-with-amazon
+  Department:  no-business-category
+  Job Link:    https://www.amazon.jobs/en/jobs/10639213/bie-ii-gcoi
   Career Site: https://www.amazon.jobs/en/search?country=IND
 --------------------------------------------------------------------------------
 
-[3] EY
+[3] MICROSOFT
 --------------------------------------------------------------------------------
-  Title:       IDT -  GT Technology -Devops - Contractor
-  Location:    Hyderabad, TG, IN, 500081
-  Department:  N/A
-  Job Link:    https://careers.ey.com/ey/job/Hyderabad-IDT-GT-Technology-Devops-Contractor-TG-500081/1462163233/
-  Career Site: https://careers.ey.com/ey/search/?locationsearch=India
+  Title:       Applied Science II
+  Location:    India, Karnataka, Bangalore; India, Telangana, Hyderabad
+  Department:  Applied Sciences
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393556979394
+  Career Site: https://careers.microsoft.com
 --------------------------------------------------------------------------------
 
 [4] MICROSOFT
 --------------------------------------------------------------------------------
-  Title:       Software Engineer
+  Title:       Support Escalation Engineer - CSP
   Location:    India, Telangana, Hyderabad
-  Department:  Software Engineering
-  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557136868
+  Department:  Technical Support Engineering
+  Job Link:    https://apply.careers.microsoft.com/careers/job/1970393557053436
   Career Site: https://careers.microsoft.com
 --------------------------------------------------------------------------------
 
@@ -55,42 +54,43 @@ In VS Code, Ctrl+Click a link below to open it.
 SOURCE HEALTH (this run)
 ================================================================================
   Company              Status       Fetched  InLoc  Match   New  >Exp   Secs
-  Amazon               OK              1968   1605    436     1    46   15.0
-  ANZ                  OK                13     13      3     0     0    1.1
-  Apple                OK               209    209     97     0     0   49.5
-  Ericsson             OK                97     97     32     0     0    9.4
-  EY                   OK               250    200      5     1     0    4.2
-  FourKites            OK                13      3      0     0     0    0.1
-  GlobalFoundries      OK                78     62      4     0     3   41.0
-  Honda                OK                 1      1      1     0     0   17.0
-  Honeywell            OK               159    145     55     0    26    3.0
-  IBM                  OK                 1      1      0     0     0    1.8
-  LG                   OK                18     18      5     0     0    4.1
-  LinkedIn             OK                14     14      1     0     0    2.6
-  Microsoft            OK               165    165     35     1     0   36.0
+  Amazon               OK              1976   1614    438     2    46   15.9
+  ANZ                  OK                15     15      3     0     0    1.1
+  Apple                OK               209    209     97     0     0   49.7
+  Ericsson             OK                91     91     31     0     0    9.3
+  EY                   OK               250    200      5     0     0    4.2
+  FourKites            OK                13      3      0     0     0    0.2
+  Honda                OK                 1      1      1     0     0   16.5
+  Honeywell            OK               157    144     54     0    26    3.4
+  IBM                  OK                 1      1      0     0     0    0.2
+  LG                   OK                18     18      5     0     0   10.2
+  LinkedIn             OK                14     14      1     0     0    4.8
+  Microsoft            OK               171    171     37     2     0  114.2
   NielsenIQ            OK                66      5      1     0     0    0.3
-  Oracle               OK               419    355     33     0     2    9.1
-  Pimic AI             OK                 2      2      1     0     0    0.7
-  Qualcomm             OK               625    623     62     0     0   53.1
-  SAP                  OK               103    102     18     1     0    6.6
-  Texas Instruments    OK               119    119     31     0     9    2.0
+  Oracle               OK               412    349     31     0     2    9.0
+  Pimic AI             OK                 2      2      1     0     0    1.0
+  Qualcomm             OK               625    623     62     0     0  156.6
+  SAP                  OK               102    101     17     0     0    6.4
+  Texas Instruments    OK               119    119     31     0     9    1.9
   Western Digital      OK                 7      7      1     0     0    0.3
   Carl Zeiss           ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Cisco                PARTIAL          100     73     28     0     1   49.2
-      -> stopped at 100/307 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Marvell              ERROR              0      0      0     0     0   28.2
+  Cisco                ERROR              0      0      0     0     0   27.3
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Mathworks            PARTIAL           10     10      3     0     0    3.4
+  GlobalFoundries      ERROR              0      0      0     0     0   28.0
+      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Marvell              ERROR              0      0      0     0     0   37.1
+      -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Mathworks            PARTIAL           10     10      3     0     0    3.9
       -> LinkedIn rate-limited (429) after 10 results
-  Nvidia               ERROR              0      0      0     0     0   36.4
+  Nvidia               ERROR              0      0      0     0     0   33.3
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Samsung              ERROR              0      0      0     0     0   17.7
+  Samsung              ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
   Visa                 ERROR              0      0      0     0     0    0.0
       -> RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
-  Walmart              PARTIAL           20     20      1     0     0   40.6
-      -> stopped at 20/182 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
+  Walmart              PARTIAL           20     20      1     0     0   43.9
+      -> stopped at 20/170 jobs: RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run
 
   Fetched = postings returned by the source, InLoc = in your target cities,
   Match = passed role filters, New = not seen before, >Exp = dropped because the
