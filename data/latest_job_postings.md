@@ -1,6 +1,6 @@
-# Job monitor — 2026-12-31 20:15
+# Job monitor — 2027-01-01 10:11
 
-**707 open roles** match your filters · **1 new** since the last run (🆕). Tap a role to open it.
+**701 open roles** match your filters · **3 new** since the last run (🆕). Tap a role to open it.
 
 ## ⭐ Internships & apprenticeships (5)
 
@@ -83,11 +83,13 @@
 |  | [Data and Applied Science Associate](<https://jobs.sap.com/en/jobs/744000168482790/data-and-applied-science-associate/>) | SAP | Bengaluru, India |
 |  | [Engineering Lab Operations Engineer](<https://careers.ti.com/en/sites/CX/job/25018195>) | Texas Instruments | Bengaluru, Karnataka, India |
 
-## 💼 Full-time (1-3 yrs) (636)
+## 💼 Full-time (1-3 yrs) (630)
 
 | | Role | Company | Location |
 |---|---|---|---|
-| 🆕 | [Systems Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/163936>) | Honeywell | Pune, Maharashtra, India |
+| 🆕 | [Consultant - Assurance - TMT - ASU - TR - Technology Risk - Bangalore](<https://careers.ey.com/ey/job/Bengaluru-Consultant-Assurance-TMT-ASU-TR-Technology-Risk-Bangalore-KA-560001/1463102733/>) | EY | Bengaluru, KA, IN, 560001 |
+| 🆕 | [Consultant - Assurance - TMT - ASU - TR - Technology Risk - Chennai](<https://careers.ey.com/ey/job/Chennai-Consultant-Assurance-TMT-ASU-TR-Technology-Risk-Chennai-TN-600113/1463124033/>) | EY | Chennai, TN, IN, 600113 |
+| 🆕 | [HMSI (Honda 2-Wheelers India) careers page now lists openings - check it](<https://hmsi.turbohire.co/careerpage/ac210007-77a2-4e11-91b9-79697a126680>) | Honda | Gurugram, India |
 |  | [Application Engineer II](<https://www.amazon.jobs/en/jobs/10630681/application-engineer-ii>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [Applied Scientist II (AiRES)](<https://www.amazon.jobs/en/jobs/10579253/applied-scientist-ii-aires>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Applied Scientist II, Alexa Ads](<https://www.amazon.jobs/en/jobs/10565259/applied-scientist-ii-alexa-ads>) | Amazon | Bengaluru, Karnataka, IND |
@@ -187,7 +189,6 @@
 |  | [Data Scientist II, AWS - Quick](<https://www.amazon.jobs/en/jobs/10636965/data-scientist-ii-aws-quick>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [Data Scientist II, AWS - Quick](<https://www.amazon.jobs/en/jobs/10602065/data-scientist-ii-aws-quick>) | Amazon | Chennai, Tamil Nadu, IND |
 |  | [Data Scientist II, International Seller Services](<https://www.amazon.jobs/en/jobs/10617553/data-scientist-ii-international-seller-services>) | Amazon | Hyderabad, Telangana, IND |
-|  | [Data Scientist II, Risk and Compliance Solutions (RCS)](<https://www.amazon.jobs/en/jobs/10621957/data-scientist-ii-risk-and-compliance-solutions-rcs>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Data Scientist II, Seller Fee Science](<https://www.amazon.jobs/en/jobs/10514035/data-scientist-ii-seller-fee-science>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Data Scientist II, eCommerce Services Data engineering and Analytics](<https://www.amazon.jobs/en/jobs/10630090/data-scientist-ii-ecommerce-services-data-engineering-and-analytics>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [Data Scientist, International Seller Services](<https://www.amazon.jobs/en/jobs/10637635/data-scientist-international-seller-services>) | Amazon | Bengaluru, Karnataka, IND |
@@ -227,7 +228,6 @@
 |  | [SDE II, Global Trade Foundations](<https://www.amazon.jobs/en/jobs/10599754/sde-ii-global-trade-foundations>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [SDE II, Global Trade Foundations](<https://www.amazon.jobs/en/jobs/10596197/sde-ii-global-trade-foundations>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [SDE II, Global Trade Foundations](<https://www.amazon.jobs/en/jobs/10596199/sde-ii-global-trade-foundations>) | Amazon | Bengaluru, Karnataka, IND |
-|  | [SDE II, Global Trade Foundations](<https://www.amazon.jobs/en/jobs/10597620/sde-ii-global-trade-foundations>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [SDE II, Global Trade Foundations](<https://www.amazon.jobs/en/jobs/10596188/sde-ii-global-trade-foundations>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [SDE II, Global Trade Foundations, Global Trade](<https://www.amazon.jobs/en/jobs/10631614/sde-ii-global-trade-foundations-global-trade>) | Amazon | Bengaluru, Karnataka, IND |
 |  | [SDE II, Relay Central](<https://www.amazon.jobs/en/jobs/10566660/sde-ii-relay-central>) | Amazon | Bengaluru, Karnataka, IND |
@@ -529,8 +529,8 @@
 |  | [Experienced 5G System Developer](<https://jobs.ericsson.com/careers/job/563121777769152>) | Ericsson | Bangalore,Karnataka,India |
 |  | [Grafana Developer](<https://jobs.ericsson.com/careers/job/563121777078974>) | Ericsson | Bangalore,Karnataka,India |
 |  | [IP Security Engineer](<https://jobs.ericsson.com/careers/job/563121777553587>) | Ericsson | Noida,Uttar Pradesh,India; Bangalore,Karnataka,India; Gurga… |
-|  | [IT Security TPSRM](<https://jobs.ericsson.com/careers/job/563121777827727>) | Ericsson | Bangalore,Karnataka,India; Gurgaon,Haryana,India |
 |  | [IT Security TPSRM](<https://jobs.ericsson.com/careers/job/563121777827726>) | Ericsson | Bangalore,Karnataka,India; Gurgaon,Haryana,India |
+|  | [IT Security TPSRM](<https://jobs.ericsson.com/careers/job/563121777827727>) | Ericsson | Bangalore,Karnataka,India; Gurgaon,Haryana,India |
 |  | [Icinga 2 Operations Engineer](<https://jobs.ericsson.com/careers/job/563121777905734>) | Ericsson | Bangalore,Karnataka,India |
 |  | [L1FM Engineer - TV](<https://jobs.ericsson.com/careers/job/563121777828168>) | Ericsson | Noida,Uttar Pradesh,India |
 |  | [L1FM Engineer- Data& IP](<https://jobs.ericsson.com/careers/job/563121777828151>) | Ericsson | Noida,Uttar Pradesh,India |
@@ -546,11 +546,10 @@
 |  | [Telecom Solution Tool Developer](<https://jobs.ericsson.com/careers/job/563121777776014>) | Ericsson | Bangalore,Karnataka,India |
 |  | [uCMDB Engineer](<https://jobs.ericsson.com/careers/job/563121777778666>) | Ericsson | Bangalore,Karnataka,India |
 |  | [Consultant - Business Consulting Risk - FS - CNS - RISK - ACTUARIAL - Mumbai](<https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-FS-CNS-RISK-ACTUARIAL-Mumbai-MH-400028/1444368133/>) | EY | Mumbai, MH, IN, 400028 |
-|  | [Consultant - Business Consulting Risk - FS - CNS - RISK - ACTUARIAL - Mumbai/Delhi](<https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-FS-CNS-RISK-ACTUARIAL-MumbaiDelhi-MH-400028/1444371733/>) | EY | Mumbai, MH, IN, 400028 |
 |  | [Consultant - Business Consulting Risk - FS - CNS - RISK - ACTUARIAL - Mumbai/Delhi](<https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-FS-CNS-RISK-ACTUARIAL-MumbaiDelhi-MH-400028/1444376833/>) | EY | Mumbai, MH, IN, 400028 |
+|  | [Consultant - Business Consulting Risk - FS - CNS - RISK - ACTUARIAL - Mumbai/Delhi](<https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-FS-CNS-RISK-ACTUARIAL-MumbaiDelhi-MH-400028/1444371733/>) | EY | Mumbai, MH, IN, 400028 |
+|  | [DE-ET-Full Stack Developer with AI - Microsoft](<https://careers.ey.com/ey/job/Bengaluru-DE-ET-Full-Stack-Developer-with-AI-Microsoft-KA-560016/1463021733/>) | EY | Bengaluru, KA, IN, 560016 |
 |  | [Event Intelligence and Digital Engagement professional](<https://careers.ey.com/ey/job/Bengaluru-Event-Intelligence-and-Digital-Engagement-professional-KA-560016/1449675933/>) | EY | Bengaluru, KA, IN, 560016 |
-|  | [IDT - GT Technology -Devops - Contractor](<https://careers.ey.com/ey/job/Hyderabad-IDT-GT-Technology-Devops-Contractor-TG-500081/1462163233/>) | EY | Hyderabad, TG, IN, 500081 |
-|  | [HMSI (Honda 2-Wheelers India) careers page now lists openings - check it](<https://hmsi.turbohire.co/careerpage/ac210007-77a2-4e11-91b9-79697a126680>) | Honda | Gurugram, India |
 |  | [Advanced Data Analyst](<https://careers.honeywell.com/en/sites/Honeywell/job/163449>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Advanced Software Engr](<https://careers.honeywell.com/en/sites/Honeywell/job/162670>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Advanced Software Engr](<https://careers.honeywell.com/en/sites/Honeywell/job/161673>) | Honeywell | Bengaluru, Karnataka, India |
@@ -572,6 +571,7 @@
 |  | [Software Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/163778>) | Honeywell | Bengaluru, Karnataka, India |
 |  | [Software Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/163202>) | Honeywell | Hyderabad, Telangana, India |
 |  | [Software Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/162787>) | Honeywell | Bengaluru, Karnataka, India |
+|  | [Systems Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/163936>) | Honeywell | Pune, Maharashtra, India |
 |  | [Systems Engr I](<https://careers.honeywell.com/en/sites/Honeywell/job/163207>) | Honeywell | Pune, Maharashtra, India |
 |  | [Systems Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/164700>) | Honeywell | Pune, Maharashtra, India |
 |  | [Systems Engr II](<https://careers.honeywell.com/en/sites/Honeywell/job/164086>) | Honeywell | Pune, Maharashtra, India |
@@ -584,10 +584,6 @@
 |  | [Embedded C++ Engineer](<https://globalcareers.lge.com/jobs/a69b3b39944206>) | LG | Bengaluru, India |
 |  | [React JS_MS](<https://globalcareers.lge.com/jobs/a6a72d1608aeed>) | LG | Bengaluru, India |
 |  | [Research Engineer](<https://globalcareers.lge.com/jobs/a69e9d8c75b99e>) | LG | Bengaluru, India |
-|  | [Software Engineer- Full stack (MSFT)](<https://in.linkedin.com/jobs/view/software-engineer-full-stack-msft-at-linkedin-4503037962>) | LinkedIn | Bengaluru, Karnataka, India |
-|  | [Application Engineer - Signal Processing & HDL](<https://in.linkedin.com/jobs/view/application-engineer-signal-processing-hdl-at-mathworks-4485091383>) | Mathworks | Bengaluru, Karnataka, India |
-|  | [Software Engineer - Simulation Deployment Agentic Workflows](<https://in.linkedin.com/jobs/view/software-engineer-simulation-deployment-agentic-workflows-at-mathworks-4420122950>) | Mathworks | Bengaluru, Karnataka, India |
-|  | [Software Engineer Complier Technologies](<https://in.linkedin.com/jobs/view/software-engineer-complier-technologies-at-mathworks-4405126842>) | Mathworks | Bengaluru, Karnataka, India |
 |  | [Account Technology Strategist - BFSI](<https://apply.careers.microsoft.com/careers/job/1970393557023892>) | Microsoft | India, Maharashtra, Mumbai |
 |  | [Applied Science II](<https://apply.careers.microsoft.com/careers/job/1970393556979394>) | Microsoft | India, Karnataka, Bangalore; India, Telangana, Hyderabad |
 |  | [Applied Sciences](<https://apply.careers.microsoft.com/careers/job/1970393557074078>) | Microsoft | India, Multiple Locations, Multiple Locations |
@@ -604,10 +600,9 @@
 |  | [Security Researcher II](<https://apply.careers.microsoft.com/careers/job/1970393557146556>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Site Reliability Engineer 2](<https://apply.careers.microsoft.com/careers/job/1970393556926840>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Site Reliability Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393556955821>) | Microsoft | India, Telangana, Hyderabad; India, Karnataka, Bangalore; I… |
-|  | [Software Engineer](<https://apply.careers.microsoft.com/careers/job/1970393557136868>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Software Engineer](<https://apply.careers.microsoft.com/careers/job/1970393557043583>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Software Engineer](<https://apply.careers.microsoft.com/careers/job/1970393556978214>) | Microsoft | India, Telangana, Hyderabad |
-|  | [Software Engineer 2](<https://apply.careers.microsoft.com/careers/job/1970393557130950>) | Microsoft | India, Telangana, Hyderabad |
+|  | [Software Engineer](<https://apply.careers.microsoft.com/careers/job/1970393557136868>) | Microsoft | India, Telangana, Hyderabad |
 |  | [Software Engineer II](<https://apply.careers.microsoft.com/careers/job/1970393557078654>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Software Engineer II - AI/ML Infrastructure CoreAI](<https://apply.careers.microsoft.com/careers/job/1970393557114738>) | Microsoft | India, Karnataka, Bangalore |
 |  | [Software Engineer II - CoreAI](<https://apply.careers.microsoft.com/careers/job/1970393557041948>) | Microsoft | India, Telangana, Hyderabad; India, Uttar Pradesh, Noida; I… |
@@ -631,7 +626,6 @@
 |  | [Core Infrastructure Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/349596>) | Oracle | BENGALURU, KARNATAKA, India |
 |  | [Core Infrastructure Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/349622>) | Oracle | BENGALURU, KARNATAKA, India |
 |  | [Data Systems Software Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/351420>) | Oracle | BENGALURU, KARNATAKA, India |
-|  | [Network Developer 2](<https://careers.oracle.com/en/sites/jobsearch/job/341673>) | Oracle | BENGALURU, KARNATAKA, India |
 |  | [Oracle Autonomous Database Site Reliability Engineer](<https://careers.oracle.com/en/sites/jobsearch/job/351336>) | Oracle | India; BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, I… |
 |  | [Oracle Autonomous Database Site Reliability Engineer](<https://careers.oracle.com/en/sites/jobsearch/job/350290>) | Oracle | India; BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, I… |
 |  | [Platform Software Engineer 2](<https://careers.oracle.com/en/sites/jobsearch/job/352278>) | Oracle | BENGALURU, KARNATAKA, India |
@@ -655,8 +649,8 @@
 |  | [Engineer](<https://careers.qualcomm.com/careers/job/446722076274>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Engineer](<https://careers.qualcomm.com/careers/job/446722343492>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Engineer](<https://careers.qualcomm.com/careers/job/446721997186>) | Qualcomm | Bangalore, India |
-|  | [Engineer](<https://careers.qualcomm.com/careers/job/446722548488>) | Qualcomm | Bangalore, India |
 |  | [Engineer](<https://careers.qualcomm.com/careers/job/446720256997>) | Qualcomm | Bangalore, India |
+|  | [Engineer](<https://careers.qualcomm.com/careers/job/446722548488>) | Qualcomm | Bangalore, India |
 |  | [Engineer - Audio DSP](<https://careers.qualcomm.com/careers/job/446722629747>) | Qualcomm | Hyderabad, Telangāna, India |
 |  | [Engineer - AI Orchestration (Windows)](<https://careers.qualcomm.com/careers/job/446717035100>) | Qualcomm | Bangalore, India |
 |  | [Engineer - Linker Developer](<https://careers.qualcomm.com/careers/job/446717801058>) | Qualcomm | Hyderabad, Telangāna, India |
@@ -728,30 +722,30 @@
 
 | Company | Status | Fetched | In cities | Matched | New |
 |---|---|---:|---:|---:|---:|
-| Amazon | OK | 1978 | 1620 | 438 | 0 |
+| Amazon | OK | 1964 | 1608 | 436 | 0 |
 | ANZ | OK | 10 | 10 | 2 | 0 |
-| Apple | OK | 209 | 209 | 97 | 0 |
+| Apple | OK | 214 | 214 | 97 | 0 |
 | Ericsson | OK | 63 | 63 | 26 | 0 |
-| EY | OK | 250 | 208 | 5 | 0 |
+| EY | OK | 250 | 210 | 7 | 2 |
 | FourKites | OK | 13 | 3 | 0 | 0 |
-| Honda | OK | 1 | 1 | 1 | 0 |
-| Honeywell | OK | 151 | 139 | 55 | 1 |
+| Honda | OK | 1 | 1 | 1 | 1 |
+| Honeywell | OK | 151 | 139 | 55 | 0 |
 | IBM | OK | 1 | 1 | 0 | 0 |
-| LG | OK | 18 | 18 | 5 | 0 |
-| Microsoft | OK | 142 | 142 | 31 | 0 |
+| LG | OK | 15 | 15 | 5 | 0 |
+| Microsoft | OK | 142 | 142 | 30 | 0 |
 | NielsenIQ | OK | 83 | 6 | 1 | 0 |
-| Oracle | OK | 384 | 331 | 24 | 0 |
+| Oracle | OK | 380 | 327 | 23 | 0 |
 | Pimic AI | OK | 2 | 2 | 1 | 0 |
 | Qualcomm | OK | 558 | 556 | 50 | 0 |
-| SAP | OK | 101 | 100 | 16 | 0 |
+| SAP | OK | 102 | 101 | 16 | 0 |
 | Texas Instruments | OK | 119 | 119 | 31 | 0 |
 | Western Digital | OK | 7 | 7 | 1 | 0 |
 | Carl Zeiss | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | Cisco | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | GlobalFoundries | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
-| LinkedIn | PARTIAL — LinkedIn rate-limited (429) after 10 results | 10 | 10 | 1 | 0 |
+| LinkedIn | ERROR — FetchError: LinkedIn rate-limited the guest search (429) - retry later | 0 | 0 | 0 | 0 |
 | Marvell | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
-| Mathworks | PARTIAL — LinkedIn rate-limited (429) after 10 results | 10 | 10 | 3 | 0 |
+| Mathworks | ERROR — FetchError: LinkedIn rate-limited the guest search (429) - retry later | 0 | 0 | 0 | 0 |
 | Nvidia | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | Samsung | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
 | Visa | ERROR — RateLimited: Workday is rate-limiting this machine (HTTP 429) - skipped for this run | 0 | 0 | 0 | 0 |
